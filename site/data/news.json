@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T13:00:18.922Z",
+  "generatedAt": "2026-12-13T05:46:22.676Z",
   "itemCount": 400,
   "sourceHealth": [
     {
@@ -27,14 +27,14 @@
       "id": "gn-ab-regulation",
       "name": "Alberta data centre regulation",
       "ok": true,
-      "count": 71,
+      "count": 72,
       "error": ""
     },
     {
       "id": "gn-parkland",
       "name": "Parkland County planning",
       "ok": true,
-      "count": 31,
+      "count": 30,
       "error": ""
     },
     {
@@ -69,15 +69,15 @@
       "id": "gn-gov-launch",
       "name": "New government data centre programs (discovery)",
       "ok": true,
-      "count": 71,
+      "count": 70,
       "error": ""
     },
     {
       "id": "gn-cooling",
       "name": "Cooling & water technology",
-      "ok": false,
-      "count": 0,
-      "error": "HTTP 429"
+      "ok": true,
+      "count": 100,
+      "error": ""
     },
     {
       "id": "gn-grid-global",
@@ -116,20 +116,72 @@
     }
   ],
   "streamCounts": {
-    "news": 195,
-    "projects": 59,
-    "policy": 37,
-    "technology": 29,
-    "market": 7,
-    "regulation": 44,
-    "municipal": 29
+    "news": 180,
+    "technology": 62,
+    "projects": 56,
+    "policy": 33,
+    "market": 6,
+    "regulation": 42,
+    "municipal": 21
   },
   "regionCounts": {
-    "global": 124,
-    "alberta": 173,
-    "canada": 103
+    "global": 165,
+    "alberta": 145,
+    "canada": 90
   },
   "items": [
+    {
+      "title": "Two-Thirds of Planned Texas Data Centers Lack Customers, ERCOT Finds - news.lavx.hu",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNd21LQ1NPZFhsbUNiSEJUSnJnQVJ0S0JPM09WMDc4UkxnVnFYYmROMVpMeFJleXRPeUtYRGxIYUFwRnplcjl6c2F0RzhWbW1TZnZNSmJyOGl1bnhKanhneVdpVFBZMzMtMjFHRWtvTVN0azczMXNCc0xrbVdfT0NmeHVzY1ozUWtuNVFYT3FrOUdQUDdTcUZmM0publU?oc=5",
+      "source": "news.lavx.hu",
+      "published": "2026-12-13T04:11:22.000Z",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMinAFBVV95cUxNd21LQ1NPZFhsbUNiSEJUSnJnQVJ0S0JPM09WMDc4UkxnVnFYYmROMVpMeFJleXRPeUtYRGxIYUFwRnplcjl6c2F0RzhWbW1TZnZNSmJyOGl1bnhKanhneVdpVFBZMzMtMjFHRWtvTVN0azczMXNCc0xrbVdfT0NmeHVzY1ozUWtuNVFYT3FrOUdQUDdTcUZmM0publU?oc=5\" target=\"_blank\">Two-Thirds of Planned Texas Data Centers Lack Customers, ERCOT Finds</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">news.lavx.",
+      "tier": "reported",
+      "feedId": "gn-grid-global",
+      "region": "global",
+      "stream": "news",
+      "score": 8,
+      "breaking": false
+    },
+    {
+      "title": "Sponsored: The cooling question is settled: Five predictions for AI data centers in 2027",
+      "url": "https://www.datacenterdynamics.com/en/opinions/the-cooling-question-is-settled-five-predictions-for-ai-data-centers-in-2027/",
+      "source": "datacenterdynamics.com",
+      "published": "2026-12-12T16:00:00.000Z",
+      "summary": "<p data-block-key=\"55imk\">Looking ahead to 2027, Gordon Johnson, senior CFD manager at Subzero Engineering, expects to see five shifts that will shape how next-generation AI facilities are designed, built, and operated</p>",
+      "tier": "reported",
+      "feedId": "dcd",
+      "region": "global",
+      "stream": "technology",
+      "score": 5,
+      "breaking": false
+    },
+    {
+      "title": "Grid Interconnection Testing Equipment Market Forecast to 2035: Renewable Integration and Storage Testing to Drive Double-Digit Growth - IndexBox",
+      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQbjZRV2hKWVl4STU3WmxfSHliZWhNeTFGQWdUdjZYakttRVIzOHhGWHNoWllJSmdGRWtDMUVyNGQ1dEZkSzdnYkRCbGhtOUkwSVhUS0JlNUI2LUVtdEh0MVJkZV9nS2FIOVJzekx6UnN2MXhZTHlCeVY4QXg3RWpoMVRsN2VoRG94Uy1kelF6b1JLb2twT2tNbi1JQmE2bGF2ak90MmJKX2ZGZ1E0X3RybXR0VlhPYlpsQWVLdU5nU1VwQXFZSFoxbGh0dkkxWXlxdE9JQWVCODJoalFIZU04Y1NrZUI1bElpc0tPSFd4YVNPUnJRa1E?oc=5",
+      "source": "IndexBox",
+      "published": "2026-12-12T14:41:12.000Z",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMi9gFBVV95cUxQbjZRV2hKWVl4STU3WmxfSHliZWhNeTFGQWdUdjZYakttRVIzOHhGWHNoWllJSmdGRWtDMUVyNGQ1dEZkSzdnYkRCbGhtOUkwSVhUS0JlNUI2LUVtdEh0MVJkZV9nS2FIOVJzekx6UnN2MXhZTHlCeVY4QXg3RWpoMVRsN2VoRG94Uy1kelF6b1JLb2twT2tNbi1JQmE2bGF2ak90MmJKX2ZGZ1E0X3RybXR0VlhPYlpsQWVLdU5nU1VwQXFZSFoxbGh0dkkxWXlxdE9JQWVCODJoalFIZU04Y1NrZUI1bElpc0tPSFd4YVNPUnJRa1E?oc=5\" target=\"_bla",
+      "tier": "reported",
+      "feedId": "gn-grid-global",
+      "region": "global",
+      "stream": "news",
+      "score": 5,
+      "breaking": false
+    },
+    {
+      "title": "The Electrical Grid That Couldn’t Stay Current - The New York Times",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQdFdkR08tTG1zeWVwSk90dU1aQlduZWZaNi1mdTNUNlh2bnVUOENSekZKNHZ2ZDFqSFJCY2ViOGdlZUkxMGo0d2lwUWtjVTlVbl94WjZVaUtqSzA3cHRuQk5YWlBoNFBJeXpPNmVxbmJJQnpJNjU1bVhfSGgtQnhwQ19zN1JmVmhrcGdmS2F6WUo4eTRaT1dKZVp3?oc=5",
+      "source": "The New York Times",
+      "published": "2026-12-12T10:01:52.000Z",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMimgFBVV95cUxQdFdkR08tTG1zeWVwSk90dU1aQlduZWZaNi1mdTNUNlh2bnVUOENSekZKNHZ2ZDFqSFJCY2ViOGdlZUkxMGo0d2lwUWtjVTlVbl94WjZVaUtqSzA3cHRuQk5YWlBoNFBJeXpPNmVxbmJJQnpJNjU1bVhfSGgtQnhwQ19zN1JmVmhrcGdmS2F6WUo4eTRaT1dKZVp3?oc=5\" target=\"_blank\">The Electrical Grid That Couldn’t Stay Current</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The New York Times</font>",
+      "tier": "reported",
+      "feedId": "gn-grid-global",
+      "region": "global",
+      "stream": "news",
+      "score": 5,
+      "breaking": false
+    },
     {
       "title": "US data centre boom to accelerate demand for power infrastructure as grid constraints reshape expansion: Jefferies - ANI News",
       "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPMm5EMU51X3JYY0JWVkVPN25sVy1BX1d5bEhkcVBMS1dmdHo5U2QyUENXeUhUV01TRk1zcEhpS3I5U3VHRXZXeEp3bE5nNndOMWZVQjIwR21mNGRVUi1ERFg0UkN6X2NjOEFNTHR1cmNWWVVid2tCQ0pwVll6VUtjWVdOSHRWY1BnLTRPUC1vUm4yYUhxWmZQeEpmMVJqTEpsQnNHWHpxdnFyNE1pMTFVdUhsMkRma3BQdEdKZHZjZE1TallCTDdHNHB6MVVDOW1vNENsaEd0QWYtX0tfR1Rkd09OZFdnNmROOVU5cnZheXV4WTZqd0haRA?oc=5",
@@ -140,7 +192,7 @@
       "feedId": "gn-grid-global",
       "region": "global",
       "stream": "news",
-      "score": 8,
+      "score": 5,
       "breaking": false
     },
     {
@@ -153,8 +205,8 @@
       "feedId": "gn-dc-alberta",
       "region": "alberta",
       "stream": "news",
-      "score": 14,
-      "breaking": true
+      "score": 11,
+      "breaking": false
     },
     {
       "title": "Wildfires Break Out in Canada’s Oil Sands Region - Energy News, Top Headlines, Commentaries, Features & Events - EnergyNow.com",
@@ -586,15 +638,15 @@
       "breaking": false
     },
     {
-      "title": "Two more buildings topped out at Project Jupiter campus in New Mexico",
-      "url": "https://www.datacenterdynamics.com/en/news/two-more-buildings-topped-out-at-project-jupiter-campus-in-new-mexico/",
-      "source": "datacenterdynamics.com",
-      "published": "2026-12-11T11:19:59.000Z",
-      "summary": "<p data-block-key=\"27klt\">First building topped out October</p>",
+      "title": "The Facts on Responsible Water Use in Data Centers - Data Center Frontier",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQZ3JzZFJLV0N2VkRUUEprTjhBQ2VYNnFtN09GdUlJLTFEdTZjOFc1SHduamFBVFgzQWJkUG9TVTgwbHBjTzZQOXJ1Q1FEa1RoZDhsRUtIQzBmZEpLVU9yMEgycGJnUWpNWm0xNEpBV20tZkc5TGtpWl9wSlpKSVJYZVhvdkVmZFYxLW9tRkU3SHRRUm51TFhoTlZiYVVUUUFjM0M4aWhlcnNyX3JKVkt4MjQ5UHc3UmNBN093RHBFTEV6TFdnM1Y2LXZ0X3g?oc=5",
+      "source": "Data Center Frontier",
+      "published": "2026-12-11T11:51:16.000Z",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMizAFBVV95cUxQZ3JzZFJLV0N2VkRUUEprTjhBQ2VYNnFtN09GdUlJLTFEdTZjOFc1SHduamFBVFgzQWJkUG9TVTgwbHBjTzZQOXJ1Q1FEa1RoZDhsRUtIQzBmZEpLVU9yMEgycGJnUWpNWm0xNEpBV20tZkc5TGtpWl9wSlpKSVJYZVhvdkVmZFYxLW9tRkU3SHRRUm51TFhoTlZiYVVUUUFjM0M4aWhlcnNyX3JKVkt4MjQ5UHc3UmNBN093RHBFTEV6TFdnM1Y2LXZ0X3g?oc=5\" target=\"_blank\">The Facts on Responsible Water Use in Data Centers</",
       "tier": "reported",
-      "feedId": "dcd",
+      "feedId": "gn-cooling",
       "region": "global",
-      "stream": "projects",
+      "stream": "regulation",
       "score": 5,
       "breaking": false
     },
@@ -638,6 +690,19 @@
       "breaking": false
     },
     {
+      "title": "Rowan halts 400MW Texas data center amid Abbott’s grid audit scrutiny - Crypto Briefing",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOLXY4ekNhYk9YSlFXZVJvQXJIZG5Kb2w1aGdsalFNT0E1eGZtSzZscjUtdE1QM3dKaklrRVB5al8wcFJkbHZaUjN3ZlVxbTh6d0RYdzB1MnhhejZ4STJfU0tTWjNEVGFMZ0c3c2xlTWJvcFNaZFlQTzM4Y0pFaS1tZVFSeVFUOTJGTzc2b2RzMDJSQ2pTd01jT3RWM2o?oc=5",
+      "source": "Crypto Briefing",
+      "published": "2026-12-11T04:14:02.000Z",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMinAFBVV95cUxOLXY4ekNhYk9YSlFXZVJvQXJIZG5Kb2w1aGdsalFNT0E1eGZtSzZscjUtdE1QM3dKaklrRVB5al8wcFJkbHZaUjN3ZlVxbTh6d0RYdzB1MnhhejZ4STJfU0tTWjNEVGFMZ0c3c2xlTWJvcFNaZFlQTzM4Y0pFaS1tZVFSeVFUOTJGTzc2b2RzMDJSQ2pTd01jT3RWM2o?oc=5\" target=\"_blank\">Rowan halts 400MW Texas data center amid Abbott’s grid audit scrutiny</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Crypto Br",
+      "tier": "reported",
+      "feedId": "gn-grid-global",
+      "region": "global",
+      "stream": "news",
+      "score": 2,
+      "breaking": false
+    },
+    {
       "title": "ERCOT releases audit results of hundreds of data center projects - KVUE",
       "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNOWV5UEhKaUE3QjNtSTRrNExYR09qNi1VcnF0NGxRYlNISlQ5T25UaW81dWttcFp5eWJvN2szUVZOZ19UQXlrMmR4eXkyYTNpUjJZTGtydzBoSWhQQURLdEtUZ2tnbTlEcUpkTUlpRDN4SkdQUjExTTBhUDBKWWQyb3lDbVZjVm1nTnNmUFNYb0ppbjVPc1kyeGl2U0JidmoxLVBqY2o1S19VT01MYThsSE5iZ1lUM0pqT05SVmZBTXlFUFhieGlMNkZJX2w3UVNkMko2dGRtRzVMcnFBRGVuSTMtTGFRUW9hTEVnWGFaZEl4TTRxUmdB?oc=5",
       "source": "KVUE",
@@ -647,7 +712,7 @@
       "feedId": "gn-grid-global",
       "region": "global",
       "stream": "projects",
-      "score": 5,
+      "score": 2,
       "breaking": false
     },
     {
@@ -660,7 +725,7 @@
       "feedId": "gn-dc-alberta",
       "region": "alberta",
       "stream": "municipal",
-      "score": 11,
+      "score": 8,
       "breaking": false
     },
     {
@@ -673,20 +738,20 @@
       "feedId": "gn-dc-alberta",
       "region": "alberta",
       "stream": "regulation",
-      "score": 16,
-      "breaking": true
+      "score": 13,
+      "breaking": false
     },
     {
-      "title": "Alberta Paves Way for Data Centers, But Leaves Some in Limbo - Bloomberg.com",
+      "title": "Alberta Paves Way for Data Centers, But Leaves Some in Limbo - Bloomberg",
       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOa2xHUmRlRjZaTDdvMXVwQVBfT3BqZWU4YXlOd3VUNC1XbFF4QkxkX0h2UmR6SEw1eHZfWXF4MzJrR3UtUkFfbVU2MWlVSkRDQm9sU3hwYkt3cXZ5YVlqZ3B6UUlxajRUQmNWTUp1blVwRnN1TXVIZEdzUDFTMUF3V29IOGx5ZndKYUUzZ1dqYnlkV0Q5c0EwVFZBZFVKWl9uTDlObG1wZ2gxeVR1ZGR0WmRsUURPSmFUUWoxQ1l3?oc=5",
-      "source": "Bloomberg.com",
+      "source": "Bloomberg",
       "published": "2026-12-10T21:05:51.000Z",
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMivgFBVV95cUxOa2xHUmRlRjZaTDdvMXVwQVBfT3BqZWU4YXlOd3VUNC1XbFF4QkxkX0h2UmR6SEw1eHZfWXF4MzJrR3UtUkFfbVU2MWlVSkRDQm9sU3hwYkt3cXZ5YVlqZ3B6UUlxajRUQmNWTUp1blVwRnN1TXVIZEdzUDFTMUF3V29IOGx5ZndKYUUzZ1dqYnlkV0Q5c0EwVFZBZFVKWl9uTDlObG1wZ2gxeVR1ZGR0WmRsUURPSmFUUWoxQ1l3?oc=5\" target=\"_blank\">Alberta Paves Way for Data Centers, But Leaves Some in Limbo</a>&nbsp;&",
       "tier": "reported",
       "feedId": "gn-dc-alberta",
       "region": "alberta",
       "stream": "news",
-      "score": 11,
+      "score": 8,
       "breaking": false
     },
     {
@@ -699,7 +764,7 @@
       "feedId": "gn-sovereign-ai",
       "region": "canada",
       "stream": "news",
-      "score": 8,
+      "score": 5,
       "breaking": false
     },
     {
@@ -712,7 +777,7 @@
       "feedId": "gn-dc-alberta",
       "region": "alberta",
       "stream": "projects",
-      "score": 11,
+      "score": 8,
       "breaking": false
     },
     {
@@ -725,7 +790,20 @@
       "feedId": "dck",
       "region": "global",
       "stream": "news",
-      "score": 5,
+      "score": 2,
+      "breaking": false
+    },
+    {
+      "title": "BitRock and NMHI Execute LOI to Explore a Follow-up AI Data Center of Approximately 10 MW in Alberta - Briefs Finance",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxONFpleDdmRmctdUhaM1REZjQ3eFdZZzZrVlJaemQyUUt4WGd2WTBfQlBQdHlodkpmVDRTSk8xWC1NaGVtUlVaaXRIdnFiQmZTRTVGa050a18yYXJRZW1pbDVaemRaU295cS14Qmt4amRUTkxNVnU3VTg0TzNLdm0xV2k5S3hPUDhZUnVIc2RoN3E?oc=5",
+      "source": "Briefs Finance",
+      "published": "2026-12-10T15:26:00.000Z",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMikAFBVV95cUxONFpleDdmRmctdUhaM1REZjQ3eFdZZzZrVlJaemQyUUt4WGd2WTBfQlBQdHlodkpmVDRTSk8xWC1NaGVtUlVaaXRIdnFiQmZTRTVGa050a18yYXJRZW1pbDVaemRaU295cS14Qmt4amRUTkxNVnU3VTg0TzNLdm0xV2k5S3hPUDhZUnVIc2RoN3E?oc=5\" target=\"_blank\">BitRock and NMHI Execute LOI to Explore a Follow-up AI Data Center of Approximately 10 MW in Alberta</a>&nbsp;&nbsp;<font color=\"#6f",
+      "tier": "reported",
+      "feedId": "gn-dc-alberta",
+      "region": "alberta",
+      "stream": "projects",
+      "score": 8,
       "breaking": false
     },
     {
@@ -738,7 +816,20 @@
       "feedId": "gn-dc-alberta",
       "region": "alberta",
       "stream": "news",
-      "score": 11,
+      "score": 8,
+      "breaking": false
+    },
+    {
+      "title": "How much water do AI data centers in Armenia use? What we know about their cooling systems - NEWS.am TECH",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBBMWlITWlWV2JrWUVUUWo0S3YwbmFSWXFoVkJYendPNGwwWWF0SW9DclNNNGtRaXBHN05HbjlLOERTQ1NHNGxkaA?oc=5",
+      "source": "NEWS.am TECH",
+      "published": "2026-12-10T10:20:00.000Z",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiSEFVX3lxTFBBMWlITWlWV2JrWUVUUWo0S3YwbmFSWXFoVkJYendPNGwwWWF0SW9DclNNNGtRaXBHN05HbjlLOERTQ1NHNGxkaA?oc=5\" target=\"_blank\">How much water do AI data centers in Armenia use? What we know about their cooling systems</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">NEWS.am TECH</font>",
+      "tier": "reported",
+      "feedId": "gn-cooling",
+      "region": "global",
+      "stream": "technology",
+      "score": 2,
       "breaking": false
     },
     {
@@ -751,6 +842,19 @@
       "feedId": "dck",
       "region": "global",
       "stream": "news",
+      "score": 2,
+      "breaking": false
+    },
+    {
+      "title": "CleanArc Data Centers on AI Power, Cooling and Energy - Data Centre Magazine",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQU0t1V3Zha1QzSGozRlpoczk4NjkwemR2MVozUG9XbExrZExFeW1oUFhTRFFlVnctM0tZclAtNUVSTFhuSkYxRTdZVXNOa2lKYW91a1F1cURPR0haczkyZkRpSlN5Z05FNmhqR0RxV3JjNlM3ckoxeFdkbGtBSnE5LTVZYllEeEQ4RjdtOVZ6Um1tUQ?oc=5",
+      "source": "Data Centre Magazine",
+      "published": "2026-12-10T09:00:00.000Z",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMikgFBVV95cUxQU0t1V3Zha1QzSGozRlpoczk4NjkwemR2MVozUG9XbExrZExFeW1oUFhTRFFlVnctM0tZclAtNUVSTFhuSkYxRTdZVXNOa2lKYW91a1F1cURPR0haczkyZkRpSlN5Z05FNmhqR0RxV3JjNlM3ckoxeFdkbGtBSnE5LTVZYllEeEQ4RjdtOVZ6Um1tUQ?oc=5\" target=\"_blank\">CleanArc Data Centers on AI Power, Cooling and Energy</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Data Centre Magazine</font>",
+      "tier": "reported",
+      "feedId": "gn-cooling",
+      "region": "global",
+      "stream": "technology",
       "score": 2,
       "breaking": false
     },
@@ -868,7 +972,7 @@
       "feedId": "gn-grid-global",
       "region": "global",
       "stream": "policy",
-      "score": 7,
+      "score": 1,
       "breaking": false
     },
     {
@@ -881,7 +985,7 @@
       "feedId": "gn-aeso",
       "region": "alberta",
       "stream": "news",
-      "score": 8,
+      "score": 2,
       "breaking": false
     },
     {
@@ -894,7 +998,7 @@
       "feedId": "gn-gov-launch",
       "region": "canada",
       "stream": "regulation",
-      "score": 5,
+      "score": -1,
       "breaking": false
     },
     {
@@ -907,7 +1011,7 @@
       "feedId": "dck",
       "region": "global",
       "stream": "projects",
-      "score": 2,
+      "score": -4,
       "breaking": false
     },
     {
@@ -920,7 +1024,7 @@
       "feedId": "dck",
       "region": "global",
       "stream": "news",
-      "score": 2,
+      "score": -4,
       "breaking": false
     },
     {
@@ -933,7 +1037,7 @@
       "feedId": "dck",
       "region": "global",
       "stream": "news",
-      "score": 2,
+      "score": -4,
       "breaking": false
     },
     {
@@ -946,7 +1050,7 @@
       "feedId": "gn-dc-alberta",
       "region": "alberta",
       "stream": "regulation",
-      "score": 11,
+      "score": 5,
       "breaking": false
     },
     {
@@ -959,7 +1063,7 @@
       "feedId": "gn-gov-launch",
       "region": "canada",
       "stream": "regulation",
-      "score": 7,
+      "score": 1,
       "breaking": false
     },
     {
@@ -972,7 +1076,7 @@
       "feedId": "gn-sovereign-ai",
       "region": "canada",
       "stream": "news",
-      "score": 5,
+      "score": -1,
       "breaking": false
     },
     {
@@ -985,7 +1089,20 @@
       "feedId": "gn-gov-launch",
       "region": "canada",
       "stream": "policy",
-      "score": 7,
+      "score": 1,
+      "breaking": false
+    },
+    {
+      "title": "Cooling Systems for High-Density Data Centers - Mexico Business News",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQYk03NFdfOV82YmN2MGp3MFpPeURxSU9jY3d2a1N1WlBmakpNN3N4XzEwVHliN3JNUzB6Qkp0QjhMcEtRYThudzNMaGU0LUM5bXN3bkVZVkZ1d3J0d2d2NXI0ZFE3UzNMVjVOaGhOX1NZdlJ2N3Z0VndWTlI0STBvM0R1YmlTbDNXRXVWcWdlaEhTenc?oc=5",
+      "source": "Mexico Business News",
+      "published": "2026-12-08T14:12:30.000Z",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMikwFBVV95cUxQYk03NFdfOV82YmN2MGp3MFpPeURxSU9jY3d2a1N1WlBmakpNN3N4XzEwVHliN3JNUzB6Qkp0QjhMcEtRYThudzNMaGU0LUM5bXN3bkVZVkZ1d3J0d2d2NXI0ZFE3UzNMVjVOaGhOX1NZdlJ2N3Z0VndWTlI0STBvM0R1YmlTbDNXRXVWcWdlaEhTenc?oc=5\" target=\"_blank\">Cooling Systems for High-Density Data Centers</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Mexico Business News</font>",
+      "tier": "reported",
+      "feedId": "gn-cooling",
+      "region": "global",
+      "stream": "technology",
+      "score": -4,
       "breaking": false
     },
     {
@@ -1002,6 +1119,19 @@
       "breaking": false
     },
     {
+      "title": "Green, High-Density AI Data Centers Help Ease Resident Opposition in Singapore - 매일경제",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5RRFR5NDJhZk9jV1JmUVUwbGhnakpwQkp0d3hOaWlhRmxzRi1hOFM0SXlnUnM2bXVwR042bElMcXM4NDRyQ0dla183Vm1kZm0tek5n?oc=5",
+      "source": "매일경제",
+      "published": "2026-12-08T08:25:45.000Z",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiU0FVX3lxTE5RRFR5NDJhZk9jV1JmUVUwbGhnakpwQkp0d3hOaWlhRmxzRi1hOFM0SXlnUnM2bXVwR042bElMcXM4NDRyQ0dla183Vm1kZm0tek5n?oc=5\" target=\"_blank\">Green, High-Density AI Data Centers Help Ease Resident Opposition in Singapore</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">매일경제</font>",
+      "tier": "reported",
+      "feedId": "gn-cooling",
+      "region": "global",
+      "stream": "technology",
+      "score": -4,
+      "breaking": false
+    },
+    {
       "title": "Petersburg Assembly advances proposed data center moratorium to a final vote - KFSK",
       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNYkhOZFNtNXFLSWQ0aFJHVDB6TFdQZlJJMHdPU0V6azFGRXBuSEFUMGczcUt6ZzJXblhQSGxlLXlvMnNNRWp4NVpoQm9WMExnVlJwQ052T2xDeTZIZFlucVgtVTJWX3RvZUFJUVk4ajUyQ1JwYzZTeVZYSFNaNC1tU183N05SSVRJVndJTlZEdVRCRmhESGd0QkEyS1poSXJzWU13WS1qSDZtakZfMnc?oc=5",
       "source": "KFSK",
@@ -1012,6 +1142,32 @@
       "region": "global",
       "stream": "policy",
       "score": 3,
+      "breaking": false
+    },
+    {
+      "title": "Building envelope design impacts data center cooling demand - ET Datacenters",
+      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPTnRKc0ROMUU1TDQ0blNMODlKVVRieVc0NTBKSU9sRzZRQ1A3R1J4Q3pfRGxpRVFyWFNoenhpRWd0OGtDbk1XTjNYWERyMFdSRzE3NFQzRElhV2pWY0x5S1JpYTl1M3JHczR0Uklzd29yUUZpRG9kd0hwOU0zM2h3bGlldEh1RF9QQmtzcVFFWU9XUGJTLVhQRlV1R1BqMUF5UWdpMkJ3QXRtUll6T3pIMno1YmhwNDVadDR6MUxfbHNGa3U4R2VabWsydFY0U0cyQkt0emZDVUgxQTYtSDJtSlZ4MUN4MzQ50gHuAUFVX3lxTE9oQndXYTlUWk1ma1h0Z3NtODVXM2E3ZW5wN2tLdWxBak5BUEpvVnB1alFOeU9faHNGdXMyaWhTSjJpQ3Y4T1lSaDhsekJ2NnNSYUZmVFUwbXRvM1lwcFlGYzdCdWJsZGkzejlndHZsRTFONUt0RnlJaEFMMVFoa2xiNVFjcEN3TkJTSWhXUkR6LW45YklEcE9GbjhoN2hJUjZBOGJlQ1J5OXMzZ2ZGSjZBLTlMOWJ2ZmtocWUzallhUXFaa25xYVRHZlBWbmZYNDNlU3pocVpEZUxwdzN1T1c2RHA4bUd6RjRzXzRVU1E?oc=5",
+      "source": "ET Datacenters",
+      "published": "2026-12-08T07:54:15.000Z",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMi6AFBVV95cUxPTnRKc0ROMUU1TDQ0blNMODlKVVRieVc0NTBKSU9sRzZRQ1A3R1J4Q3pfRGxpRVFyWFNoenhpRWd0OGtDbk1XTjNYWERyMFdSRzE3NFQzRElhV2pWY0x5S1JpYTl1M3JHczR0Uklzd29yUUZpRG9kd0hwOU0zM2h3bGlldEh1RF9QQmtzcVFFWU9XUGJTLVhQRlV1R1BqMUF5UWdpMkJ3QXRtUll6T3pIMno1YmhwNDVadDR6MUxfbHNGa3U4R2VabWsydFY0U0cyQkt0emZDVUgxQTYtSDJtSlZ4MUN4MzQ50gHuAUFVX3lxTE9oQndXYTlUWk1ma1h0Z3NtOD",
+      "tier": "reported",
+      "feedId": "gn-cooling",
+      "region": "global",
+      "stream": "regulation",
+      "score": -4,
+      "breaking": false
+    },
+    {
+      "title": "Sovereign AI: How Governments Are Building National Computing Infrastructure - Kings Research",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1WSUtmWGNYajZXTEw2N2RrNWRtdVN6SjJjYV9oNkZOcTZwVVgtbjhnaW5UcldwZXNZdnU4em9mOFBzaTBFSnhkb0ZGdmtSSHBjM2FvQXRxNDBEQmRELVAxVmJJRnBueUxkZ2M1cktNM2NOM0hYckk3LQ?oc=5",
+      "source": "Kings Research",
+      "published": "2026-12-08T05:24:55.000Z",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMieEFVX3lxTE1WSUtmWGNYajZXTEw2N2RrNWRtdVN6SjJjYV9oNkZOcTZwVVgtbjhnaW5UcldwZXNZdnU4em9mOFBzaTBFSnhkb0ZGdmtSSHBjM2FvQXRxNDBEQmRELVAxVmJJRnBueUxkZ2M1cktNM2NOM0hYckk3LQ?oc=5\" target=\"_blank\">Sovereign AI: How Governments Are Building National Computing Infrastructure</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Kings Research</font>",
+      "tier": "reported",
+      "feedId": "gn-sovereign-ai",
+      "region": "canada",
+      "stream": "projects",
+      "score": -1,
       "breaking": false
     },
     {
@@ -1054,19 +1210,6 @@
       "breaking": false
     },
     {
-      "title": "Data Center Large-Load Tariffs Explained: Who Pays for Power, Grid Connections, and the 2027 Rules - Environment+Energy Leader",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOZ3pGbGpYTlEybm16UU9TdTloTHJmcXpzR2RVQ1dZNHo5MGo0bXd1TXBNaUwxazItVVo4azNGYzBhS0JremZsWktWQTVWZk1UNDV4ZU0tMDU5SWUtUFVuM0pzdDJXTVp4VUh4ekgzM2xIV09hSi1GY09RQzFtRUhkUmhMNlQyMHhvTHhJSXhUcGUyUkVqT1RqVWlJaw?oc=5",
-      "source": "Environment+Energy Leader",
-      "published": "2026-12-07T19:10:00.000Z",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMimwFBVV95cUxOZ3pGbGpYTlEybm16UU9TdTloTHJmcXpzR2RVQ1dZNHo5MGo0bXd1TXBNaUwxazItVVo4azNGYzBhS0JremZsWktWQTVWZk1UNDV4ZU0tMDU5SWUtUFVuM0pzdDJXTVp4VUh4ekgzM2xIV09hSi1GY09RQzFtRUhkUmhMNlQyMHhvTHhJSXhUcGUyUkVqT1RqVWlJaw?oc=5\" target=\"_blank\">Data Center Large-Load Tariffs Explained: Who Pays for Power, Grid Connections, and the 2027 Rules</a>&nbsp;&nbsp;<fo",
-      "tier": "reported",
-      "feedId": "gn-grid-global",
-      "region": "global",
-      "stream": "regulation",
-      "score": -4,
-      "breaking": false
-    },
-    {
       "title": "45Drives Selected for Government of Canada's PISA 2.0 to Advance Canadian Sovereign IT Infrastructure - TradingView",
       "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPMFJ0RlRJeUNRTWtSVTh0a3d6bUt6Q08xODFoS1JaaXY0QTJEYWtDOFc5Nzd1Y2RseU5md202Z0NjbVYtVllTQXJDbUdHaXBjN2NVMEpDTThrNWNVZU9nVmlzSjFNYmpXOS1JUXdOUFI3YWt2SDJDeEd0ZkxQZ3kxUUlsRkg4YTBHWFExUDQtN2dwOVU4VjEtMkJKVDhCUXB4cXNEVG13QTBvaE94aHpmRk1TWmJPaGRSZ2FGSG5rVDNSZzVpbFZRWkNaakdWcGVpVG11SEtNS25XTV8xLTRpa0JvdDFLRGk5bTFR?oc=5",
       "source": "TradingView",
@@ -1090,19 +1233,6 @@
       "region": "global",
       "stream": "projects",
       "score": 0,
-      "breaking": false
-    },
-    {
-      "title": "Rayleus Brings Canadian-Owned AI Compute Online in Calgary as Ottawa Commits $1 Billion to Sovereign Computing - GlobeNewswire",
-      "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNb3l1b1VKWE5fU1FTeFZocXNYWWJRZ3AydjkybTN2ay1GNmwzUENmTXcwdWxZSkFXYWxuT1NNOWhQZ0N3QXFKbmNyaExwRURnLW9nRnZHcXZTVEhWVno5OUlKUEdBdFZFV3RKT20zZXFra2JybHM4TW5ZTnlsMzAtNkRWTElPUk5GRkdGWnZ1UEs4U09IUVlMTjNnOE1rNXlvcTRrN3kxMGlyTUlWaURiUFktWjJfdkZLR1pkUzZjVnZjVVBMNDF2VUxpcC1mZTBvRFNiVDZ5SnpKMTJCaktheXNuVXhxdXFtNzZLVS03QUs1Wkl4MFIwMm82Zjc1eFBzdUFZRnRLa2Izai1SWVE?oc=5",
-      "source": "GlobeNewswire",
-      "published": "2026-12-07T13:00:00.000Z",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMijgJBVV95cUxNb3l1b1VKWE5fU1FTeFZocXNYWWJRZ3AydjkybTN2ay1GNmwzUENmTXcwdWxZSkFXYWxuT1NNOWhQZ0N3QXFKbmNyaExwRURnLW9nRnZHcXZTVEhWVno5OUlKUEdBdFZFV3RKT20zZXFra2JybHM4TW5ZTnlsMzAtNkRWTElPUk5GRkdGWnZ1UEs4U09IUVlMTjNnOE1rNXlvcTRrN3kxMGlyTUlWaURiUFktWjJfdkZLR1pkUzZjVnZjVVBMNDF2VUxpcC1mZTBvRFNiVDZ5SnpKMTJCaktheXNuVXhxdXFtNzZLVS03QUs1Wkl4MFIwMm82Zjc1eFBzdUFZRn",
-      "tier": "reported",
-      "feedId": "gn-sovereign-ai",
-      "region": "alberta",
-      "stream": "market",
-      "score": 2,
       "breaking": false
     },
     {
@@ -1132,19 +1262,6 @@
       "breaking": false
     },
     {
-      "title": "Natural gas demand exceeding all forecasts, TC Energy CEO observes - The Globe and Mail",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQS3l5NVlWS295N0hzUlNXYW8tckdUUnBVZXkwa1JLYmpoWXhSSXhfeUJERVFwcGt6WmoxVDFER1AyQ0E0dmF4UzhfamUtajBhUWozM2ZfaWQtLUtOTmVtSi1BdnpIbE5aRVF5MEtyWUh6cjZJcnFwWWtKaURRTFllSFZQREZPWFl0Ync?oc=5",
-      "source": "The Globe and Mail",
-      "published": "2026-12-04T23:53:43.000Z",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiigFBVV95cUxQS3l5NVlWS295N0hzUlNXYW8tckdUUnBVZXkwa1JLYmpoWXhSSXhfeUJERVFwcGt6WmoxVDFER1AyQ0E0dmF4UzhfamUtajBhUWozM2ZfaWQtLUtOTmVtSi1BdnpIbE5aRVF5MEtyWUh6cjZJcnFwWWtKaURRTFllSFZQREZPWFl0Ync?oc=5\" target=\"_blank\">Natural gas demand exceeding all forecasts, TC Energy CEO observes</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Globe and Mail</font>",
-      "tier": "reported",
-      "feedId": "gn-aer",
-      "region": "alberta",
-      "stream": "news",
-      "score": 2,
-      "breaking": false
-    },
-    {
       "title": "Data Centre State Of Play: November 2026 - Legal 500",
       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPTUNCOElibWxDN094NnhFbjJOazdfSmFtRVA0dWNuVDRtaE14Qzh2MExSd3BfdmJzNmxGd2NxcWs4dFlOalpwMHJNdVRwbHc4cEtIT2dmZXdzZlVHdFp4cDBHVndKTE5xbjVJQkVKOXVJcjVOZ3BUVW44d3pyTzFQblhnMnBkN0NnLXk3OFlQQS0xbjgyOFpybl9BWXZWd3p6LVJzZTJmTU8tZk9DM2c?oc=5",
       "source": "Legal 500",
@@ -1168,6 +1285,32 @@
       "region": "canada",
       "stream": "policy",
       "score": 3,
+      "breaking": false
+    },
+    {
+      "title": "The ‘closed-loop cooling’ myth: What the label gets wrong about data center water use - About Amazon",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPeDB1SUpUWExzMzNDZXhQeDNSX2NnaEM0WU5CbWdDOHNLUWxabXMwbGgtM1lmaWZpTmRpakkyZlBOeS1QSzdLSDVkblFONVdIMk9YaTZBekxlbzRpbzBWNUNpaXhUMmUwQTBQVkoxM19sVGdYaTlxZDZpcG0xbGFLUGI3Um9aQlBCTVNsdlZOdWV2NHNoa2dlTU1mVmFfRjlaekJidFpR?oc=5",
+      "source": "About Amazon",
+      "published": "2026-12-04T14:00:09.000Z",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMipgFBVV95cUxPeDB1SUpUWExzMzNDZXhQeDNSX2NnaEM0WU5CbWdDOHNLUWxabXMwbGgtM1lmaWZpTmRpakkyZlBOeS1QSzdLSDVkblFONVdIMk9YaTZBekxlbzRpbzBWNUNpaXhUMmUwQTBQVkoxM19sVGdYaTlxZDZpcG0xbGFLUGI3Um9aQlBCTVNsdlZOdWV2NHNoa2dlTU1mVmFfRjlaekJidFpR?oc=5\" target=\"_blank\">The ‘closed-loop cooling’ myth: What the label gets wrong about data center water use</a>&nbsp;&nbsp;<f",
+      "tier": "reported",
+      "feedId": "gn-cooling",
+      "region": "global",
+      "stream": "technology",
+      "score": -4,
+      "breaking": false
+    },
+    {
+      "title": "How Amazon cools data centers without water 90% of the year - About Amazon",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQa2RqczF4bUpaRWxDY0RleHI0TUdZQzgxcnMwMFhJaHpmZm1ZMkhCXzZZdmdTV3NLSkZXVm1pY2JxNjEtWTF2NGxMR1Q4Zlp1RWxycF9qUnBlQ05BdWd4RGJRbmJBWjFmY2h3TW1obFRZTDR5MFYtR2lZa0xwRkxDU1A3XzJhR1N4U3o5dWUyS1Btdw?oc=5",
+      "source": "About Amazon",
+      "published": "2026-12-04T14:00:05.000Z",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMikgFBVV95cUxQa2RqczF4bUpaRWxDY0RleHI0TUdZQzgxcnMwMFhJaHpmZm1ZMkhCXzZZdmdTV3NLSkZXVm1pY2JxNjEtWTF2NGxMR1Q4Zlp1RWxycF9qUnBlQ05BdWd4RGJRbmJBWjFmY2h3TW1obFRZTDR5MFYtR2lZa0xwRkxDU1A3XzJhR1N4U3o5dWUyS1Btdw?oc=5\" target=\"_blank\">How Amazon cools data centers without water 90% of the year</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">About Amazon</font>",
+      "tier": "reported",
+      "feedId": "gn-cooling",
+      "region": "global",
+      "stream": "news",
+      "score": -4,
       "breaking": false
     },
     {
@@ -1236,10 +1379,23 @@
       "breaking": false
     },
     {
+      "title": "REVEALED: Alberta AI Data Centre Emissions Could Exceed Entire Oil Patch - DeSmog",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQNVc2M0wxUDBLNmpvYk5yVTBWREtDVWxNR09QUml4dUJMdG9uU1ZSOElWUWtoN1RMZUhJVWNmUTAwTExnM1ZwN19zUHZyM1JZWFBUQm1YRzBrNXM0U2dtT1phQVZHTGpITklsSFVHOU1hcVlIcHozR3ZqTzJyNEhSaUZLdEtCR0xZRG41RlVFWm01RFVCNHB0Y1Z6R3FYQnFURERpcnFhVnVKUQ?oc=5",
+      "source": "DeSmog",
+      "published": "2026-12-03T15:46:06.000Z",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqgFBVV95cUxQNVc2M0wxUDBLNmpvYk5yVTBWREtDVWxNR09QUml4dUJMdG9uU1ZSOElWUWtoN1RMZUhJVWNmUTAwTExnM1ZwN19zUHZyM1JZWFBUQm1YRzBrNXM0U2dtT1phQVZHTGpITklsSFVHOU1hcVlIcHozR3ZqTzJyNEhSaUZLdEtCR0xZRG41RlVFWm01RFVCNHB0Y1Z6R3FYQnFURERpcnFhVnVKUQ?oc=5\" target=\"_blank\">REVEALED: Alberta AI Data Centre Emissions Could Exceed Entire Oil Patch</a>&nbsp;&nbsp;<font col",
+      "tier": "reported",
+      "feedId": "gn-dc-alberta",
+      "region": "alberta",
+      "stream": "news",
+      "score": 2,
+      "breaking": false
+    },
+    {
       "title": "AI giant Anthropic posts data centre job for Alberta - Edmonton Journal",
       "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBiakg0d2l5ajF5LTJraUtNbFlJQ1QzZ1BtekJXbi03eG8ybHEyNS1jaTA2R3ZlRkZSNTFBSklwcFhTNXFDd3dyQ2RaSzNJdmVjNlhMQTYzMGRUTzgxS1hCV2RvVWw0ZjBtVGNwMXpQcDBPSGhpRlE4ZlhR?oc=5",
       "source": "Edmonton Journal",
-      "published": "2026-12-03T19:17:38.000Z",
+      "published": "2026-12-03T08:00:00.000Z",
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMiekFVX3lxTFBiakg0d2l5ajF5LTJraUtNbFlJQ1QzZ1BtekJXbi03eG8ybHEyNS1jaTA2R3ZlRkZSNTFBSklwcFhTNXFDd3dyQ2RaSzNJdmVjNlhMQTYzMGRUTzgxS1hCV2RvVWw0ZjBtVGNwMXpQcDBPSGhpRlE4ZlhR?oc=5\" target=\"_blank\">AI giant Anthropic posts data centre job for Alberta</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Edmonton Journal</font>",
       "tier": "reported",
       "feedId": "gn-dc-alberta",
@@ -1252,21 +1408,8 @@
       "title": "AI giant Anthropic posts data centre job for Alberta - Yahoo News Canada",
       "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1XaHB0UzhCRXMzOXNMV0N6cGFLRVNyRVFKTDBVZWd5TEVIeWN5WGEyREFrVDkxVmY5Q2FEbjVyYTFJWlJ4VnJjQnlGWHpVRmprWTY3YVMzQnFLVm5IUGcwTmM3RmFqRUFIcWt4NHZBVGdqUDZtcWZFd19n?oc=5",
       "source": "Yahoo News Canada",
-      "published": "2026-12-03T19:17:38.000Z",
+      "published": "2026-12-03T08:00:00.000Z",
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMiekFVX3lxTE1XaHB0UzhCRXMzOXNMV0N6cGFLRVNyRVFKTDBVZWd5TEVIeWN5WGEyREFrVDkxVmY5Q2FEbjVyYTFJWlJ4VnJjQnlGWHpVRmprWTY3YVMzQnFLVm5IUGcwTmM3RmFqRUFIcWt4NHZBVGdqUDZtcWZFd19n?oc=5\" target=\"_blank\">AI giant Anthropic posts data centre job for Alberta</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo News Canada</font>",
-      "tier": "reported",
-      "feedId": "gn-dc-alberta",
-      "region": "alberta",
-      "stream": "news",
-      "score": 2,
-      "breaking": false
-    },
-    {
-      "title": "REVEALED: Alberta AI Data Centre Emissions Could Exceed Entire Oil Patch - DeSmog",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQNVc2M0wxUDBLNmpvYk5yVTBWREtDVWxNR09QUml4dUJMdG9uU1ZSOElWUWtoN1RMZUhJVWNmUTAwTExnM1ZwN19zUHZyM1JZWFBUQm1YRzBrNXM0U2dtT1phQVZHTGpITklsSFVHOU1hcVlIcHozR3ZqTzJyNEhSaUZLdEtCR0xZRG41RlVFWm01RFVCNHB0Y1Z6R3FYQnFURERpcnFhVnVKUQ?oc=5",
-      "source": "DeSmog",
-      "published": "2026-12-03T15:46:06.000Z",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqgFBVV95cUxQNVc2M0wxUDBLNmpvYk5yVTBWREtDVWxNR09QUml4dUJMdG9uU1ZSOElWUWtoN1RMZUhJVWNmUTAwTExnM1ZwN19zUHZyM1JZWFBUQm1YRzBrNXM0U2dtT1phQVZHTGpITklsSFVHOU1hcVlIcHozR3ZqTzJyNEhSaUZLdEtCR0xZRG41RlVFWm01RFVCNHB0Y1Z6R3FYQnFURERpcnFhVnVKUQ?oc=5\" target=\"_blank\">REVEALED: Alberta AI Data Centre Emissions Could Exceed Entire Oil Patch</a>&nbsp;&nbsp;<font col",
       "tier": "reported",
       "feedId": "gn-dc-alberta",
       "region": "alberta",
@@ -1297,19 +1440,6 @@
       "feedId": "gn-grid-global",
       "region": "global",
       "stream": "policy",
-      "score": -4,
-      "breaking": false
-    },
-    {
-      "title": "Texas Large Loads: Only Half the Freeze Was Lifted, and the New Standard Interconnection Agreement Is Open for Comment - Foley & Lardner LLP",
-      "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPRU8tMDBCeXpERkNkRlU4V1ZZVU5GSTMtRm1helZoUk5hdERrSlJJaExla0ZIVFRodTdTLXh1Z3Y3ZWtxN21hQk1jWG12OEVDRU5NQjFlejlHUW1aUlcyTHNWTmZEMXoxQzRzekhnU09qMzQ2NmRCMlFYbnMzNzlXd25MamFFM0k3dWVBcmZZdjFfWnIxaldwOFlQR2NmcHlIUXhEdmh2NERXS1A5NFE3SE9fS2JhUFpzOTJPVjhKZ0JaNWFVai04aG92VTR0ejg5SEp1ODdqQmF4OXJheDZ0Y0t4ZkRPLXJsX1hERHhkY0doQzdaQXVFUVRMWkJYUQ?oc=5",
-      "source": "Foley & Lardner LLP",
-      "published": "2026-12-03T08:00:00.000Z",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMi_gFBVV95cUxPRU8tMDBCeXpERkNkRlU4V1ZZVU5GSTMtRm1helZoUk5hdERrSlJJaExla0ZIVFRodTdTLXh1Z3Y3ZWtxN21hQk1jWG12OEVDRU5NQjFlejlHUW1aUlcyTHNWTmZEMXoxQzRzekhnU09qMzQ2NmRCMlFYbnMzNzlXd25MamFFM0k3dWVBcmZZdjFfWnIxaldwOFlQR2NmcHlIUXhEdmh2NERXS1A5NFE3SE9fS2JhUFpzOTJPVjhKZ0JaNWFVai04aG92VTR0ejg5SEp1ODdqQmF4OXJheDZ0Y0t4ZkRPLXJsX1hERHhkY0doQzdaQXVFUVRMWkJYUQ?oc=5\" t",
-      "tier": "reported",
-      "feedId": "gn-grid-global",
-      "region": "global",
-      "stream": "news",
       "score": -4,
       "breaking": false
     },
@@ -1350,19 +1480,6 @@
       "region": "canada",
       "stream": "projects",
       "score": 3,
-      "breaking": false
-    },
-    {
-      "title": "Alberta tightens AI data center regulations amid concerns over rising electricity bills - arabcanadanews.ca",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQYWZQTVF3cS1wMjRSM2g2dlk1U1VCVDkyaHFpcllGdjdrQXl6dGJwOXpfcG9ZNkdhLVlQN1pJcl95LW5Sa2FRTmd2YUtaZ2pFbnhwUGtPdTBuM3ZEMHJmY05Tb1BYMVU1UWIxVGFMWHRRYXJDTHJEX0syWURuTjllZHpXSDlHckp5dHJ4SkFiTnZQYTdlVEl4QjRVc2VFRTlaYVR0c0lqYU9ybllGT09jVUlvbmdsXy00OEZ0X0xJeU4wdw?oc=5",
-      "source": "arabcanadanews.ca",
-      "published": "2026-12-02T17:52:48.000Z",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiwgFBVV95cUxQYWZQTVF3cS1wMjRSM2g2dlk1U1VCVDkyaHFpcllGdjdrQXl6dGJwOXpfcG9ZNkdhLVlQN1pJcl95LW5Sa2FRTmd2YUtaZ2pFbnhwUGtPdTBuM3ZEMHJmY05Tb1BYMVU1UWIxVGFMWHRRYXJDTHJEX0syWURuTjllZHpXSDlHckp5dHJ4SkFiTnZQYTdlVEl4QjRVc2VFRTlaYVR0c0lqYU9ybllGT09jVUlvbmdsXy00OEZ0X0xJeU4wdw?oc=5\" target=\"_blank\">Alberta tightens AI data center regulations amid concerns over ri",
-      "tier": "reported",
-      "feedId": "gn-dc-alberta",
-      "region": "alberta",
-      "stream": "regulation",
-      "score": 5,
       "breaking": false
     },
     {
@@ -1418,6 +1535,19 @@
       "breaking": false
     },
     {
+      "title": "Schneider Electric Q&A: How AI and liquid cooling are reshaping data centre design - Data Centre Solutions",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPTnpjMjYwOThOekVvUlJzTF95WkMyTUtMTF8yRG1fMmxjNEdRaWw3Q0pGZHEtVmF1SmxvOXhHbFdjeEtUSjYwRXZJaVBhRFUwamtvaVcyNFp3dUJocmhXQmZQZU0zaTBUVkdEZWptMFE2alJQd2pNcDR6TUdObGZHUm9xRGxHU25nVzVNUTFmckhCNFZRck1aSlo4MXp4RzF4STBUMTQtdUJoUjVYWkxaREtNdlhsb2tSQXVBNW13?oc=5",
+      "source": "Data Centre Solutions",
+      "published": "2026-12-02T16:12:41.000Z",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMivgFBVV95cUxPTnpjMjYwOThOekVvUlJzTF95WkMyTUtMTF8yRG1fMmxjNEdRaWw3Q0pGZHEtVmF1SmxvOXhHbFdjeEtUSjYwRXZJaVBhRFUwamtvaVcyNFp3dUJocmhXQmZQZU0zaTBUVkdEZWptMFE2alJQd2pNcDR6TUdObGZHUm9xRGxHU25nVzVNUTFmckhCNFZRck1aSlo4MXp4RzF4STBUMTQtdUJoUjVYWkxaREtNdlhsb2tSQXVBNW13?oc=5\" target=\"_blank\">Schneider Electric Q&A: How AI and liquid cooling are reshaping data ce",
+      "tier": "reported",
+      "feedId": "gn-cooling",
+      "region": "global",
+      "stream": "technology",
+      "score": -4,
+      "breaking": false
+    },
+    {
       "title": "Why Data Centers Create More Jobs Than You Think",
       "url": "https://www.datacenterknowledge.com/data-center-career-development/why-data-centers-create-more-jobs-than-you-think",
       "source": "datacenterknowledge.com",
@@ -1457,16 +1587,16 @@
       "breaking": false
     },
     {
-      "title": "Proposed data centre near Red Deer nixed by county council - CTV News",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQWWQwWWFhZkJVTUZyNTM1OTdqeE1aQm1TSEIxY3UtYzgzVGZjcmlSNmJiZm1LZVJxcmdib25yNnpyWTY0aEFTeDU5NE1PRVJPdndLc095Q3VnLVJGYUlBN0RTdENWTjRjdGhaQ2Y3aEFPMXNfb01EbVZMNTE4eEFjX3AyWUdyNmtSVEhUQTNIOFNVd181VTZ6MkJ0S2J0c0p3?oc=5",
-      "source": "CTV News",
+      "title": "Why liquid cooling is changing the power equation for AI data centres - Data Centre Solutions",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPclRrUmdBRWxUdi1EMk5aM0VSamctU0E3NllsWnV6dloxU2NBbHNiY0U1RHZvOFV3S1gzUXdFX2tZM1RFcVBJd0xjOUg2b3FDa09pOWdVeXVVTEI1YjA5eXRJdGVpSV9SRENXV1BVbmEwVXd4T25fRUpKVnAwZVd1NkR1TXJOSFZGdkJFaFRsSnlRc0gtN20xb2RVM2ptcmY1Qmt0Y0Z4bU5reW5CUjJF?oc=5",
+      "source": "Data Centre Solutions",
       "published": "2026-12-02T08:00:00.000Z",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMioAFBVV95cUxQWWQwWWFhZkJVTUZyNTM1OTdqeE1aQm1TSEIxY3UtYzgzVGZjcmlSNmJiZm1LZVJxcmdib25yNnpyWTY0aEFTeDU5NE1PRVJPdndLc095Q3VnLVJGYUlBN0RTdENWTjRjdGhaQ2Y3aEFPMXNfb01EbVZMNTE4eEFjX3AyWUdyNmtSVEhUQTNIOFNVd181VTZ6MkJ0S2J0c0p3?oc=5\" target=\"_blank\">Proposed data centre near Red Deer nixed by county council</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">CTV News</font>",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMirwFBVV95cUxPclRrUmdBRWxUdi1EMk5aM0VSamctU0E3NllsWnV6dloxU2NBbHNiY0U1RHZvOFV3S1gzUXdFX2tZM1RFcVBJd0xjOUg2b3FDa09pOWdVeXVVTEI1YjA5eXRJdGVpSV9SRENXV1BVbmEwVXd4T25fRUpKVnAwZVd1NkR1TXJOSFZGdkJFaFRsSnlRc0gtN20xb2RVM2ptcmY1Qmt0Y0Z4bU5reW5CUjJF?oc=5\" target=\"_blank\">Why liquid cooling is changing the power equation for AI data centres</a>&nbsp;&nbsp;<font ",
       "tier": "reported",
-      "feedId": "gn-sturgeon",
-      "region": "alberta",
-      "stream": "municipal",
-      "score": 4,
+      "feedId": "gn-cooling",
+      "region": "global",
+      "stream": "technology",
+      "score": -4,
       "breaking": false
     },
     {
@@ -1535,19 +1665,6 @@
       "breaking": false
     },
     {
-      "title": "The Three Branches of Digital Sovereignty: Why the Government’s New Definition of Sovereign AI Compute Falls Short on Data Sovereignty - Michael Geist -",
-      "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPOUdzUFNvUjRvR1JLR2wwT2h6R001TnlBbGJsRVl2ZkJiNTI1N29wYTB3bTRCYk1aR3NZVS1WTVBfNVFhLWNGSjhJc1JDZWdMWk5CYzNIVGZBb3AtQVYtZkN0cTlGYW9ZTXhRbGFNOUxVQWR2Nm1TSXVTUUlObzI1dVI3QjQwMXpnbE0xVm1lSnNmRkwwc0hwUktudS1HTVhUYmFnRkQxZDNrRWVsN2paSm9ST284SW5NVUFFNkVYMTBncFhuMHRiM2pZSzNYX2FiTEZvYzdaN3lyUWN2Z0xuT3Fya19oLXgxTVRueGoxOE04aEp3bmloWndVS1ZfQQ?oc=5",
-      "source": "Michael Geist -",
-      "published": "2026-12-01T14:02:23.000Z",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMi_gFBVV95cUxPOUdzUFNvUjRvR1JLR2wwT2h6R001TnlBbGJsRVl2ZkJiNTI1N29wYTB3bTRCYk1aR3NZVS1WTVBfNVFhLWNGSjhJc1JDZWdMWk5CYzNIVGZBb3AtQVYtZkN0cTlGYW9ZTXhRbGFNOUxVQWR2Nm1TSXVTUUlObzI1dVI3QjQwMXpnbE0xVm1lSnNmRkwwc0hwUktudS1HTVhUYmFnRkQxZDNrRWVsN2paSm9ST284SW5NVUFFNkVYMTBncFhuMHRiM2pZSzNYX2FiTEZvYzdaN3lyUWN2Z0xuT3Fya19oLXgxTVRueGoxOE04aEp3bmloWndVS1ZfQQ?oc=5\" t",
-      "tier": "reported",
-      "feedId": "gn-sovereign-ai",
-      "region": "canada",
-      "stream": "news",
-      "score": -1,
-      "breaking": false
-    },
-    {
       "title": "AI Data Centres Invade Alberta - Alberta Views",
       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBkbVhnSHNQdnVVMlFxN2xNenkwbHVTWkN4VDQ0S3Y2Y1kzelNVcVFXaWh4TkR4bmlxaHIyb2N1YkFYVVhqdURVLUtzR082Vk5uY2h0cWtyZ2tDbE4tVTJackdoLVdhQQ?oc=5",
       "source": "Alberta Views",
@@ -1561,16 +1678,16 @@
       "breaking": false
     },
     {
-      "title": "Canada’s Ontario releases AI industrial strategy and data centre playbook - Digital Watch Observatory",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQV3h3ZjRlWHZYWXo2ZjNKZDg2dk1iNC16Z01UV3p5S1hlQTFybkNtT1cwNUhyb0ZfbE11dGZQXzM3NkxId0tkOWxJZVNnUHR3MXphQlNiSGllRDB1LVBsY1hiUFlNSmZEMFZvREgxWk1mMGVxa1JZVHlfWC1Fc0kwbw?oc=5",
-      "source": "Digital Watch Observatory",
-      "published": "2026-12-01T07:10:34.000Z",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMigAFBVV95cUxQV3h3ZjRlWHZYWXo2ZjNKZDg2dk1iNC16Z01UV3p5S1hlQTFybkNtT1cwNUhyb0ZfbE11dGZQXzM3NkxId0tkOWxJZVNnUHR3MXphQlNiSGllRDB1LVBsY1hiUFlNSmZEMFZvREgxWk1mMGVxa1JZVHlfWC1Fc0kwbw?oc=5\" target=\"_blank\">Canada’s Ontario releases AI industrial strategy and data centre playbook</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Digital Watch Observatory</font>",
+      "title": "Why AI Data Centers Demand an Integrated Power and Cooling Strategy - Data Center Frontier",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPWEFiQmlFZHhEUk9sOWQ3cVFCczY2SWs0SzBydGx6cVpoclluWU1yeWdTQ3lFeXVObGNwaTFOMHpoRFdRNTdpVXVkUXBnSkNIQktTd2ZIWFBIRXdwUGNPUzRfamxONjBsZFpLVkZqUzZkSjhuSHI0VHZ2M0FtazBKY054NDVvSWRtM09GNkRFOXFpZW5qeDNmcGpwX1UzcEJ4ZVFJQjFlb0Vlby1vR0QtUThnUk9QT2d4VkhWcjNlQno2bmtQVURQVw?oc=5",
+      "source": "Data Center Frontier",
+      "published": "2026-12-01T06:02:18.000Z",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiyAFBVV95cUxPWEFiQmlFZHhEUk9sOWQ3cVFCczY2SWs0SzBydGx6cVpoclluWU1yeWdTQ3lFeXVObGNwaTFOMHpoRFdRNTdpVXVkUXBnSkNIQktTd2ZIWFBIRXdwUGNPUzRfamxONjBsZFpLVkZqUzZkSjhuSHI0VHZ2M0FtazBKY054NDVvSWRtM09GNkRFOXFpZW5qeDNmcGpwX1UzcEJ4ZVFJQjFlb0Vlby1vR0QtUThnUk9QT2d4VkhWcjNlQno2bmtQVURQVw?oc=5\" target=\"_blank\">Why AI Data Centers Demand an Integrated Power and Coolin",
       "tier": "reported",
-      "feedId": "gn-canada-dc",
-      "region": "canada",
+      "feedId": "gn-cooling",
+      "region": "global",
       "stream": "policy",
-      "score": -1,
+      "score": -4,
       "breaking": false
     },
     {
@@ -1620,19 +1737,6 @@
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMiwgFBVV95cUxQODhCNzJqZGJacnZmYVItMnhQcjdGMS1McTRSU3I3MFc1UlhLR0lsRTFwaWppS2tiVHBPem9vbmpySnY2LWVMRFRXenRCR3R5eXFmdUhkaHl6UVBCZ0ViUUFJSXJMVm1hVjAtb1o1NDQ3a09abGxjYnlkWEZna3QyOWNYbHlsQ2xlZWdhd3A2UG1uNUV1c2cyWmJQZ0d3eDA0cndDX0o2N2REYVp3ZWhtTk5FVU1mM1A5QnV6MVBSZnpoUQ?oc=5\" target=\"_blank\">Town hall on central Alberta data centre | CTV News Red Deer for ",
       "tier": "reported",
       "feedId": "gn-dc-alberta",
-      "region": "alberta",
-      "stream": "news",
-      "score": 2,
-      "breaking": false
-    },
-    {
-      "title": "18-year-old killed in crash west of Edmonton - CTV News",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOZUtubUlBU1k4NzJIbUJIT2lBeHd2cWYwM291aDRpWXV3b0tKaUJTa1dLb3pwdWRXTm1RQm0ybXNxMzNlQ3pBNGNTaTRocXBubjZHZjhUODh4R0FXd3lVUGRHRFpKUFBHS29YZGRfa3ROTGtpWlpLX3JXc0w5WHZlbXVZM012dmI2QzVZX19B?oc=5",
-      "source": "CTV News",
-      "published": "2026-11-30T08:00:00.000Z",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMijgFBVV95cUxOZUtubUlBU1k4NzJIbUJIT2lBeHd2cWYwM291aDRpWXV3b0tKaUJTa1dLb3pwdWRXTm1RQm0ybXNxMzNlQ3pBNGNTaTRocXBubjZHZjhUODh4R0FXd3lVUGRHRFpKUFBHS29YZGRfa3ROTGtpWlpLX3JXc0w5WHZlbXVZM012dmI2QzVZX19B?oc=5\" target=\"_blank\">18-year-old killed in crash west of Edmonton</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">CTV News</font>",
-      "tier": "reported",
-      "feedId": "gn-parkland",
       "region": "alberta",
       "stream": "news",
       "score": 2,
@@ -1730,6 +1834,19 @@
       "breaking": false
     },
     {
+      "title": "Google Hits 1.09 PUE as Meta, AWS Push AI Cooling - shattered.io",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxORXJQYWs0QXNTT1l5QWJ5dFpjU3BHcUhWajdLUk14VFNST2o0alZxX3ZRWVNaVnpVcHJYc0U4Z3ZSQS1fZ0JTYVJKRDVkVDEtR2ROU1RNMUpuTVhyejY5N3BMWEVVb3dZV0h5c2h3MGUwdnBWOGtHYUpOQTF5TzlPOXRiTV81Y2poRllZ?oc=5",
+      "source": "shattered.io",
+      "published": "2026-11-28T08:00:00.000Z",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiiwFBVV95cUxORXJQYWs0QXNTT1l5QWJ5dFpjU3BHcUhWajdLUk14VFNST2o0alZxX3ZRWVNaVnpVcHJYc0U4Z3ZSQS1fZ0JTYVJKRDVkVDEtR2ROU1RNMUpuTVhyejY5N3BMWEVVb3dZV0h5c2h3MGUwdnBWOGtHYUpOQTF5TzlPOXRiTV81Y2poRllZ?oc=5\" target=\"_blank\">Google Hits 1.09 PUE as Meta, AWS Push AI Cooling</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">shattered.io</font>",
+      "tier": "reported",
+      "feedId": "gn-cooling",
+      "region": "global",
+      "stream": "technology",
+      "score": -4,
+      "breaking": false
+    },
+    {
       "title": "Charging ahead: Bill 42 and the future of data centres in Alberta - Osler, Hoskin & Harcourt LLP",
       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPZjM4ZDdnMC1sYlJiUENfcmFfOEJPSFR6X0gzd2RtdUlSbUxkaERNVGoxMzJpbHEtdndiY2FKV3lNa2hoRGJPRjFQLWJxb2p5ZDR6ZkNJX2RuMXRJbFdPSE9tRFQ0bDYtQUpSNkdWZWsxVFFlWjdhSFNLOHZTNHFwU2poQTlDSXF5V1NNRkhRQTdQdlpUMEZNYnktNmozbjc4MFNoSFNwTEN5MWM?oc=5",
       "source": "Osler, Hoskin & Harcourt LLP",
@@ -1795,19 +1912,6 @@
       "breaking": false
     },
     {
-      "title": "Aon launches surety program to ease data centre grid-connection costs - Data Centre Solutions",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNbHJzbXV0eFNXenJHUmJtZ29wVXNLc3JZOHhULWVWZmItNDNMay10cFRmZTQwdXFxSHg1Y25RS2l6alU3VTV3WDlCaHVNT1dWcTgtUXppTGp6NTFIQW9sM0dMU2dud0dlYmkzOFRsczZzLTllNVRiTFdRcjNsMlByR0FwOEU4Zm5BaXAzUlhMS1VwSVY2RTJoMElVR2NyTHkxclB1UTZReTRGMUdIYTNmelpRUmluRVdGNkdr?oc=5",
-      "source": "Data Centre Solutions",
-      "published": "2026-11-27T12:01:51.000Z",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiuwFBVV95cUxNbHJzbXV0eFNXenJHUmJtZ29wVXNLc3JZOHhULWVWZmItNDNMay10cFRmZTQwdXFxSHg1Y25RS2l6alU3VTV3WDlCaHVNT1dWcTgtUXppTGp6NTFIQW9sM0dMU2dud0dlYmkzOFRsczZzLTllNVRiTFdRcjNsMlByR0FwOEU4Zm5BaXAzUlhMS1VwSVY2RTJoMElVR2NyTHkxclB1UTZReTRGMUdIYTNmelpRUmluRVdGNkdr?oc=5\" target=\"_blank\">Aon launches surety program to ease data centre grid-connection costs</a>&n",
-      "tier": "reported",
-      "feedId": "gn-grid-global",
-      "region": "global",
-      "stream": "policy",
-      "score": -2,
-      "breaking": false
-    },
-    {
       "title": "Canadian govt boosts investment in AI Compute Access Fund - Telecompaper",
       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQblB1dmYwdkMzdURJYVBXU0xqeXpQaFZ1R0k1Qk95Y2JGODBYX05DT3ZrYlkzdnpiclRYT2gwcXZuQXZsLVBiUWJiUk0xMEZLbUNkTjk0SnZCeXhZQ3ZvanZrS2J4akR3eUdnMEhjdzNsZXM5SGIyV2pZU2NxSWdhZ0o4WWZTTHA5c2FfTnRwZmF1MVFmNE5PcFVKYzNjTWlEeFE?oc=5",
       "source": "Telecompaper",
@@ -1831,6 +1935,19 @@
       "region": "canada",
       "stream": "policy",
       "score": -1,
+      "breaking": false
+    },
+    {
+      "title": "Stop the Synapse Data Centre near Caroline, Alberta - Change.org",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQZFdPeGl5V0pTUlpkXzZncHJzLUc0b2JkQVk5ZDZoa0ZUeHdlckt1TUYxcjFYY1RnUHFYYjB1RG12VUVobFZLZjE1Y1N6b2Y4akl2NW1PVzZVREJNdnYzSmxabFBHSjlKNkkxTUJvdTVCX01UTlNsOU9YdWVQZThLVQ?oc=5",
+      "source": "Change.org",
+      "published": "2026-11-27T08:00:00.000Z",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMigAFBVV95cUxQZFdPeGl5V0pTUlpkXzZncHJzLUc0b2JkQVk5ZDZoa0ZUeHdlckt1TUYxcjFYY1RnUHFYYjB1RG12VUVobFZLZjE1Y1N6b2Y4akl2NW1PVzZVREJNdnYzSmxabFBHSjlKNkkxTUJvdTVCX01UTlNsOU9YdWVQZThLVQ?oc=5\" target=\"_blank\">Stop the Synapse Data Centre near Caroline, Alberta</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Change.org</font>",
+      "tier": "reported",
+      "feedId": "gn-dc-alberta",
+      "region": "alberta",
+      "stream": "news",
+      "score": 2,
       "breaking": false
     },
     {
@@ -1964,6 +2081,19 @@
       "breaking": false
     },
     {
+      "title": "AI data center energy demand: Why efficiency alone won’t bend the curve - Arcadis",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPZ2NhVHFXbWpycHVlMmktMERtSlczZEo2S0tVUGZyek9nbUgzbFctNUhQVjZYcGZjTlpraWRCVk4xNnp6clJJdkRzdmVPQU9VVmNPdVYxbjhrUDVMNElyZzlRTzBLRHFnTUlZblg1WDQ2UVJZX0djaUE5c3Q3dnBQT2xkRDBXeWhRWWZ5c2lPaXJWWlFDeGZCTA?oc=5",
+      "source": "Arcadis",
+      "published": "2026-11-26T08:00:00.000Z",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMimAFBVV95cUxPZ2NhVHFXbWpycHVlMmktMERtSlczZEo2S0tVUGZyek9nbUgzbFctNUhQVjZYcGZjTlpraWRCVk4xNnp6clJJdkRzdmVPQU9VVmNPdVYxbjhrUDVMNElyZzlRTzBLRHFnTUlZblg1WDQ2UVJZX0djaUE5c3Q3dnBQT2xkRDBXeWhRWWZ5c2lPaXJWWlFDeGZCTA?oc=5\" target=\"_blank\">AI data center energy demand: Why efficiency alone won’t bend the curve</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Arcadis</fon",
+      "tier": "reported",
+      "feedId": "gn-cooling",
+      "region": "global",
+      "stream": "technology",
+      "score": -4,
+      "breaking": false
+    },
+    {
       "title": "Google, Blue Origin Plan Orbital AI Compute Test",
       "url": "https://www.datacenterknowledge.com/edge-data-centers/google-blue-origin-plan-orbital-ai-compute-test",
       "source": "datacenterknowledge.com",
@@ -2042,6 +2172,32 @@
       "breaking": false
     },
     {
+      "title": "Stäubli whitepaper addresses AI data center cooling demands - ET Datacenters",
+      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPNms0eG9ybEdKT09mOXo5WHZGTFk3ZkxOZWYwc2dLMUNJMzE4YW5raTN2eGpUekt1MEpRSGxiU1dIV25kOVRXaFBGUE1ycEYtZS1TN2JySEw4MkRVd2xmZHFpMWdsTzlQVVV6UndDRnZMM2E0ZXFFU3FEQ0FuRUZSd1lkVk44WElvbXlucndXSjlSU2VETGF0ZGlCbFNJanJIb2RKalRyWEczWU0tdEZMX3pRWnZQNjctRVp3eFQ2WW82NTkwMGFKRXBlTGtKUzJXY3Q0Ml90N1pwZ2lEamM5Y0dmMkdNaFnSAewBQVVfeXFMTXdObFVVZEF0T3Rad3NqWjRzanJEQ3ZkazYtSVFhdHFvZnQ5WTItV2taOXdyMjFRR1BYTlI4MDNFb0dkVGE2NVNUUlNPTjBlZ21oSTFwRGpHN3NBWGhHTGhJajNjTXVrOHN4cHNuSlBLWkYxMHF4amkyZmwtXzFyVmVQaFk0bi05Qlh6TFhHUkhWMXMxMkRJbkNLWjlOWF9fN0xsWWFwaVItcFEzdkVCYmtzWV9TdnVKbnRjWjJXT0dldHlFZXpTRTA4bENmYjhPZTV4dHZ6V0UyVkVXQlNRTGVPN0hOX1BqNFhud3A?oc=5",
+      "source": "ET Datacenters",
+      "published": "2026-11-25T08:00:00.000Z",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMi5wFBVV95cUxPNms0eG9ybEdKT09mOXo5WHZGTFk3ZkxOZWYwc2dLMUNJMzE4YW5raTN2eGpUekt1MEpRSGxiU1dIV25kOVRXaFBGUE1ycEYtZS1TN2JySEw4MkRVd2xmZHFpMWdsTzlQVVV6UndDRnZMM2E0ZXFFU3FEQ0FuRUZSd1lkVk44WElvbXlucndXSjlSU2VETGF0ZGlCbFNJanJIb2RKalRyWEczWU0tdEZMX3pRWnZQNjctRVp3eFQ2WW82NTkwMGFKRXBlTGtKUzJXY3Q0Ml90N1pwZ2lEamM5Y0dmMkdNaFnSAewBQVVfeXFMTXdObFVVZEF0T3Rad3NqWjRzan",
+      "tier": "reported",
+      "feedId": "gn-cooling",
+      "region": "global",
+      "stream": "technology",
+      "score": -4,
+      "breaking": false
+    },
+    {
+      "title": "Data centre cooling faces challenge from soaring rack densities - ET Datacenters",
+      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQQThhdTFoVUUzamphZkE4Z21EN3VaSnIzWUJORmIwdXNHcDdQNTRRbUxCWXZkNTdnZzBvbmpyeU02UmNVa05hV3RkV3RYSDFRVEUyTGdOaXd0YVdFQjloRzZFQkg1YzlOX0hycGpXTlVfcXhEMXFTb1kxYlpQSnZhaUduQ3hJeTVNRnYyTDF1MnBWNVloV2FYcnFHdzVLOTU5NFVKTW9xYWlDNHpBRWpjNUhKSE9xTF9QdnBWRnNtTEItV1dkVmw4WHZhNHpSYlZZRlBFcUVjcGZxSHc0ekhSQ2gyaUdMODlnaTRVZXl30gHzAUFVX3lxTFBWV1NIeDN3VmJhQ21tVmlXVUY5dF9WajRTYWZ0b2ZpNFg1U0dRcFZ6S1Y2WFNwYndRWFowX0hEYkkxLUg2aWRIeG1RLXlmTlB1bm85c2pNbTBrd21nZFZpVWprR3VfTENjUThpVER3R1VnZkdabHJ6QTFVai1sQ0t5ZGR0NjFZNUV5NUlRTV83MXBBTUhrWkxmM2VZSnlYSVQ0X3dpMzdVT0FWTU1TZklRUXJrMUU3T0dYYl8xajREWEo1NUIxRlhHT1hhSXBsbWV1OW8yZ1VGNnFTelhtczZoaWlfd1VGR2ZYNGhDcXVXWFp2dw?oc=5",
+      "source": "ET Datacenters",
+      "published": "2026-11-25T04:21:49.000Z",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMi7gFBVV95cUxQQThhdTFoVUUzamphZkE4Z21EN3VaSnIzWUJORmIwdXNHcDdQNTRRbUxCWXZkNTdnZzBvbmpyeU02UmNVa05hV3RkV3RYSDFRVEUyTGdOaXd0YVdFQjloRzZFQkg1YzlOX0hycGpXTlVfcXhEMXFTb1kxYlpQSnZhaUduQ3hJeTVNRnYyTDF1MnBWNVloV2FYcnFHdzVLOTU5NFVKTW9xYWlDNHpBRWpjNUhKSE9xTF9QdnBWRnNtTEItV1dkVmw4WHZhNHpSYlZZRlBFcUVjcGZxSHc0ekhSQ2gyaUdMODlnaTRVZXl30gHzAUFVX3lxTFBWV1NIeDN3VmJhQ2",
+      "tier": "reported",
+      "feedId": "gn-cooling",
+      "region": "global",
+      "stream": "technology",
+      "score": -4,
+      "breaking": false
+    },
+    {
       "title": "Alberta regulator approves 650-megawatt gas plant for Indigenous-led data-centre project - The Logic",
       "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOUGNMWHFmY2Y1cDhxWmFMTUw5emRLQkszcERIYXFRbjBfMnNCOWdvVzlYc1p5c2x6Qzd0bzF3cVFlU1NxbU9WMk5ZS3kycWpnejJRMXRuSDVhTkI0bk9FTG14aXlSdjkxQXFaazVkZlNLd0R2R01UU0tnYjJOb3FCZ3ZCeVJ1YkkyVk1saHFFYkZIc0V1ZnlVVkZJbTdfcnVqdXJJR2wxYUpua0pTTHlpYkF4aFU2U2V1WHc?oc=5",
       "source": "The Logic",
@@ -2107,19 +2263,6 @@
       "breaking": false
     },
     {
-      "title": "Beyond Local: Shut out of Olds, Synapse looks to Clearwater County to build data centre - TownAndCountryToday.com",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPWm1pSWpfUktxbXlHUzhwUUt6NWtsUjVQNlZpRWJjZ2pBQWt5M0ItTUhEZFRoSjZOWm41bkZqaWlITTg0anVLU1VKbmdIMlRCdWdOcUlQak9OVGlwa1RxaXk5V1JZaENJdEpiU0FvdUcwb2d1UHFOajBrX1JvcHhfbUlvVzhYY2hseFFxRzNSSDNsbHN1ODMxLU5IMFQzcDdWQXhUMUJScEtRTXhXSVVZcGgwZHZQZmpfN3BJRUVlODY3SkNySXFaWEVR?oc=5",
-      "source": "TownAndCountryToday.com",
-      "published": "2026-11-24T08:00:00.000Z",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiygFBVV95cUxPWm1pSWpfUktxbXlHUzhwUUt6NWtsUjVQNlZpRWJjZ2pBQWt5M0ItTUhEZFRoSjZOWm41bkZqaWlITTg0anVLU1VKbmdIMlRCdWdOcUlQak9OVGlwa1RxaXk5V1JZaENJdEpiU0FvdUcwb2d1UHFOajBrX1JvcHhfbUlvVzhYY2hseFFxRzNSSDNsbHN1ODMxLU5IMFQzcDdWQXhUMUJScEtRTXhXSVVZcGgwZHZQZmpfN3BJRUVlODY3SkNySXFaWEVR?oc=5\" target=\"_blank\">Beyond Local: Shut out of Olds, Synapse looks to Clearw",
-      "tier": "reported",
-      "feedId": "gn-auc",
-      "region": "alberta",
-      "stream": "municipal",
-      "score": 2,
-      "breaking": false
-    },
-    {
       "title": "Data centre study to seek input from Mississauga residents: city - insauga.com",
       "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNMFA2UE1oZWFwaHFGSXlmNTljUmdkalB4NUplUC1RRFJUTWtZbm9tN0lfdUUzM3lzeWxUMW1FcnBiMEx5VVdnbkhMUEwxTTdZZHcwajNXMUU4TmEyekx3aHNNcUE2TDNYcF9sZkNRQTY2S2ZUb0NJVkplT1hGamg3ODR6SmJZZ3FwbGJJNXd3M2V6dw?oc=5",
       "source": "insauga.com",
@@ -2172,6 +2315,19 @@
       "breaking": false
     },
     {
+      "title": "Why Liquid Cooling Is Gaining Attention in India's Data Center Industry - Nasscom",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPX0Q2bEtDMS1EY2REVlhGRkJNbEtzUklWUW9Xa1dhazZvQWJET1VQRTF4cEQySGhHSUhTaWk5OXFfcWt2Ml8xRUlGSGU2N01LeVV0dFZob2VrdFpqM0hmSWJTblhzU29EUUFZeEh2cUJkRXVHT0lWc0RqQ3Ffc1M2MllUTEZHTVRBaFVWdjRxNDZCeGdaMTkxQkhWMFA5aFpGY0hMTzQ2SUt4YnIzaXo1TS0zS1ROUWR5?oc=5",
+      "source": "Nasscom",
+      "published": "2026-11-23T09:41:51.000Z",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiuAFBVV95cUxPX0Q2bEtDMS1EY2REVlhGRkJNbEtzUklWUW9Xa1dhazZvQWJET1VQRTF4cEQySGhHSUhTaWk5OXFfcWt2Ml8xRUlGSGU2N01LeVV0dFZob2VrdFpqM0hmSWJTblhzU29EUUFZeEh2cUJkRXVHT0lWc0RqQ3Ffc1M2MllUTEZHTVRBaFVWdjRxNDZCeGdaMTkxQkhWMFA5aFpGY0hMTzQ2SUt4YnIzaXo1TS0zS1ROUWR5?oc=5\" target=\"_blank\">Why Liquid Cooling Is Gaining Attention in India's Data Center Industry</a>&nbs",
+      "tier": "reported",
+      "feedId": "gn-cooling",
+      "region": "global",
+      "stream": "technology",
+      "score": -4,
+      "breaking": false
+    },
+    {
       "title": "Alberta gov't proposes new rules for large load data centers - Data Center Dynamics",
       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNZkpNVGpUeXBNamkxMDBMMFNNbThSYTB4OVNIWFR4U2RDWlVxSlRVSVJ1cV9oWFJaMjBjcm9PTWhTTmFiVWkwb2V2dHRSNTVCd255bnZsSFhzakUyWU5vSzZWVVhnYWlyazROR3Y0T3NCZllSa1lfNU92aU1HdENNbHUxVzg1ellLbVpZUk8zQlE0OVZLXzRmRjhrRkdjcnZEYVh0X0NR?oc=5",
       "source": "Data Center Dynamics",
@@ -2182,6 +2338,19 @@
       "region": "alberta",
       "stream": "technology",
       "score": 4,
+      "breaking": false
+    },
+    {
+      "title": "Beyond Local: Beacon A.I. Indus data centre supported by Alberta Utilities' Commission decision - Airdrie City View",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPN05ZT0g2aktDQW81cGlrbWU0VlZLbmhfQm5pZjJTU3Fkdm5sd0pXSGpiVDN5UDBua0ZDaDBnR0JsczlIbmpOWnNYRFVHckRuWFhRS3VGQUdRZ3dwWGJpcGk4OFgyc3Y3VTBmblNEcFFRMlNZUWxoWmhqc083RC1Md0M4WEZIUk94MG5QYVBUdUN6SllKU3RqSm9uMm1pengwR0Q3YlpHbVpGWDFKc2NNaUNlZVRZd1JqMWpuV3lDbU0zRUhR?oc=5",
+      "source": "Airdrie City View",
+      "published": "2026-11-23T08:00:00.000Z",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMixAFBVV95cUxPN05ZT0g2aktDQW81cGlrbWU0VlZLbmhfQm5pZjJTU3Fkdm5sd0pXSGpiVDN5UDBua0ZDaDBnR0JsczlIbmpOWnNYRFVHckRuWFhRS3VGQUdRZ3dwWGJpcGk4OFgyc3Y3VTBmblNEcFFRMlNZUWxoWmhqc083RC1Md0M4WEZIUk94MG5QYVBUdUN6SllKU3RqSm9uMm1pengwR0Q3YlpHbVpGWDFKc2NNaUNlZVRZd1JqMWpuV3lDbU0zRUhR?oc=5\" target=\"_blank\">Beyond Local: Beacon A.I. Indus data centre supported by Albert",
+      "tier": "reported",
+      "feedId": "gn-dc-alberta",
+      "region": "alberta",
+      "stream": "news",
+      "score": 5,
       "breaking": false
     },
     {
@@ -2198,16 +2367,16 @@
       "breaking": false
     },
     {
-      "title": "Beyond Local: Beacon A.I. Indus data centre supported by Alberta Utilities' Commission decision - St. Albert Gazette",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOM1g3VF9xWUxpaVBVb3lkMm1PbWRlRWhSYjM3eXV3SWVoZzIya0NQVG1QcldpR0ZLVzNTeWdWR18zUjA2alp1RzIxQ240UmVHdHlTcUVmR1NWV0MwMmlrRTdfQ3lRcHYwN1cxb0puUlVvS0tFNDNDd09TYzVHeEd5bVUxVEUtNXRkeGgxRi0xSUtSbmdjcmR6R1FQS0xDNVhCbmlBd0szdVFKczhyV2hDdE5aa0hjSHBFbzJEbXJ2emZwN19k?oc=5",
-      "source": "St. Albert Gazette",
+      "title": "Why Liquid Cooling Could Help Solve AI’s Growing Water Problem - Data Center Frontier",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQM2ctYTZ6Y2pSQWxMQVhDek1jaEZrNlJBZFZkZ05JYk51by15Y0pfTEJjMmp6ZW1nb28zNzN4RERMTk5jNm9Eb1MyTkxhMUk4MmE3NUJycTVjaU5kSVFfb0dxS1VwWFo0d3dudWZ6S0RSVFFFbnpYLXNXamlrR0wtT2o0SWx1ZkJLR01IbjNqOWJHNGdDdmJXcHZXcldZcEhHb2h4aEFYdXY5cVdNa2VZbjNVeEJGSG5oLWRQdi1zdGw?oc=5",
+      "source": "Data Center Frontier",
       "published": "2026-11-23T08:00:00.000Z",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMixAFBVV95cUxOM1g3VF9xWUxpaVBVb3lkMm1PbWRlRWhSYjM3eXV3SWVoZzIya0NQVG1QcldpR0ZLVzNTeWdWR18zUjA2alp1RzIxQ240UmVHdHlTcUVmR1NWV0MwMmlrRTdfQ3lRcHYwN1cxb0puUlVvS0tFNDNDd09TYzVHeEd5bVUxVEUtNXRkeGgxRi0xSUtSbmdjcmR6R1FQS0xDNVhCbmlBd0szdVFKczhyV2hDdE5aa0hjSHBFbzJEbXJ2emZwN19k?oc=5\" target=\"_blank\">Beyond Local: Beacon A.I. Indus data centre supported by Albert",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiwAFBVV95cUxQM2ctYTZ6Y2pSQWxMQVhDek1jaEZrNlJBZFZkZ05JYk51by15Y0pfTEJjMmp6ZW1nb28zNzN4RERMTk5jNm9Eb1MyTkxhMUk4MmE3NUJycTVjaU5kSVFfb0dxS1VwWFo0d3dudWZ6S0RSVFFFbnpYLXNXamlrR0wtT2o0SWx1ZkJLR01IbjNqOWJHNGdDdmJXcHZXcldZcEhHb2h4aEFYdXY5cVdNa2VZbjNVeEJGSG5oLWRQdi1zdGw?oc=5\" target=\"_blank\">Why Liquid Cooling Could Help Solve AI’s Growing Water Problem</a>&n",
       "tier": "reported",
-      "feedId": "gn-rockyview",
-      "region": "alberta",
-      "stream": "news",
-      "score": 5,
+      "feedId": "gn-cooling",
+      "region": "global",
+      "stream": "technology",
+      "score": -4,
       "breaking": false
     },
     {
@@ -2299,6 +2468,19 @@
       "region": "alberta",
       "stream": "municipal",
       "score": 5,
+      "breaking": false
+    },
+    {
+      "title": "AI Data Centres - ClearIAS",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1nU2hZOVJ0bmpudXM0NWRCVXk3RUxyOXpySzVoSnpUNHJYbVpLaF9WdjJ5Tk9VZkZUZXZmRVFRa3BfUUxVSk14SVExdzNTNUhtUXc?oc=5",
+      "source": "ClearIAS",
+      "published": "2026-11-21T08:00:00.000Z",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiUkFVX3lxTE1nU2hZOVJ0bmpudXM0NWRCVXk3RUxyOXpySzVoSnpUNHJYbVpLaF9WdjJ5Tk9VZkZUZXZmRVFRa3BfUUxVSk14SVExdzNTNUhtUXc?oc=5\" target=\"_blank\">AI Data Centres</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">ClearIAS</font>",
+      "tier": "reported",
+      "feedId": "gn-cooling",
+      "region": "global",
+      "stream": "news",
+      "score": -4,
       "breaking": false
     },
     {
@@ -2458,6 +2640,19 @@
       "breaking": false
     },
     {
+      "title": "Warmer Water, Lower Electricity: Holistic Thermal Management for More Sustainable Data Center Design - Trane Technologies",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPeVY5M1dndmZvbVRGSEFjT0VKRFNyalkxaWV1XzEyTVM4WTJiT0xlTlZSUU1nN0JtSVRtRG0zNk0taWd5NnNuYTd1TjRKUG1tNGNSNnN5VzZfUFhKR3pDb1JJQms2aFFDLWFZMWhrZjJXVTlLTXpXVjJpVERaU1pzOTBzLUR2OVhrSDZKUlNrZGIxR2RYMXo3NkEwVXM4MkhaMFdPelZTNmM1bklodUhFUEhn?oc=5",
+      "source": "Trane Technologies",
+      "published": "2026-11-20T08:00:00.000Z",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMisgFBVV95cUxPeVY5M1dndmZvbVRGSEFjT0VKRFNyalkxaWV1XzEyTVM4WTJiT0xlTlZSUU1nN0JtSVRtRG0zNk0taWd5NnNuYTd1TjRKUG1tNGNSNnN5VzZfUFhKR3pDb1JJQms2aFFDLWFZMWhrZjJXVTlLTXpXVjJpVERaU1pzOTBzLUR2OVhrSDZKUlNrZGIxR2RYMXo3NkEwVXM4MkhaMFdPelZTNmM1bklodUhFUEhn?oc=5\" target=\"_blank\">Warmer Water, Lower Electricity: Holistic Thermal Management for More Sustainable Data ",
+      "tier": "reported",
+      "feedId": "gn-cooling",
+      "region": "global",
+      "stream": "news",
+      "score": -4,
+      "breaking": false
+    },
+    {
       "title": "Alberta proposes new data centre restrictions and relief from northern electricity costs - play 103.7",
       "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNclExdjk4T1lFV091bF9lRXp4LUVudWtfd1hmUTdrX05QU29sQ3hoSy1fTWdaTFd0UVBoX2otM19ZcFdjTWNuU1FWNWpXSFZFaG9CanJ2b3NRRjJxYzdBUm51d1dQN1RDTHFaWHNrZlVaa2NDMGowdnY5Z3hCNnA0MmJsc29zaXZ1Ukd6R1VSMk5SMzNFQy1QVEkzRjlPQjd5NGpIX2JfbVRuZGdmRGR1dGJRYVVseDcxVjJaMDMxN3podw?oc=5",
       "source": "play 103.7",
@@ -2601,32 +2796,6 @@
       "breaking": false
     },
     {
-      "title": "Alberta AI Data Centre Rules: 600 Metres From Homes - Culture Alberta",
-      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOWFBsb21pWVV1dHVhWXVoc3dva29XMWhCOFFOTUVKUTNTSEJHX19uU2UwSE5BTlNvV3pELW14cHZQOHFySVQ4N0RzSGJxUV9IUzJiSUpJZldIWmZQbHo4VzQ0LTlQaDU2ekJsZFU5U3VXdmhKWTFUTXc4OHpnOEdKUWdGQXpnWU94UlpfaGJOMEVnTE5LVFcyWllWek1UZlEtWXlOa09UbFB5d0h5V1d6VTZpZ0EyVFBZMDdjQWp1M1RPX2g5d3VjejNJZE1MRnEzSmtlQjhqWQ?oc=5",
-      "source": "Culture Alberta",
-      "published": "2026-11-19T08:00:00.000Z",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMi1wFBVV95cUxOWFBsb21pWVV1dHVhWXVoc3dva29XMWhCOFFOTUVKUTNTSEJHX19uU2UwSE5BTlNvV3pELW14cHZQOHFySVQ4N0RzSGJxUV9IUzJiSUpJZldIWmZQbHo4VzQ0LTlQaDU2ekJsZFU5U3VXdmhKWTFUTXc4OHpnOEdKUWdGQXpnWU94UlpfaGJOMEVnTE5LVFcyWllWek1UZlEtWXlOa09UbFB5d0h5V1d6VTZpZ0EyVFBZMDdjQWp1M1RPX2g5d3VjejNJZE1MRnEzSmtlQjhqWQ?oc=5\" target=\"_blank\">Alberta AI Data Centre Rules: 600 Met",
-      "tier": "reported",
-      "feedId": "gn-dc-alberta",
-      "region": "alberta",
-      "stream": "news",
-      "score": 2,
-      "breaking": false
-    },
-    {
-      "title": "Alberta Energy Strategy Faces a New Test as AI Data Center and Oil Sands Compete for Priority - Construction Review",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOWFNSQ1J3akhyQl9paXU4VE8tVFJVWjNDM29tVHVBOEd2U2wyQWlxN0hzYWRsMGZjd3htNVIzVENhR25HTHh4NEp1ZjFpY3lncHNXNVpxdnFhNGpZNkYyY3dDMzlrckRJeEY3c1pRYWp3aDFPNDNUSDJfWVRMc29tV1pmYmxlSzdUMVphY1RIeXN5QnpWdWFJVnZGSnA0VzB2YUZjMklQSTUwX3Mzai1ZWFgtVXN4M2lTS0h2UU44N1ROSUdQSHRIdzJxMA?oc=5",
-      "source": "Construction Review",
-      "published": "2026-11-19T08:00:00.000Z",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiywFBVV95cUxOWFNSQ1J3akhyQl9paXU4VE8tVFJVWjNDM29tVHVBOEd2U2wyQWlxN0hzYWRsMGZjd3htNVIzVENhR25HTHh4NEp1ZjFpY3lncHNXNVpxdnFhNGpZNkYyY3dDMzlrckRJeEY3c1pRYWp3aDFPNDNUSDJfWVRMc29tV1pmYmxlSzdUMVphY1RIeXN5QnpWdWFJVnZGSnA0VzB2YUZjMklQSTUwX3Mzai1ZWFgtVXN4M2lTS0h2UU44N1ROSUdQSHRIdzJxMA?oc=5\" target=\"_blank\">Alberta Energy Strategy Faces a New Test as AI Data C",
-      "tier": "reported",
-      "feedId": "gn-dc-alberta",
-      "region": "alberta",
-      "stream": "policy",
-      "score": 2,
-      "breaking": false
-    },
-    {
       "title": "New Brunswick latest province to bring in ground rules for data centre projects - Global News",
       "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5PSlFuS3B5LUdacHNFZU5ualNYTnNvckFGVzYyUkhLLWY1SjZ2Smc5Y3p6QTc4cW5Wa3p5WjRSVkVoSmk0V2NSWDFRN0xHMW5rVGtleDVkMVYwOWxRYktMUGduU2xpSi1wYnVqd05lUUNZRXNmNzF6WQ?oc=5",
       "source": "Global News",
@@ -2650,6 +2819,19 @@
       "region": "canada",
       "stream": "policy",
       "score": -1,
+      "breaking": false
+    },
+    {
+      "title": "Alberta proposes new bill to change data centre regulation, oil well cleanup - Yahoo News Canada",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9lczRPOWRuRTdhN3k3V2tZNHFjNWFoMWtNSEN4YzJkUER4TzVjVzNHaGo1VlRzWllBRkhyWkhTNlhWenNWLWRWVjg5Y0R1UHk1emNGUUM2SW94OFA3VTlVSG1wc3NseHpVYmVxUVhJSGZKSXBnamNkT3Rrdm5OcEk?oc=5",
+      "source": "Yahoo News Canada",
+      "published": "2026-11-19T08:00:00.000Z",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMif0FVX3lxTE9lczRPOWRuRTdhN3k3V2tZNHFjNWFoMWtNSEN4YzJkUER4TzVjVzNHaGo1VlRzWllBRkhyWkhTNlhWenNWLWRWVjg5Y0R1UHk1emNGUUM2SW94OFA3VTlVSG1wc3NseHpVYmVxUVhJSGZKSXBnamNkT3Rrdm5OcEk?oc=5\" target=\"_blank\">Alberta proposes new bill to change data centre regulation, oil well cleanup</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo News Canada</font>",
+      "tier": "reported",
+      "feedId": "gn-canada-dc",
+      "region": "alberta",
+      "stream": "regulation",
+      "score": 7,
       "breaking": false
     },
     {
@@ -2705,6 +2887,19 @@
       "breaking": false
     },
     {
+      "title": "Alberta proposes data centre buffer zone near homes, some farms and irrigated land - Global News",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBvbFhhVGRXQVpGbWVPdHNycG1lMWhfSzhQM1IyVnJ4ajktQWRDaHl2dnZpU3hESUZzZl9mOVlmczMxN2loaGh5LVZBLWpuZ195Ul9pSXpibW9NZEhKSlVnRDJBNkNPWXE1T3FTTTE5RVVGODQ?oc=5",
+      "source": "Global News",
+      "published": "2026-11-18T08:00:00.000Z",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMic0FVX3lxTFBvbFhhVGRXQVpGbWVPdHNycG1lMWhfSzhQM1IyVnJ4ajktQWRDaHl2dnZpU3hESUZzZl9mOVlmczMxN2loaGh5LVZBLWpuZ195Ul9pSXpibW9NZEhKSlVnRDJBNkNPWXE1T3FTTTE5RVVGODQ?oc=5\" target=\"_blank\">Alberta proposes data centre buffer zone near homes, some farms and irrigated land</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Global News</font>",
+      "tier": "reported",
+      "feedId": "gn-dc-alberta",
+      "region": "alberta",
+      "stream": "news",
+      "score": 4,
+      "breaking": false
+    },
+    {
       "title": "Alberta government proposing more restrictions on upcoming data centre projects - CBC",
       "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPbWJlOE91bXR1S2VlZ3BJVmJCSVJHSjVZTmZWUGd2VUJINmV5STBKSlNfUW1IUEQ1d2VLSjFzVVFaR2NQcnZpQVduOHhBc0lyVVN2dTRxQXNvbTVqdklWdEt1ZjVybk5IbVBJRW5MTjl2clF6VWk0VGowd3d4dm9VNEFmWUk5clQwVE5DQ2RocEVFOTBVSUFr?oc=5",
       "source": "CBC",
@@ -2744,6 +2939,19 @@
       "breaking": false
     },
     {
+      "title": "Alberta introducing new AI data centre buffer zone - Global News",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNM3VFTjVsVV9MY0F2aGRZVTBYSktLc3JfMl9oaF9PS1pXSmZYQ0FyTlo0bW9yMDdnRlI0LVJFeW1EZE5ZdnBJQXFwRzM0eGpJWFFYRXdzUmYxckw4OUswQWlfWmtqemJxUDZualMyN2ZvSG53QThXRVh2RkdYMkNaVWkwanhhN1U3M0otMnRRNEE?oc=5",
+      "source": "Global News",
+      "published": "2026-11-18T08:00:00.000Z",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMikAFBVV95cUxNM3VFTjVsVV9MY0F2aGRZVTBYSktLc3JfMl9oaF9PS1pXSmZYQ0FyTlo0bW9yMDdnRlI0LVJFeW1EZE5ZdnBJQXFwRzM0eGpJWFFYRXdzUmYxckw4OUswQWlfWmtqemJxUDZualMyN2ZvSG53QThXRVh2RkdYMkNaVWkwanhhN1U3M0otMnRRNEE?oc=5\" target=\"_blank\">Alberta introducing new AI data centre buffer zone</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Global News</font>",
+      "tier": "reported",
+      "feedId": "gn-dc-alberta",
+      "region": "alberta",
+      "stream": "news",
+      "score": 2,
+      "breaking": false
+    },
+    {
       "title": "Province says new data centre policies will address Albertans’ concern over growing industry - BNN Bloomberg",
       "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPNk0zbDZhb3prdUhCd2I1UVUwTWpPd2g5eC02all5ZXRFWFlVb3c5SEFtaHE5bTk3NHdoMlFwYVIzTDl4SDB5Tk1oZGpYTGc4eFVDTWltTFhLdkVRSVNHNGFycE5rTDdpZU01U0hpTUF4dVJUODk0eDNaZXlvU0x5RkpXLUNmYy13eDlhN1laUHFzUEpuWU1aang4dThXX09pWmtXMllFM0MyWENGSWVVR0N4Nm5vTm1vV3RiR3FTU1VSOVRCdnczT0txUGtBY2VvcjNUdEp5TQ?oc=5",
       "source": "BNN Bloomberg",
@@ -2770,37 +2978,24 @@
       "breaking": false
     },
     {
-      "title": "Alberta introducing new AI data centre buffer zone - Global News",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNM3VFTjVsVV9MY0F2aGRZVTBYSktLc3JfMl9oaF9PS1pXSmZYQ0FyTlo0bW9yMDdnRlI0LVJFeW1EZE5ZdnBJQXFwRzM0eGpJWFFYRXdzUmYxckw4OUswQWlfWmtqemJxUDZualMyN2ZvSG53QThXRVh2RkdYMkNaVWkwanhhN1U3M0otMnRRNEE?oc=5",
-      "source": "Global News",
-      "published": "2026-11-18T08:00:00.000Z",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMikAFBVV95cUxNM3VFTjVsVV9MY0F2aGRZVTBYSktLc3JfMl9oaF9PS1pXSmZYQ0FyTlo0bW9yMDdnRlI0LVJFeW1EZE5ZdnBJQXFwRzM0eGpJWFFYRXdzUmYxckw4OUswQWlfWmtqemJxUDZualMyN2ZvSG53QThXRVh2RkdYMkNaVWkwanhhN1U3M0otMnRRNEE?oc=5\" target=\"_blank\">Alberta introducing new AI data centre buffer zone</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Global News</font>",
-      "tier": "reported",
-      "feedId": "gn-dc-alberta",
-      "region": "alberta",
-      "stream": "news",
-      "score": 2,
-      "breaking": false
-    },
-    {
-      "title": "Alberta Tightens Data Center Rules After Public Backlash on AI - Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQRS0tWW0xY0E2QjhGVzA2V21wRmVYSHBvQjlIQnJNQXZJX3A4LXVScDNLUThQUlZ0WUxhZVVIb3JNYjU1MDkzVlZVeWtUVElDQVVLS01MX25xUmhlQjZxV1Y0YUR3R244YW1NOG82WElpampfdnV1QjYwX0xTeHdqWW92Rk9Gc0U2QjhnOGlhaXlLeHJpQktOYllBVXdWMnc?oc=5",
-      "source": "Yahoo Finance",
-      "published": "2026-11-18T08:00:00.000Z",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMinwFBVV95cUxQRS0tWW0xY0E2QjhGVzA2V21wRmVYSHBvQjlIQnJNQXZJX3A4LXVScDNLUThQUlZ0WUxhZVVIb3JNYjU1MDkzVlZVeWtUVElDQVVLS01MX25xUmhlQjZxV1Y0YUR3R244YW1NOG82WElpampfdnV1QjYwX0xTeHdqWW92Rk9Gc0U2QjhnOGlhaXlLeHJpQktOYllBVXdWMnc?oc=5\" target=\"_blank\">Alberta Tightens Data Center Rules After Public Backlash on AI</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo Financ",
-      "tier": "reported",
-      "feedId": "gn-dc-alberta",
-      "region": "alberta",
-      "stream": "news",
-      "score": 2,
-      "breaking": false
-    },
-    {
       "title": "Alberta government proposes new rules for upcoming AI data centre projects - CityNews Calgary",
       "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPUDFtbkU3Y3p1M0xjelFQT3RIb0VTUGwwenZjaW9fUDNXSzBIeVVtWktuc0tiajAya05qTmFrQTRfYXdqREowZWlPTmNSVFh0cGpBZEJlLTZRZkJvSzRuSEg2WXRQUVdBU0p6ZVg2c3hwTm9meWhIRDFmWHI5WkQ3dHpiS09qQ1p3c3RwWUp0Vkp2R25CNllMRzY2MVpEVzlYX01VWHVLTjJfd1dFYVpUOUZpSldWbncyajBqYQ?oc=5",
       "source": "CityNews Calgary",
       "published": "2026-11-18T08:00:00.000Z",
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMivAFBVV95cUxPUDFtbkU3Y3p1M0xjelFQT3RIb0VTUGwwenZjaW9fUDNXSzBIeVVtWktuc0tiajAya05qTmFrQTRfYXdqREowZWlPTmNSVFh0cGpBZEJlLTZRZkJvSzRuSEg2WXRQUVdBU0p6ZVg2c3hwTm9meWhIRDFmWHI5WkQ3dHpiS09qQ1p3c3RwWUp0Vkp2R25CNllMRzY2MVpEVzlYX01VWHVLTjJfd1dFYVpUOUZpSldWbncyajBqYQ?oc=5\" target=\"_blank\">Alberta government proposes new rules for upcoming AI data centre project",
+      "tier": "reported",
+      "feedId": "gn-dc-alberta",
+      "region": "alberta",
+      "stream": "projects",
+      "score": 4,
+      "breaking": false
+    },
+    {
+      "title": "Alberta government proposes restrictions on data centre projects - CBC",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1PU25ONmgxVU1kUUF3YkZnN3pmSEZBNHVyWU5Cc2p3WkdXTXV4YS1WdjREMkZtZ29IVDd1VFJFMXpZVGpMSE9CRzBOcjRVT0pxNU9KbV91bEZ0QQ?oc=5",
+      "source": "CBC",
+      "published": "2026-11-18T08:00:00.000Z",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiWkFVX3lxTE1PU25ONmgxVU1kUUF3YkZnN3pmSEZBNHVyWU5Cc2p3WkdXTXV4YS1WdjREMkZtZ29IVDd1VFJFMXpZVGpMSE9CRzBOcjRVT0pxNU9KbV91bEZ0QQ?oc=5\" target=\"_blank\">Alberta government proposes restrictions on data centre projects</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">CBC</font>",
       "tier": "reported",
       "feedId": "gn-dc-alberta",
       "region": "alberta",
@@ -2822,16 +3017,16 @@
       "breaking": false
     },
     {
-      "title": "Alberta government proposes restrictions on data centre projects - CBC",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1PU25ONmgxVU1kUUF3YkZnN3pmSEZBNHVyWU5Cc2p3WkdXTXV4YS1WdjREMkZtZ29IVDd1VFJFMXpZVGpMSE9CRzBOcjRVT0pxNU9KbV91bEZ0QQ?oc=5",
-      "source": "CBC",
+      "title": "Alberta Tightens Data Center Rules After Public Backlash on AI - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQRS0tWW0xY0E2QjhGVzA2V21wRmVYSHBvQjlIQnJNQXZJX3A4LXVScDNLUThQUlZ0WUxhZVVIb3JNYjU1MDkzVlZVeWtUVElDQVVLS01MX25xUmhlQjZxV1Y0YUR3R244YW1NOG82WElpampfdnV1QjYwX0xTeHdqWW92Rk9Gc0U2QjhnOGlhaXlLeHJpQktOYllBVXdWMnc?oc=5",
+      "source": "Yahoo Finance",
       "published": "2026-11-18T08:00:00.000Z",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiWkFVX3lxTE1PU25ONmgxVU1kUUF3YkZnN3pmSEZBNHVyWU5Cc2p3WkdXTXV4YS1WdjREMkZtZ29IVDd1VFJFMXpZVGpMSE9CRzBOcjRVT0pxNU9KbV91bEZ0QQ?oc=5\" target=\"_blank\">Alberta government proposes restrictions on data centre projects</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">CBC</font>",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMinwFBVV95cUxQRS0tWW0xY0E2QjhGVzA2V21wRmVYSHBvQjlIQnJNQXZJX3A4LXVScDNLUThQUlZ0WUxhZVVIb3JNYjU1MDkzVlZVeWtUVElDQVVLS01MX25xUmhlQjZxV1Y0YUR3R244YW1NOG82WElpampfdnV1QjYwX0xTeHdqWW92Rk9Gc0U2QjhnOGlhaXlLeHJpQktOYllBVXdWMnc?oc=5\" target=\"_blank\">Alberta Tightens Data Center Rules After Public Backlash on AI</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo Financ",
       "tier": "reported",
       "feedId": "gn-dc-alberta",
       "region": "alberta",
-      "stream": "projects",
-      "score": 4,
+      "stream": "news",
+      "score": 2,
       "breaking": false
     },
     {
@@ -2887,16 +3082,16 @@
       "breaking": false
     },
     {
-      "title": "Alberta proposes data centre buffer zone near homes, some farms and irrigated land - Global News",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBvbFhhVGRXQVpGbWVPdHNycG1lMWhfSzhQM1IyVnJ4ajktQWRDaHl2dnZpU3hESUZzZl9mOVlmczMxN2loaGh5LVZBLWpuZ195Ul9pSXpibW9NZEhKSlVnRDJBNkNPWXE1T3FTTTE5RVVGODQ?oc=5",
-      "source": "Global News",
+      "title": "Valeo unveils its Advanced Aluminum Rear Door Cooling Module and its comprehensive portfolio of innovative liquid cooling solutions at Data Centre World Paris 2026 - Valeo",
+      "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxOdzZPbWlIU19aaElIXzBQUGNPM3k2d01qdlRzdGhFMjhjVTJuNE9BUmlvYTB1MkR5eDRuWUNvV2JtUm5Nd2VQcTkxaUxNVzYzT3RHOUkwWlZCYUphR0U4dWtFZkxneVdIUndiQkJCT01ZM01LZDk0RVZscGhaZ1lvbGlrcDlyWl96Y2ZyMkN4WW55N1dGYnlic2lZOW9pUzR3aWFEZl91YUFEN0N1UkpGRFZvZWhGZkp4MFlmbWY1YlNQa3JJcHllOGp2NHdjSG55b19hWHNfY3lpb2U2RFhZc3lNMkpmTEtjd1hxVUYxdXVaZk5CZ0JZbmRGUm1kWDdaamdkZldoNllFajFHTzRRUWhjZmFVV252?oc=5",
+      "source": "Valeo",
       "published": "2026-11-18T08:00:00.000Z",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMic0FVX3lxTFBvbFhhVGRXQVpGbWVPdHNycG1lMWhfSzhQM1IyVnJ4ajktQWRDaHl2dnZpU3hESUZzZl9mOVlmczMxN2loaGh5LVZBLWpuZ195Ul9pSXpibW9NZEhKSlVnRDJBNkNPWXE1T3FTTTE5RVVGODQ?oc=5\" target=\"_blank\">Alberta proposes data centre buffer zone near homes, some farms and irrigated land</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Global News</font>",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMimAJBVV95cUxOdzZPbWlIU19aaElIXzBQUGNPM3k2d01qdlRzdGhFMjhjVTJuNE9BUmlvYTB1MkR5eDRuWUNvV2JtUm5Nd2VQcTkxaUxNVzYzT3RHOUkwWlZCYUphR0U4dWtFZkxneVdIUndiQkJCT01ZM01LZDk0RVZscGhaZ1lvbGlrcDlyWl96Y2ZyMkN4WW55N1dGYnlic2lZOW9pUzR3aWFEZl91YUFEN0N1UkpGRFZvZWhGZkp4MFlmbWY1YlNQa3JJcHllOGp2NHdjSG55b19hWHNfY3lpb2U2RFhZc3lNMkpmTEtjd1hxVUYxdXVaZk5CZ0JZbmRGUm1kWDdaamdkZl",
       "tier": "reported",
-      "feedId": "gn-sturgeon",
-      "region": "alberta",
-      "stream": "news",
-      "score": 4,
+      "feedId": "gn-cooling",
+      "region": "global",
+      "stream": "technology",
+      "score": -4,
       "breaking": false
     },
     {
@@ -2962,6 +3157,32 @@
       "region": "canada",
       "stream": "news",
       "score": -1,
+      "breaking": false
+    },
+    {
+      "title": "63% of Asia’s data centres face water stress: Singapore revises financing criteria - Capacity Media",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOTVcydFF4anZlUkl5TkJQeXNfNk0taG9INl9NUmJfdnJIOXAxa0ZkcVNQRDhYQTE5RG9BYi1QSmt3MWVicF9hM1Flam40NjhyOHhrV2hMX1lISFdGUmFyT2FVcGxyV1lkVlh4YTFtZzlrNWQ1NGZONXdjZjg1bnVmNjhubzRscUpNYTBlWDNoX21DNXdDSEoyTEd3QVF6SDRQWVF2Zm1rajQteWNzY0dTRm1R?oc=5",
+      "source": "Capacity Media",
+      "published": "2026-11-17T08:00:00.000Z",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMisgFBVV95cUxOTVcydFF4anZlUkl5TkJQeXNfNk0taG9INl9NUmJfdnJIOXAxa0ZkcVNQRDhYQTE5RG9BYi1QSmt3MWVicF9hM1Flam40NjhyOHhrV2hMX1lISFdGUmFyT2FVcGxyV1lkVlh4YTFtZzlrNWQ1NGZONXdjZjg1bnVmNjhubzRscUpNYTBlWDNoX21DNXdDSEoyTEd3QVF6SDRQWVF2Zm1rajQteWNzY0dTRm1R?oc=5\" target=\"_blank\">63% of Asia’s data centres face water stress: Singapore revises financing criteria</a>&",
+      "tier": "reported",
+      "feedId": "gn-cooling",
+      "region": "global",
+      "stream": "news",
+      "score": -4,
+      "breaking": false
+    },
+    {
+      "title": "Data centers urged to focus on local water impact - ET Datacenters",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNR25aXzc5RnFzNHplWmNkdTJQdzJoS2hjZ01mZ0VTb1lCdE96MlRFWFpneXFfNkVoS1hzMUthZFJkQzBuck9fREhqYkNkY2hMS0x6d0tpeFJ1aFdWZldIaWttN05SUkpaUXcta1JmdVpEaDU2WUJWQzFDWXpJVUhyZElGZkJUN3RzcDVCQ1J4ZGVwTHphbzFXVmpIU0pwRFM5emRjNHkzYWFCa2lkRWNSQTRFcGpTbG9qYnZzRFJNalFmYWpta1ZvTHc5TFJLdFkySXZydmE0Q3BydEnSAeABQVVfeXFMTy15TzFETVJ4OEFpWVZ3eGRjZDgzcEZhd3lmaXc3R0F0SDQwYmVucjhnQmtOZWJVOGVjZ3lIcURBTU5pU09GRnhRMFV1Snk5RXp6V3dxUHE3MkJsZzNfZF91M2p4RFpyUFV6Tm9nUE1WNEp1eTlTbW90NU8wOHo4WTZZY3REaHZTYlVnbEJUX0I3SWJXcGVaa1VOelpoZ2thTFZtc0o5M0FzbmxTVFRiUktLR0pPWmRhZnVESGVHTWMwSWw0amIybzNjVVZYcGtfblZoenZQN0g5bkdoWUJfbmo?oc=5",
+      "source": "ET Datacenters",
+      "published": "2026-11-17T08:00:00.000Z",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMi2wFBVV95cUxNR25aXzc5RnFzNHplWmNkdTJQdzJoS2hjZ01mZ0VTb1lCdE96MlRFWFpneXFfNkVoS1hzMUthZFJkQzBuck9fREhqYkNkY2hMS0x6d0tpeFJ1aFdWZldIaWttN05SUkpaUXcta1JmdVpEaDU2WUJWQzFDWXpJVUhyZElGZkJUN3RzcDVCQ1J4ZGVwTHphbzFXVmpIU0pwRFM5emRjNHkzYWFCa2lkRWNSQTRFcGpTbG9qYnZzRFJNalFmYWpta1ZvTHc5TFJLdFkySXZydmE0Q3BydEnSAeABQVVfeXFMTy15TzFETVJ4OEFpWVZ3eGRjZDgzcEZhd3lmaXc3R0",
+      "tier": "reported",
+      "feedId": "gn-cooling",
+      "region": "global",
+      "stream": "regulation",
+      "score": -4,
       "breaking": false
     },
     {
@@ -3056,6 +3277,19 @@
       "breaking": false
     },
     {
+      "title": "ZutaCore and Munters Unveil Waterless Chip-to-Rooftop Cooling Architecture for AI Data Centers - Data Center Frontier",
+      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQeVRtdXF4bUdrYng2Wjkya0I4eXRQWkZMYktfa2ljVkR2V2xvTzNVQTBCX0p6c2FqRUkwUWdTc1RCWkNseU1CMkMzNHIxUjJrNU5ZS2lCUlIyVW1fR1dmY0pQdGc3LUMwTmlQV2d4Z25WcU44eFFTZ2dZZWRDZWE3WUNKV0VhOHBIcVJFaFgzbS1uNFQ2RVRqektoVW5sNDJmRGRZR3VKdFdJUUhUR1lWbVFhbFdtWm5KX1RzNXd0QjQ0cHlyRWNVZGRwbEhyQWtfNm15Q1dGRndaZjZOc3BaLTZFUjIzaEcya0tfUWlxWlNDV3c?oc=5",
+      "source": "Data Center Frontier",
+      "published": "2026-11-16T08:00:00.000Z",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMi8wFBVV95cUxQeVRtdXF4bUdrYng2Wjkya0I4eXRQWkZMYktfa2ljVkR2V2xvTzNVQTBCX0p6c2FqRUkwUWdTc1RCWkNseU1CMkMzNHIxUjJrNU5ZS2lCUlIyVW1fR1dmY0pQdGc3LUMwTmlQV2d4Z25WcU44eFFTZ2dZZWRDZWE3WUNKV0VhOHBIcVJFaFgzbS1uNFQ2RVRqektoVW5sNDJmRGRZR3VKdFdJUUhUR1lWbVFhbFdtWm5KX1RzNXd0QjQ0cHlyRWNVZGRwbEhyQWtfNm15Q1dGRndaZjZOc3BaLTZFUjIzaEcya0tfUWlxWlNDV3c?oc=5\" target=\"_blank\">",
+      "tier": "reported",
+      "feedId": "gn-cooling",
+      "region": "global",
+      "stream": "technology",
+      "score": -4,
+      "breaking": false
+    },
+    {
       "title": "PJM Proposes New Rules to Protect Grid Reliability as Data Center Demand Grows - PJM Inside Lines",
       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPMmpuXzlQVENIME81bWE2Y3JUclU5OURkNUd1VF9vN01zdmtXdlJONWZZcHk0YXppVFNWYzk3ZUN6eHVCa09HQzNyM3VXQlhHWHh4XzJJUmJNaU9CTFVjU0hYWFc0LVhlVnRIUGNlSHhOeG82VmJXYjFMTVJSVm1sb2d1TjBjdENOcS1rNWpNTnR5WEpxR2Y3TXpxOFdFVlAzcWdPQW0zZ191anc?oc=5",
       "source": "PJM Inside Lines",
@@ -3095,19 +3329,6 @@
       "breaking": false
     },
     {
-      "title": "Opinion: Alberta should build smarter AI infrastructure, not just bigger data centres - Calgary Herald",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPZFRNclVFcDBacmdpSWpiMDNrbTJhQ2dUTUxma2dNZG5LNW9sT29WNU0zSG9EZWk3bm9fVld2MzR6TXZDOHlnY0FWNDJteTEzdjdrb2tyWWs0aHVNVG1UeUhfTnRlUjVRNkdGdXlRU3RCR0ctV0dJUTd5d2R5ZUZLSld5OUlMY2RyM3d3Z01JcFcyQWdrT21vLTZ4ZU92MnM2RzBjWEV2WDdPdTUwdWJwN0UtemlMSW1MenNJa21TYzZFZHloNHBWVQ?oc=5",
-      "source": "Calgary Herald",
-      "published": "2026-11-14T08:00:00.000Z",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiyAFBVV95cUxPZFRNclVFcDBacmdpSWpiMDNrbTJhQ2dUTUxma2dNZG5LNW9sT29WNU0zSG9EZWk3bm9fVld2MzR6TXZDOHlnY0FWNDJteTEzdjdrb2tyWWs0aHVNVG1UeUhfTnRlUjVRNkdGdXlRU3RCR0ctV0dJUTd5d2R5ZUZLSld5OUlMY2RyM3d3Z01JcFcyQWdrT21vLTZ4ZU92MnM2RzBjWEV2WDdPdTUwdWJwN0UtemlMSW1MenNJa21TYzZFZHloNHBWVQ?oc=5\" target=\"_blank\">Opinion: Alberta should build smarter AI infrastructure, ",
-      "tier": "reported",
-      "feedId": "gn-dc-alberta",
-      "region": "alberta",
-      "stream": "projects",
-      "score": 2,
-      "breaking": false
-    },
-    {
       "title": "Opinion: Canadians are leery of AI data centres. They should be - MooseJawToday.com",
       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNZ3d3RDUza1QwOHdQWERVWnRCY25Jc2l0eXVNNkp6SU04b2I5VlAtamJfNW5mVjBOLTd1NGw1M2xXUlZtT19JR1NLZndmTkJzYXRRSXRpSVpRb1B4NXJmdEU1bURZRDZPS3UwSVZNUGJGNXJCSkE1UnFsQVRBc24tOHFCNWZEdXlMd3Mtdnc4SFhZOXZQME85OEphd2hFd3Q2THFoajFMYk1weGVL?oc=5",
       "source": "MooseJawToday.com",
@@ -3118,6 +3339,19 @@
       "region": "canada",
       "stream": "news",
       "score": -1,
+      "breaking": false
+    },
+    {
+      "title": "Singapore revises data centre financing criteria for water-stressed Asia - ET Datacenters",
+      "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOUDBYdTl6bUo0aTZ0YnRBeVZOQjY2R2pxZjcwZzdTNDdfLU9UaGNLNmU5cElDakl6Z0ZyaWtrYnUyN3RBaG1SWGxPQkN6NXhwZGFqOGVfZ080WTVxMjBiYzhzOWlPMm9jaXlfcTJzTFMyQkhlblgyMWJqWXk1Zkhsd2Qwei1Qc2dEUDFVVUZkUXVVb1phamlPeVVrSUdYTzhDdGhmZGxwTWp6cEN0OTFSLWt2X1JPSkx1YVE3bjg1X3FqQUtwOXRtelhtYk10ZnM3Qnh5U1dhUGdQWTl4RGp0VzVITlF5OG1icVNTdFR6cEVydnBnY3FGZlp30gH_AUFVX3lxTFBEeUQ1amowZDZNRUpsdHdRX21vVFZ0ZVpNZ0toRnV3eDRXVGowZUQxdHFCLXdKOTluUVRpdFM2eG01TjZYbUl6RW9iclRGbjVfQlUwcldlUjIzMTV4RHRrTGc2T3c3MHFackUwQXdQcUw4T05SSzJnaERIZm51ZUtwSHhvcXFWOGZQZXNXV0ZENEtabmkzLWlUcHo4UjJ3bGdCTU53LUlGc3lIZ1BRd1diMzc4TXRDWVlyRXlMRHh2MmRwSTNKNVBuZUo2QS01U0tNR3hwSnRYV0hUT3F3VXVMSkNpZ3pDOW1lSklROE51R090WnpPbU9PaWwyM1JOaw?oc=5",
+      "source": "ET Datacenters",
+      "published": "2026-11-14T08:00:00.000Z",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMi-gFBVV95cUxOUDBYdTl6bUo0aTZ0YnRBeVZOQjY2R2pxZjcwZzdTNDdfLU9UaGNLNmU5cElDakl6Z0ZyaWtrYnUyN3RBaG1SWGxPQkN6NXhwZGFqOGVfZ080WTVxMjBiYzhzOWlPMm9jaXlfcTJzTFMyQkhlblgyMWJqWXk1Zkhsd2Qwei1Qc2dEUDFVVUZkUXVVb1phamlPeVVrSUdYTzhDdGhmZGxwTWp6cEN0OTFSLWt2X1JPSkx1YVE3bjg1X3FqQUtwOXRtelhtYk10ZnM3Qnh5U1dhUGdQWTl4RGp0VzVITlF5OG1icVNTdFR6cEVydnBnY3FGZlp30gH_AUFVX3lxTF",
+      "tier": "reported",
+      "feedId": "gn-cooling",
+      "region": "global",
+      "stream": "news",
+      "score": -4,
       "breaking": false
     },
     {
@@ -3144,6 +3378,45 @@
       "region": "canada",
       "stream": "news",
       "score": -1,
+      "breaking": false
+    },
+    {
+      "title": "Why AI infrastructure must rethink facility water loop management - Data Center Dynamics",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQRnJhd0IzelVKemRlYmdKQWlKSjJLQXBYYWJabFhfN2JlX3RnRFFHaFVJSVhveGVRZjV2YXlxRE1VeHAzYkZDaG9fN3FYWjRObEw1TnBRS3FZNkljNDNHYzJkQ2pNdVIxS25mQ1Nhb2Q2YjhmaWQ2aVgyLUdSc1J6RVdlbk5kVm1RM3pSV3pKVFlMZkZyR2ZLUUhfZEJCeDY3SFRQcEFCUFl4a2pZd1NKV1NvOA?oc=5",
+      "source": "Data Center Dynamics",
+      "published": "2026-11-13T08:00:00.000Z",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiswFBVV95cUxQRnJhd0IzelVKemRlYmdKQWlKSjJLQXBYYWJabFhfN2JlX3RnRFFHaFVJSVhveGVRZjV2YXlxRE1VeHAzYkZDaG9fN3FYWjRObEw1TnBRS3FZNkljNDNHYzJkQ2pNdVIxS25mQ1Nhb2Q2YjhmaWQ2aVgyLUdSc1J6RVdlbk5kVm1RM3pSV3pKVFlMZkZyR2ZLUUhfZEJCeDY3SFRQcEFCUFl4a2pZd1NKV1NvOA?oc=5\" target=\"_blank\">Why AI infrastructure must rethink facility water loop management</a>&nbsp;&nbsp;<fon",
+      "tier": "reported",
+      "feedId": "gn-cooling",
+      "region": "global",
+      "stream": "projects",
+      "score": -4,
+      "breaking": false
+    },
+    {
+      "title": "Liquid cooling crucial for India's sustainable data centers - ET Datacenters",
+      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQM0tZNUoxVjBLa2MzR2x5cThLYl9rYXhRQTBBampQZ05KQzVhaTRCWlNwTUFLYmRCX3VZSWNfREhaSDh4dV9wNnJpREtkcW5td3A4dDdQZHVETkhuVzFTbkp6YUIteFd0b0J3OUVib2lPREtlQTZxME1uMnRwd3h1eFVHRlp5RDR4U0dxNkp2dlBwX1pKcjhPY012OTVPT0cxMnNBdHk4WGhuaUtuX19SLUJpS2t3NmlFU1BwWFlDQjlXTXgwcGR0U3VodEo0TnpwOER0UVNOSm9vUnByTDNJUUpla0xzX2PSAewBQVVfeXFMTTZkWE1BUXlWdG1OYmczU1hjcWZvNEI0LUxrVW1UM2ZZMVJ3RHNNaUYwYjY2eklHRTI3dHQwRGtabHZQZ0d3MWYwd3FQUDJhTTlNbkNVN0d1RC1JNnE2TGM1djNaS1Q5RElnQnpMZjBsVGg4RG1mQUVZRzljdHVoSkhzakZvVTE5Z2dHZTRfT2ozb2hIa0hCVnR6UmxKZWcwYXZLeERxcnVNNmlZYUxWWVJwR0FwXzRWeEY4YW1aWUNnaWVtSDkzTTBVaUIxRkxxWFhuck10N3dudlEzclpQTXpTemZrUzlxVGoyZHk?oc=5",
+      "source": "ET Datacenters",
+      "published": "2026-11-13T08:00:00.000Z",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMi5wFBVV95cUxQM0tZNUoxVjBLa2MzR2x5cThLYl9rYXhRQTBBampQZ05KQzVhaTRCWlNwTUFLYmRCX3VZSWNfREhaSDh4dV9wNnJpREtkcW5td3A4dDdQZHVETkhuVzFTbkp6YUIteFd0b0J3OUVib2lPREtlQTZxME1uMnRwd3h1eFVHRlp5RDR4U0dxNkp2dlBwX1pKcjhPY012OTVPT0cxMnNBdHk4WGhuaUtuX19SLUJpS2t3NmlFU1BwWFlDQjlXTXgwcGR0U3VodEo0TnpwOER0UVNOSm9vUnByTDNJUUpla0xzX2PSAewBQVVfeXFMTTZkWE1BUXlWdG1OYmczU1hjcW",
+      "tier": "reported",
+      "feedId": "gn-cooling",
+      "region": "global",
+      "stream": "technology",
+      "score": -4,
+      "breaking": false
+    },
+    {
+      "title": "Data centers adopt new power procurement strategies - ET Datacenters",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNb2NDd2FBenJWa0VfZk5CUlROVnNRNmhxckNnUUVQV1pDYVYzcHNkWUJ1TXVsR2lkeXBoSTYtX203YURZamJkaWp0ai1MNDMzOU42WUJlTllPZTAwS2VZTHJXX3Y2U1pSM0R2UmtFeGp5WDc5WmVWeW1IMG5LNlJTTWNlZnlmZlpWeDlmMWJmcWgtTkpnalVPLTdTWXVKV2d2ektsb1pSWUdBRmdjT01nc2g4RTVUQXdlcXVvWGtwWUwyNW8yal9yOWlERldaNlRpNDktR0I4WmxUMzNacUHSAeMBQVVfeXFMUDFGQXlrZWhOMVhmSmlreXpNMU50MDljODlpNGs2NGU0Q2F2ajUzOEVIUlJZRFNQYVZxYzRrdXJVallvRDFkV00yUmRYNFg1V1Q5bEdFYkxMWDRDUE55TGJIQzlSX0lmbUFEV3lGak5BOUVKWHhjc3AxRkhybmdIbXdhN19PRk81WUZLd2tGWXdoaTRVNUdhb1MyRVJYOWJSN2ZReERweTZ6Uy02VW9YU1NvRHpGQ0toTFpHaUhta2pFdkJxOVJVaUVSTTdKWmJmcHJPYlJidVZsQmgzVU1DSnZGNEk?oc=5",
+      "source": "ET Datacenters",
+      "published": "2026-11-13T08:00:00.000Z",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMi3gFBVV95cUxNb2NDd2FBenJWa0VfZk5CUlROVnNRNmhxckNnUUVQV1pDYVYzcHNkWUJ1TXVsR2lkeXBoSTYtX203YURZamJkaWp0ai1MNDMzOU42WUJlTllPZTAwS2VZTHJXX3Y2U1pSM0R2UmtFeGp5WDc5WmVWeW1IMG5LNlJTTWNlZnlmZlpWeDlmMWJmcWgtTkpnalVPLTdTWXVKV2d2ektsb1pSWUdBRmdjT01nc2g4RTVUQXdlcXVvWGtwWUwyNW8yal9yOWlERldaNlRpNDktR0I4WmxUMzNacUHSAeMBQVVfeXFMUDFGQXlrZWhOMVhmSmlreXpNMU50MDljODlpNG",
+      "tier": "reported",
+      "feedId": "gn-cooling",
+      "region": "global",
+      "stream": "news",
+      "score": -4,
       "breaking": false
     },
     {
@@ -3199,6 +3472,45 @@
       "breaking": false
     },
     {
+      "title": "Schneider Electric details liquid cooling orchestration for AI data centers - ET Datacenters",
+      "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOQzZzX0tpaTZkdmJhcVpXSldiMURtM3RNakxZNmhVckVLYmQ2cTBYajhfQ294U2JHaWQzc1Rzd3lxYmd6N2pxQzBjbmxMTVFGaWh4dC02em15ZkhlQ2RZTHgyaFlQNUF2V01xUENSWktPeVNSSXdKUlB0WHYxUXN5M0xNbGlpbXB0WmFubTlNdXBVSWxPLVRMS0NVNkhxc0psSHNUUzBUWklUd1o2bjZKSEVvLUhIajB3bjJ0WDkxRzlYZG8xNjk4OEw1bnMtOWdKSkI3d3l0Rk5xLWR5QlpydE4wUHpFbDJsd0xFRUNoZVNUN0FxYWY4eDV6a1Zid9IBgwJBVV95cUxQQ3BkTGdwU0U2RUFFeXlobFZNQmhqYnU4MTJhYkJmR3J2amJjQXV4ckRQeEE4cDJkTzU1YW9hdW1ZUndwM1RTTi1ZNGJNaW0ybFg2c3BWenRVeGNQMUlHcnNRRU82YkxyT3djRFZVSEZmZW52NlZjSUh3Q1AzU0xzTWx1UWZsbTcwWUdpR2t6dkJnRVZnaGdfd2YzUGNoSkUybnFfRHN6dzlJOS1oWmFNdkpFUGdkLVZ3LUFWOGxlV1doYUhzVHF1b2pWS0xCTWdScWxnQ2VwUFVsYU1NNzlBR2doc2tuQklIczBKek95bTBveFpsUk8tUk1EakNJMktQSVVV?oc=5",
+      "source": "ET Datacenters",
+      "published": "2026-11-12T08:00:00.000Z",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMi_gFBVV95cUxOQzZzX0tpaTZkdmJhcVpXSldiMURtM3RNakxZNmhVckVLYmQ2cTBYajhfQ294U2JHaWQzc1Rzd3lxYmd6N2pxQzBjbmxMTVFGaWh4dC02em15ZkhlQ2RZTHgyaFlQNUF2V01xUENSWktPeVNSSXdKUlB0WHYxUXN5M0xNbGlpbXB0WmFubTlNdXBVSWxPLVRMS0NVNkhxc0psSHNUUzBUWklUd1o2bjZKSEVvLUhIajB3bjJ0WDkxRzlYZG8xNjk4OEw1bnMtOWdKSkI3d3l0Rk5xLWR5QlpydE4wUHpFbDJsd0xFRUNoZVNUN0FxYWY4eDV6a1Zid9IBgwJBVV",
+      "tier": "reported",
+      "feedId": "gn-cooling",
+      "region": "global",
+      "stream": "technology",
+      "score": -4,
+      "breaking": false
+    },
+    {
+      "title": "Cooling orchestration software: A welcome addition to AI data center operations - Data Center Dynamics",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNRkIxSGxnbFFTS295T1ZwdGpOZXlhdjhNQVZkOWZqR3ZzOG10dFhRdFM5S3FDT0ZTUjh3SzdwcnNzMjhsVk84UWk5cWdfMVBoeFpwQThvLVNjNG9MMmVvelJ2ZHJma2tDM1FyWGtTMXQwRXhFdGw5bTVyRTRpQ1NxVDd6bGdCRlJKWTg3akxuLVNpQkcwemZ3QlF2V0lsWkl1aU81LWJlYVhLTktpeWZ1c0VOZTAxVEdlT3VIUkRmTjZUZ2p1?oc=5",
+      "source": "Data Center Dynamics",
+      "published": "2026-11-12T08:00:00.000Z",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMixAFBVV95cUxNRkIxSGxnbFFTS295T1ZwdGpOZXlhdjhNQVZkOWZqR3ZzOG10dFhRdFM5S3FDT0ZTUjh3SzdwcnNzMjhsVk84UWk5cWdfMVBoeFpwQThvLVNjNG9MMmVvelJ2ZHJma2tDM1FyWGtTMXQwRXhFdGw5bTVyRTRpQ1NxVDd6bGdCRlJKWTg3akxuLVNpQkcwemZ3QlF2V0lsWkl1aU81LWJlYVhLTktpeWZ1c0VOZTAxVEdlT3VIUkRmTjZUZ2p1?oc=5\" target=\"_blank\">Cooling orchestration software: A welcome addition to AI data c",
+      "tier": "reported",
+      "feedId": "gn-cooling",
+      "region": "global",
+      "stream": "technology",
+      "score": -4,
+      "breaking": false
+    },
+    {
+      "title": "Watchdog Rebukes Largest US Grid Over Data Center Power Costs - Bloomberg",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOSGg5NTBmUU9lT0dmNlpWVXVFcHhjX2EwQzN2bXBubmY3cTlSeGNhTWVkcTgtekpwd01TWFNkNVowbnFuRmxMUWJYaDFtUlAtQzJkZ3VoQXlnVDhIWGxNQkdmU0xxclNpbVFZdFlGcUczMWtoUTdGdWtRNS1DdWIxSG9Tb2RWY0dYVHVMWUthbTRpbVhoRDJwWnVxOUp4cVZ3OGNsTS1ZaUF3TUt5a0c3OW13?oc=5",
+      "source": "Bloomberg",
+      "published": "2026-11-12T08:00:00.000Z",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMisgFBVV95cUxOSGg5NTBmUU9lT0dmNlpWVXVFcHhjX2EwQzN2bXBubmY3cTlSeGNhTWVkcTgtekpwd01TWFNkNVowbnFuRmxMUWJYaDFtUlAtQzJkZ3VoQXlnVDhIWGxNQkdmU0xxclNpbVFZdFlGcUczMWtoUTdGdWtRNS1DdWIxSG9Tb2RWY0dYVHVMWUthbTRpbVhoRDJwWnVxOUp4cVZ3OGNsTS1ZaUF3TUt5a0c3OW13?oc=5\" target=\"_blank\">Watchdog Rebukes Largest US Grid Over Data Center Power Costs</a>&nbsp;&nbsp;<font colo",
+      "tier": "reported",
+      "feedId": "gn-grid-global",
+      "region": "global",
+      "stream": "news",
+      "score": -4,
+      "breaking": false
+    },
+    {
       "title": "‘Good decisions are made out in the open’: Alberta Energy Regulator faces legal challenge over public hearing changes - CTV News",
       "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQTVlRcUE1UUNsZ25faWpZbktrNUp6cFRWVXlYUWFLaFN1bU5mbnN1aFFRWGlma0xBdjVkSjFPT1VkeDdzYW5tOE5hUHdRaXZXS2pkSGhMT24tNDRiblNaWnc4R3dMclJSejNKV1VqSngtb0dFcmM1UlluT09BZzVfWk9KcXgwNElzaFRPZGl5OGFtVnBGaEptZFVsVmtwanAyME1iY2RiVU1Ec3U1S2ZFZXF4Y0RCV01sM2RZS3pqOXE3SzN0alB4R2VVX1JjSzVqUEtZS0owNFVCUkJCOFlaZC1ranRpWVEtejg4?oc=5",
       "source": "CTV News",
@@ -3212,19 +3524,6 @@
       "breaking": false
     },
     {
-      "title": "Groups challenge the Alberta Energy Regulator's new public hearings rules - CTV News",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQb2U2eEJETS1YbTU0ekNOVnFEQ2xzNEFobkYzT0d5UHBUWGx4YXhrTTFuNXFZcVp1d0kyTjY4Y2x5QXFHN0hsUURSRG5GcEwxSV9hS0pSUEt5ZkJBdjJpekxHVV8zLVBZMVptaFFybk52QVZ6QzhwZWRUVUZzUFQ0RGtEd0o5TTBVSndWQkFzUHctd2ZDN1pVS3o0NW5vdjQ1dzNPWlM5WUtwUlU2dGJLcVpxUjhJbUxoRUJHYklEaw?oc=5",
-      "source": "CTV News",
-      "published": "2026-11-12T08:00:00.000Z",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMivwFBVV95cUxQb2U2eEJETS1YbTU0ekNOVnFEQ2xzNEFobkYzT0d5UHBUWGx4YXhrTTFuNXFZcVp1d0kyTjY4Y2x5QXFHN0hsUURSRG5GcEwxSV9hS0pSUEt5ZkJBdjJpekxHVV8zLVBZMVptaFFybk52QVZ6QzhwZWRUVUZzUFQ0RGtEd0o5TTBVSndWQkFzUHctd2ZDN1pVS3o0NW5vdjQ1dzNPWlM5WUtwUlU2dGJLcVpxUjhJbUxoRUJHYklEaw?oc=5\" target=\"_blank\">Groups challenge the Alberta Energy Regulator's new public hearings r",
-      "tier": "reported",
-      "feedId": "gn-aer",
-      "region": "alberta",
-      "stream": "municipal",
-      "score": 5,
-      "breaking": false
-    },
-    {
       "title": "Enoch Cree Nation demands investigation into MAGA Energy approvals - The Narwhal",
       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5IR0hJX1kzMGRaSUxaQlRGR3JsSmEtQXpBX2UzVWxhMmxfem5VU3l1ektFdE02WHNvSW1LcndqckJadjVLM2wyaThLT1lQQW4wV3N3M3hmQ0FwZjRhdkFvUlZURFRBbGszWWtKdw?oc=5",
       "source": "The Narwhal",
@@ -3235,6 +3534,19 @@
       "region": "alberta",
       "stream": "news",
       "score": 6,
+      "breaking": false
+    },
+    {
+      "title": "Groups challenge the Alberta Energy Regulator's new public hearings rules - CTV News",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQb2U2eEJETS1YbTU0ekNOVnFEQ2xzNEFobkYzT0d5UHBUWGx4YXhrTTFuNXFZcVp1d0kyTjY4Y2x5QXFHN0hsUURSRG5GcEwxSV9hS0pSUEt5ZkJBdjJpekxHVV8zLVBZMVptaFFybk52QVZ6QzhwZWRUVUZzUFQ0RGtEd0o5TTBVSndWQkFzUHctd2ZDN1pVS3o0NW5vdjQ1dzNPWlM5WUtwUlU2dGJLcVpxUjhJbUxoRUJHYklEaw?oc=5",
+      "source": "CTV News",
+      "published": "2026-11-12T08:00:00.000Z",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMivwFBVV95cUxQb2U2eEJETS1YbTU0ekNOVnFEQ2xzNEFobkYzT0d5UHBUWGx4YXhrTTFuNXFZcVp1d0kyTjY4Y2x5QXFHN0hsUURSRG5GcEwxSV9hS0pSUEt5ZkJBdjJpekxHVV8zLVBZMVptaFFybk52QVZ6QzhwZWRUVUZzUFQ0RGtEd0o5TTBVSndWQkFzUHctd2ZDN1pVS3o0NW5vdjQ1dzNPWlM5WUtwUlU2dGJLcVpxUjhJbUxoRUJHYklEaw?oc=5\" target=\"_blank\">Groups challenge the Alberta Energy Regulator's new public hearings r",
+      "tier": "reported",
+      "feedId": "gn-aer",
+      "region": "alberta",
+      "stream": "municipal",
+      "score": 5,
       "breaking": false
     },
     {
@@ -3299,6 +3611,19 @@
       "feedId": "gn-canada-dc",
       "region": "canada",
       "stream": "news",
+      "score": -1,
+      "breaking": false
+    },
+    {
+      "title": "Tenstorrent is lobbying Ottawa for data-centre funding and sovereign AI contracts - The Logic",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNOTNkMG1iTDhzWTNVZU4tdy1QblU2WGRhTHJVR2pRb0dUdUlQU2VuMHdMRlVNWWxQUF9SVURsMVFTYW8yWHdyTi1UenBSZ2lvZk1XbF90dnc0azZob0t0RHkyUy1iYkJFbGZrNUJjQ0hiUXF4V1lnWUVQUEluMDFwLVNPNnRLa0NReEdiQXdReGVqWWNWeE9LMVg3X3BqY1ktYVE?oc=5",
+      "source": "The Logic",
+      "published": "2026-11-11T08:00:00.000Z",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiogFBVV95cUxNOTNkMG1iTDhzWTNVZU4tdy1QblU2WGRhTHJVR2pRb0dUdUlQU2VuMHdMRlVNWWxQUF9SVURsMVFTYW8yWHdyTi1UenBSZ2lvZk1XbF90dnc0azZob0t0RHkyUy1iYkJFbGZrNUJjQ0hiUXF4V1lnWUVQUEluMDFwLVNPNnRLa0NReEdiQXdReGVqWWNWeE9LMVg3X3BqY1ktYVE?oc=5\" target=\"_blank\">Tenstorrent is lobbying Ottawa for data-centre funding and sovereign AI contracts</a>&nbsp;&nbsp;<font color",
+      "tier": "reported",
+      "feedId": "gn-sovereign-ai",
+      "region": "canada",
+      "stream": "regulation",
       "score": -1,
       "breaking": false
     },
@@ -3615,6 +3940,19 @@
       "breaking": false
     },
     {
+      "title": "Shell Liquid Cooling Fluids - Shell Global",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQbEN1Y0pUQkd3WTljZHo5Sk55VDBiR0RZNkJzMjNCNGtBNGNRMFBmcEdCNGJPT0N1YXhUeVV1ZGt4aTBfWDd3cFZyb29CNjB5WmZjR3JJLW1mZ2hrTkZOdWs4SlU3aktTOXJHV00ydVA2QVNpczlnNUNxWTI1MUV2RUlubDY0TjRQeWJJenREOFFmM0RwQzMzTC0tN2Z1Slg5ZnRZWGNZUVlZTlJHWm5FanFHQ1BtODN4ci1tSUJ0ZXo?oc=5",
+      "source": "Shell Global",
+      "published": "2026-11-09T08:00:00.000Z",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiwAFBVV95cUxQbEN1Y0pUQkd3WTljZHo5Sk55VDBiR0RZNkJzMjNCNGtBNGNRMFBmcEdCNGJPT0N1YXhUeVV1ZGt4aTBfWDd3cFZyb29CNjB5WmZjR3JJLW1mZ2hrTkZOdWs4SlU3aktTOXJHV00ydVA2QVNpczlnNUNxWTI1MUV2RUlubDY0TjRQeWJJenREOFFmM0RwQzMzTC0tN2Z1Slg5ZnRZWGNZUVlZTlJHWm5FanFHQ1BtODN4ci1tSUJ0ZXo?oc=5\" target=\"_blank\">Shell Liquid Cooling Fluids</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">She",
+      "tier": "reported",
+      "feedId": "gn-cooling",
+      "region": "global",
+      "stream": "technology",
+      "score": -4,
+      "breaking": false
+    },
+    {
       "title": "Norway halts grid connection applications for new data centers - Data Center Dynamics",
       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNdGJNemF2Zks5SnlEd2FPZTVicm9LcGNMNDNvbk12LVNfdFBiTWpWNzZsR3VqYUIzM3ZTLUpTS0pRLXN0RFd2NnpoenpHeXNJM3F0eGJJS1RvV1NvTndIVmR3aEVhamRBT19hRUNvODZLVUNueEZkLVRQX3NmYlQ4RkVaMXl1QmtLSWwwUG1vQkFTSy1jLW1rdlM2VjdHMXJvUUN4dGk4cmoxZw?oc=5",
       "source": "Data Center Dynamics",
@@ -3638,6 +3976,19 @@
       "region": "alberta",
       "stream": "news",
       "score": 5,
+      "breaking": false
+    },
+    {
+      "title": "WATCH: Alberta Energy Regulator investigated - Edmonton Journal",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNcm1oUE1FeElFZHAtTlAwT1dqTHZyN3VnenEwUDNvU2NPYXVDenFvU09DZjhxRF9TWmpyWFRkOFlkT1FyVnIxOHg5S3JVTGtDM0pHTnQ2UC0tU0F6T1dsV3cycXFBTGpmZFk1Z1RNamxJaTNqWWNiR2FGRFVxdDVmaGlFaw?oc=5",
+      "source": "Edmonton Journal",
+      "published": "2026-11-09T08:00:00.000Z",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMigwFBVV95cUxNcm1oUE1FeElFZHAtTlAwT1dqTHZyN3VnenEwUDNvU2NPYXVDenFvU09DZjhxRF9TWmpyWFRkOFlkT1FyVnIxOHg5S3JVTGtDM0pHTnQ2UC0tU0F6T1dsV3cycXFBTGpmZFk1Z1RNamxJaTNqWWNiR2FGRFVxdDVmaGlFaw?oc=5\" target=\"_blank\">WATCH: Alberta Energy Regulator investigated</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Edmonton Journal</font>",
+      "tier": "reported",
+      "feedId": "gn-aer",
+      "region": "alberta",
+      "stream": "news",
+      "score": 2,
       "breaking": false
     },
     {
@@ -3693,6 +4044,19 @@
       "breaking": false
     },
     {
+      "title": "Data centers: how can AI growth and energy efficiency go hand in hand? - Orange.com",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxONUlFNU5wR1R3NjI2LTlyc2RpYllKZm4ydWVkb25MQi1meEcxTExlOU1IeWwwMDNVcC1RNmdoY2xWUEh4V09NOGJHY3I1Nm5wZEZEUVRzYU9VN2lBUTJrRmplaElfaHJrYXQxVi1YQU1xYWFjMkFpSGFYZnRnRDZPcVdlTFR3WFU4UnAxSExxOVo2NjlSd1JZa3hVZDdqd3hZckE?oc=5",
+      "source": "Orange.com",
+      "published": "2026-11-06T08:00:00.000Z",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiogFBVV95cUxONUlFNU5wR1R3NjI2LTlyc2RpYllKZm4ydWVkb25MQi1meEcxTExlOU1IeWwwMDNVcC1RNmdoY2xWUEh4V09NOGJHY3I1Nm5wZEZEUVRzYU9VN2lBUTJrRmplaElfaHJrYXQxVi1YQU1xYWFjMkFpSGFYZnRnRDZPcVdlTFR3WFU4UnAxSExxOVo2NjlSd1JZa3hVZDdqd3hZckE?oc=5\" target=\"_blank\">Data centers: how can AI growth and energy efficiency go hand in hand?</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">",
+      "tier": "reported",
+      "feedId": "gn-cooling",
+      "region": "global",
+      "stream": "technology",
+      "score": -4,
+      "breaking": false
+    },
+    {
       "title": "AI Data Centers Are Fueling a Nuclear Comeback",
       "url": "https://www.datacenterknowledge.com/energy-power-supply/ai-data-centers-are-fueling-a-nuclear-comeback",
       "source": "datacenterknowledge.com",
@@ -3728,19 +4092,6 @@
       "feedId": "gn-dc-alberta",
       "region": "alberta",
       "stream": "news",
-      "score": 2,
-      "breaking": false
-    },
-    {
-      "title": "CPP Investments raises Alberta data centre ceiling to 1.6 GW - Benefits and Pensions Monitor",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQR3pOcDdjcWtRMjdSWlJqRU9NS1ZBa3I0bURJTGFzN0tXRUh0QjNpWlRIZVRaRlJzRmkzN3luUEdHUHYyeV8tVmI2ZzFMTGtjTzU1SDRCNm16SDVhOXAtdmZfbnFZSHZKSWRQUHZwcnoydl9sLWlVa2diVjdrYjBUbWpCOXFEZHZtOHUybUpBSnJTQURIYkJhNDlPUU8wcUM4aXVneUlncXpGOEVLM2ZJa1NtMU8xZUhqNTE0WkhIc1hsRjBYSTdj?oc=5",
-      "source": "Benefits and Pensions Monitor",
-      "published": "2026-11-05T08:00:00.000Z",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMixwFBVV95cUxQR3pOcDdjcWtRMjdSWlJqRU9NS1ZBa3I0bURJTGFzN0tXRUh0QjNpWlRIZVRaRlJzRmkzN3luUEdHUHYyeV8tVmI2ZzFMTGtjTzU1SDRCNm16SDVhOXAtdmZfbnFZSHZKSWRQUHZwcnoydl9sLWlVa2diVjdrYjBUbWpCOXFEZHZtOHUybUpBSnJTQURIYkJhNDlPUU8wcUM4aXVneUlncXpGOEVLM2ZJa1NtMU8xZUhqNTE0WkhIc1hsRjBYSTdj?oc=5\" target=\"_blank\">CPP Investments raises Alberta data centre ceiling to 1.6 G",
-      "tier": "reported",
-      "feedId": "gn-parkland",
-      "region": "alberta",
-      "stream": "projects",
       "score": 2,
       "breaking": false
     },
@@ -3784,19 +4135,6 @@
       "breaking": false
     },
     {
-      "title": "Second night for community questions on Nova Scotia's first proposed AI data centre - Canada's National Observer",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOSzhkeFBvME5xYjk5cFM1T0pYQmd5cHhJNWtPNndicklpNi1PQmFVTF9BQ2UzUGJWZnBVWXNUTUpoSTl6MllQU2hjWEM2WWZVZXZsZjJhYmRtSjBSUlRRamhrVzRMS0Y4aWxFSi13RTZtOFZDY284T2hIYXN1N2RHOW1EMzVpZnNCNnpXMUUzR28yMlF6RHhmMXE1dXBDZzR5TjlNeUVUQWdUb2tOeWpjenZOYV9Rb0lzei01MUtMS3Jqdw?oc=5",
-      "source": "Canada's National Observer",
-      "published": "2026-11-05T08:00:00.000Z",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiwgFBVV95cUxOSzhkeFBvME5xYjk5cFM1T0pYQmd5cHhJNWtPNndicklpNi1PQmFVTF9BQ2UzUGJWZnBVWXNUTUpoSTl6MllQU2hjWEM2WWZVZXZsZjJhYmRtSjBSUlRRamhrVzRMS0Y4aWxFSi13RTZtOFZDY284T2hIYXN1N2RHOW1EMzVpZnNCNnpXMUUzR28yMlF6RHhmMXE1dXBDZzR5TjlNeUVUQWdUb2tOeWpjenZOYV9Rb0lzei01MUtMS3Jqdw?oc=5\" target=\"_blank\">Second night for community questions on Nova Scotia's first propo",
-      "tier": "reported",
-      "feedId": "gn-canada-dc",
-      "region": "canada",
-      "stream": "news",
-      "score": 1,
-      "breaking": false
-    },
-    {
       "title": "Factbox-Authorities tighten restrictions on data centres amid AI boom - Yahoo! Finance Canada",
       "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQdnNwZm9DNDAyaFhta0w0MXdsdkRrdlBtVjNvTnFETk5jR096ejIyZlFDMmhSb28zMW5TekpvYkU2dGVpY2tWdWpFZHQ5eEo4cDBJZU5ENjRCYnYwaC11R3BINUFhWlNzZF95cnk1eUFkLVNodHNxTTg3SERvZFF6VEY3Mmd6dFVCbUY0NW9kcHhBZnRCbDlxTA?oc=5",
       "source": "Yahoo! Finance Canada",
@@ -3823,6 +4161,19 @@
       "breaking": false
     },
     {
+      "title": "Authorities tighten restrictions on data centres amid AI boom - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOREI1bzR4R1VYZzJIMXV5dHdFTjZlVllpSE5ndnYweVRUREM1YVdLc3FwU2RDcHFJY1lhUFllUFg0NWVXLVIzejRkeHZYeXJzS2NyN21JSmtFdWppeWpOblgtaDRzSHNtR2szc1NSMl9lb05iczZUSWowbEpEZ2tpWlc4SUNram9qVElMckRQNUZfWjBOTXhqdGh5SS1OZWVENVY0VldOdDRLdFhOZjVreGlR?oc=5",
+      "source": "Reuters",
+      "published": "2026-11-05T08:00:00.000Z",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMisgFBVV95cUxOREI1bzR4R1VYZzJIMXV5dHdFTjZlVllpSE5ndnYweVRUREM1YVdLc3FwU2RDcHFJY1lhUFllUFg0NWVXLVIzejRkeHZYeXJzS2NyN21JSmtFdWppeWpOblgtaDRzSHNtR2szc1NSMl9lb05iczZUSWowbEpEZ2tpWlc4SUNram9qVElMckRQNUZfWjBOTXhqdGh5SS1OZWVENVY0VldOdDRLdFhOZjVreGlR?oc=5\" target=\"_blank\">Authorities tighten restrictions on data centres amid AI boom</a>&nbsp;&nbsp;<font colo",
+      "tier": "reported",
+      "feedId": "gn-grid-global",
+      "region": "global",
+      "stream": "news",
+      "score": -4,
+      "breaking": false
+    },
+    {
       "title": "Clean Power Rules Meet the Grid: How Capacity Constraints Shape Where Data Centers Can Build - Renewable Energy Magazine",
       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQeW5OSFRkb0dfd0pndXp2M1c1ZGZHd3EwUUJlT0ItMjdpSG1FTXM1Zmg3d3RCaVAxSnNkRkFtMElScFZOQW9BZHlmV2FicEp2c0l2Sjc5aUtUWGtNVkRYTXZYaE9JMThEeEhtVVFPc0lITWFnWEl4VlhoY1Ezb1lXVzF5cDZEU0FQdkExeTdkQjZodzU0UTQ4LVdMcVdfQ0k?oc=5",
       "source": "Renewable Energy Magazine",
@@ -3846,6 +4197,19 @@
       "region": "alberta",
       "stream": "news",
       "score": 2,
+      "breaking": false
+    },
+    {
+      "title": "Data center cooling explained: CRAC, CRAH & liquid cooling - mann+hummel",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPd2NsX0ZDY2syeEpFZkZmc3hlRXhaLUFmVkIxeG92M203bm9HRGRGUUtsY3RTdDRMX1NGNjJrWnF4bFdDdEhqbzVrcmNGN1l0ekhjQy0zbFNYZzByclpEU3E0YVpYREtpbk9fN2FUZWhiaTZYam1HeTRDeFFuVWdlSHN4Q1hfd0lZSURja2dhbTlGazV4amxz?oc=5",
+      "source": "mann+hummel",
+      "published": "2026-11-04T20:39:57.000Z",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMilwFBVV95cUxPd2NsX0ZDY2syeEpFZkZmc3hlRXhaLUFmVkIxeG92M203bm9HRGRGUUtsY3RTdDRMX1NGNjJrWnF4bFdDdEhqbzVrcmNGN1l0ekhjQy0zbFNYZzByclpEU3E0YVpYREtpbk9fN2FUZWhiaTZYam1HeTRDeFFuVWdlSHN4Q1hfd0lZSURja2dhbTlGazV4amxz?oc=5\" target=\"_blank\">Data center cooling explained: CRAC, CRAH & liquid cooling</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">mann+hummel</font>",
+      "tier": "reported",
+      "feedId": "gn-cooling",
+      "region": "global",
+      "stream": "technology",
+      "score": -4,
       "breaking": false
     },
     {
@@ -3898,6 +4262,19 @@
       "region": "canada",
       "stream": "news",
       "score": 1,
+      "breaking": false
+    },
+    {
+      "title": "Does Nvidia's Liquid Cooling Make Data Centers Use Less Water? - BGR",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9iSHBrVG9sMVpfUU5US1pzZThQcGJfVWhVQU9hU29zUEdJUFFKLXF2VlRXZVNMYnV6LUw0aUdsVWJqOHhfbUFpdmw3RmZUTGlaYW0wQ1F1QV9obUN0cWZvMzVHcV92b1Q2cEFleUVaTm5leTNWZDRZMm5GRzU?oc=5",
+      "source": "BGR",
+      "published": "2026-11-04T08:00:00.000Z",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMifEFVX3lxTE9iSHBrVG9sMVpfUU5US1pzZThQcGJfVWhVQU9hU29zUEdJUFFKLXF2VlRXZVNMYnV6LUw0aUdsVWJqOHhfbUFpdmw3RmZUTGlaYW0wQ1F1QV9obUN0cWZvMzVHcV92b1Q2cEFleUVaTm5leTNWZDRZMm5GRzU?oc=5\" target=\"_blank\">Does Nvidia's Liquid Cooling Make Data Centers Use Less Water?</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">BGR</font>",
+      "tier": "reported",
+      "feedId": "gn-cooling",
+      "region": "global",
+      "stream": "technology",
+      "score": -4,
       "breaking": false
     },
     {
@@ -3979,6 +4356,19 @@
       "breaking": false
     },
     {
+      "title": "UK Sets PUE 1.3 Target and Water Efficiency Expectations for Data Centers - Refindustry",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPRXFaUU5aT2pQR1NvZjlnT1N6bG9FTmNoUTlYc2lvbk16ZUZMRmdfV3NBRkhSN29jQVp0eTgweENpT2k2ZmpUel9lUzlHd0tPY0xhMXJpQVNzc1J6MjM4bGk0R20yU1N3eVIzZkFTYlAxX3hGdEktX1plMkp3WUowcjlqc2pqdVBfdEU5YU05YU51SmtXRmxPbmZsN3RCaG1TMENsMm93?oc=5",
+      "source": "Refindustry",
+      "published": "2026-11-03T08:00:00.000Z",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMipgFBVV95cUxPRXFaUU5aT2pQR1NvZjlnT1N6bG9FTmNoUTlYc2lvbk16ZUZMRmdfV3NBRkhSN29jQVp0eTgweENpT2k2ZmpUel9lUzlHd0tPY0xhMXJpQVNzc1J6MjM4bGk0R20yU1N3eVIzZkFTYlAxX3hGdEktX1plMkp3WUowcjlqc2pqdVBfdEU5YU05YU51SmtXRmxPbmZsN3RCaG1TMENsMm93?oc=5\" target=\"_blank\">UK Sets PUE 1.3 Target and Water Efficiency Expectations for Data Centers</a>&nbsp;&nbsp;<font color=\"#",
+      "tier": "reported",
+      "feedId": "gn-cooling",
+      "region": "global",
+      "stream": "technology",
+      "score": -4,
+      "breaking": false
+    },
+    {
       "title": "Deadly fire at CFB Wainwright renews compliance clash between oil operator and Alberta regulator - Yahoo News Canada",
       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9OajJmbVVTVEF0dDhjWGJ6ZDQ1UDFadlRhLWJ6QWhWd3lOc0E1YzR6dHZaZ3hQUEdwem8tbm9PTzljNVF0SWgteWxpQlRwMWZqNERDQXpTT3dOSjkyRlAyVDZYbEtQckE1cHNtelFJdjVGV1lSZHk5MkU2OXh0eDA?oc=5",
       "source": "Yahoo News Canada",
@@ -4044,16 +4434,29 @@
       "breaking": false
     },
     {
-      "title": "Six Reasons Why Canada Is Emerging As A Serious Data Centre Jurisdiction - Legal 500",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOcUxpVkN6am9EM0Z5RkpTWlhOZm9udHNhMkM5cUIxeWFCRjRvSDNZUnlxRDdKaGpYeTc5NzF3NUxtV3BBUGlLY3FkTjllQlFBazd3UmJMTXN6OXM2QWtwdzRVcmo1V01vUlFzeGsyZ1RYYWhZSjlSX25yNnZ4eVZmNGRzUGlVM3FzRTJ4X0ttOFBYeEd5STZsNnF4NXRFRDd0LTJyZUtqZG5tX3VrR0ZnVWxNRDVLUU82blRCcTlyaTZUeTg?oc=5",
-      "source": "Legal 500",
-      "published": "2026-10-30T12:37:58.000Z",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiwwFBVV95cUxOcUxpVkN6am9EM0Z5RkpTWlhOZm9udHNhMkM5cUIxeWFCRjRvSDNZUnlxRDdKaGpYeTc5NzF3NUxtV3BBUGlLY3FkTjllQlFBazd3UmJMTXN6OXM2QWtwdzRVcmo1V01vUlFzeGsyZ1RYYWhZSjlSX25yNnZ4eVZmNGRzUGlVM3FzRTJ4X0ttOFBYeEd5STZsNnF4NXRFRDd0LTJyZUtqZG5tX3VrR0ZnVWxNRDVLUU82blRCcTlyaTZUeTg?oc=5\" target=\"_blank\">Six Reasons Why Canada Is Emerging As A Serious Data Centre Juri",
+      "title": "New national security strategy calls for worst-case scenario preparations including ‘war’ - CTV News",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNeWpPWmRsUFJXODVKNzRlOHBGNmVOWkFqbk5jeXpUOWdBZy1FM055M0dBNUE4bHdKN180LWVQQzhVZ1RKRGM2NnNPMUh3RmFOTmdGY0xCMno3c3NIUHhmdlBOdFRqY3RybDA2Y01RMDdXSGVscnRxQ1E1RmFKMERCNW1jX2YyY29GNjhxb09Ld1U4aG1TdDNITnlBb1Q5bkJ5VEV6Vy0zRzA2UHdkVUI1Umh2aUdrR0dwcy1wcjN6ZjUxakNoeWJ3?oc=5",
+      "source": "CTV News",
+      "published": "2026-10-31T07:00:00.000Z",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMixwFBVV95cUxNeWpPWmRsUFJXODVKNzRlOHBGNmVOWkFqbk5jeXpUOWdBZy1FM055M0dBNUE4bHdKN180LWVQQzhVZ1RKRGM2NnNPMUh3RmFOTmdGY0xCMno3c3NIUHhmdlBOdFRqY3RybDA2Y01RMDdXSGVscnRxQ1E1RmFKMERCNW1jX2YyY29GNjhxb09Ld1U4aG1TdDNITnlBb1Q5bkJ5VEV6Vy0zRzA2UHdkVUI1Umh2aUdrR0dwcy1wcjN6ZjUxakNoeWJ3?oc=5\" target=\"_blank\">New national security strategy calls for worst-case scenari",
       "tier": "reported",
-      "feedId": "gn-canada-dc",
+      "feedId": "gn-gov-launch",
       "region": "canada",
-      "stream": "news",
+      "stream": "policy",
       "score": -1,
+      "breaking": false
+    },
+    {
+      "title": "Energy Efficiency, Sustainability, and PUE Optimization: Where Margin and Mandate Meet - Global Data Center Hub",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPSHg1WGhKNGNad1dHeHM1U29KRGZXdjlmUEpCRnlTSUl2Z3hFUy15TXJsSEJfR0RKSGlqNWM4dExOaHppdGZnMERFakFmUHZvbFpUbGxfNTBZSHlSbmRaclhxbkJVZGx0bTlKTjJEdDdJNEJMd1ZjYXpBLWR3amNQclcyVUdqbklzMmx4eg?oc=5",
+      "source": "Global Data Center Hub",
+      "published": "2026-10-31T07:00:00.000Z",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMijAFBVV95cUxPSHg1WGhKNGNad1dHeHM1U29KRGZXdjlmUEpCRnlTSUl2Z3hFUy15TXJsSEJfR0RKSGlqNWM4dExOaHppdGZnMERFakFmUHZvbFpUbGxfNTBZSHlSbmRaclhxbkJVZGx0bTlKTjJEdDdJNEJMd1ZjYXpBLWR3amNQclcyVUdqbklzMmx4eg?oc=5\" target=\"_blank\">Energy Efficiency, Sustainability, and PUE Optimization: Where Margin and Mandate Meet</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Global Data C",
+      "tier": "reported",
+      "feedId": "gn-cooling",
+      "region": "global",
+      "stream": "technology",
+      "score": -4,
       "breaking": false
     },
     {
@@ -4135,16 +4538,29 @@
       "breaking": false
     },
     {
-      "title": "Houston resists calls for legislation as AI data centre backlash grows - Canada's National Observer",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNdkw4M3o3OGxLMllrbElSS0hMdS1pdGI3aUM4dE9HaXBjTjZZV1Roa1MwRHl4dkRweGh6VWR3a3BodVdoUTJEbEJkZ3NNM1hOcC1KcEpNaTFtWGYzYW5GaEVhbE5xMFlRT0hHbHZaRHpBclBkeHIyZTA5UDU2ZXVPbGplQ2RVdjVsc2VOQkV3UmtuWkNjRUl6UlNFS3JVanc2aG4xalB4V0luemdTMVU4dy13?oc=5",
-      "source": "Canada's National Observer",
+      "title": "Combining liquid-cooled & air-cooled load banks for effective data center commissioning - Data Centre Solutions",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQcGxjSnBxVW0ycUZ6X29HMG9XRmxTNjA0bTkxNWd0RVQyb2V5RFlHSWdaSndodENlNnFRUF9TeWtobi1wd2wzRWJRVFhQZm1Iak5kc2JQdGk5dUs1QUJ3SkZERHVMd1QxZVQ1bU5VVVA4Z2xRT3UwUEFhSlROSEVVQVZIb1BzakRMY21GU096NXUzdFo5VUJzTXk2eHJRTUZkNGNLLTFHeExORENWY3NuQ3ZZOWc3aDlOb3JQTFBQeWkyLVRo?oc=5",
+      "source": "Data Centre Solutions",
       "published": "2026-10-30T07:00:00.000Z",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMisgFBVV95cUxNdkw4M3o3OGxLMllrbElSS0hMdS1pdGI3aUM4dE9HaXBjTjZZV1Roa1MwRHl4dkRweGh6VWR3a3BodVdoUTJEbEJkZ3NNM1hOcC1KcEpNaTFtWGYzYW5GaEVhbE5xMFlRT0hHbHZaRHpBclBkeHIyZTA5UDU2ZXVPbGplQ2RVdjVsc2VOQkV3UmtuWkNjRUl6UlNFS3JVanc2aG4xalB4V0luemdTMVU4dy13?oc=5\" target=\"_blank\">Houston resists calls for legislation as AI data centre backlash grows</a>&nbsp;&nbsp;<",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMixAFBVV95cUxQcGxjSnBxVW0ycUZ6X29HMG9XRmxTNjA0bTkxNWd0RVQyb2V5RFlHSWdaSndodENlNnFRUF9TeWtobi1wd2wzRWJRVFhQZm1Iak5kc2JQdGk5dUs1QUJ3SkZERHVMd1QxZVQ1bU5VVVA4Z2xRT3UwUEFhSlROSEVVQVZIb1BzakRMY21GU096NXUzdFo5VUJzTXk2eHJRTUZkNGNLLTFHeExORENWY3NuQ3ZZOWc3aDlOb3JQTFBQeWkyLVRo?oc=5\" target=\"_blank\">Combining liquid-cooled & air-cooled load banks for effective d",
       "tier": "reported",
-      "feedId": "gn-canada-dc",
-      "region": "canada",
-      "stream": "regulation",
-      "score": -1,
+      "feedId": "gn-cooling",
+      "region": "global",
+      "stream": "technology",
+      "score": -4,
+      "breaking": false
+    },
+    {
+      "title": "Three critical challenges facing European data centres and how better measurement helps solve them - Data Centre Solutions",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOeGNhSVRwMWtnMUprV0Q4LVdCRnRHdXNhajF1N3VnXy1LZ2tyNnUzRmVKMFRiTTVyalBFdjhNQWlIVmNhbENERmxkNmRVQkJ5NXlvYkx4Vmo0QVdKMTVRZExtTzhvWE9BdDBPeDFVYlZ0UmZVaHdZdW0tWWpJNEFXZHVQRkRUc0VVdkRXWFlzRTJFbl9qZWxROVRsckxoR0F1YnNTX1FIam1YR25WZzRGY3lSZzQ1ekJtU1preXVMRE1ERm5sZTFBY1dJZmVldlc2d2c1b09n?oc=5",
+      "source": "Data Centre Solutions",
+      "published": "2026-10-30T07:00:00.000Z",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMi1gFBVV95cUxOeGNhSVRwMWtnMUprV0Q4LVdCRnRHdXNhajF1N3VnXy1LZ2tyNnUzRmVKMFRiTTVyalBFdjhNQWlIVmNhbENERmxkNmRVQkJ5NXlvYkx4Vmo0QVdKMTVRZExtTzhvWE9BdDBPeDFVYlZ0UmZVaHdZdW0tWWpJNEFXZHVQRkRUc0VVdkRXWFlzRTJFbl9qZWxROVRsckxoR0F1YnNTX1FIam1YR25WZzRGY3lSZzQ1ekJtU1preXVMRE1ERm5sZTFBY1dJZmVldlc2d2c1b09n?oc=5\" target=\"_blank\">Three critical challenges facing Europe",
+      "tier": "reported",
+      "feedId": "gn-cooling",
+      "region": "global",
+      "stream": "news",
+      "score": -4,
       "breaking": false
     },
     {
@@ -4197,6 +4613,32 @@
       "region": "canada",
       "stream": "projects",
       "score": 1,
+      "breaking": false
+    },
+    {
+      "title": "How Do You Know If Your Data Center Provider Is Managing Its Cooling Responsibly? - Environment+Energy Leader",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQT1dfYzBVRnhXdnJ0cHJ6STItazB5N1Bna2dWN0huOTZQdDRXN0ZsS0h0SDV2MThDZVBWREV5bmlKa1Q4MVh2R0RQcTlSUkM3WmJSWFl6QUc1Z0s5alhETDZIRXVmYkNfekN6NFM1VHJxeHQxVno2ZWtQdHdYdFk2TDlsSGhKLVctakpjdUh1U3hkUmxxV3U0bVEyLWQyeGs1WW9KOExwa2EtX0pDMjlsV1RtMVlrRTdJb1k0MnlwVENlQkhNdzJ6cXZCWHFSY2ti?oc=5",
+      "source": "Environment+Energy Leader",
+      "published": "2026-10-29T07:00:00.000Z",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMi0AFBVV95cUxQT1dfYzBVRnhXdnJ0cHJ6STItazB5N1Bna2dWN0huOTZQdDRXN0ZsS0h0SDV2MThDZVBWREV5bmlKa1Q4MVh2R0RQcTlSUkM3WmJSWFl6QUc1Z0s5alhETDZIRXVmYkNfekN6NFM1VHJxeHQxVno2ZWtQdHdYdFk2TDlsSGhKLVctakpjdUh1U3hkUmxxV3U0bVEyLWQyeGs1WW9KOExwa2EtX0pDMjlsV1RtMVlrRTdJb1k0MnlwVENlQkhNdzJ6cXZCWHFSY2ti?oc=5\" target=\"_blank\">How Do You Know If Your Data Center Provider Is",
+      "tier": "reported",
+      "feedId": "gn-cooling",
+      "region": "global",
+      "stream": "technology",
+      "score": -4,
+      "breaking": false
+    },
+    {
+      "title": "Ecolab’s Emilio Tenuta on Data Centre Water Stewardship - Data Centre Magazine",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPWUZQQ3c2VDJwNXRlMjgyVVYxSlROOXhKd1VaaHUyNXBaYTJRNzlFcVlhbzRUbzl3QVlqU0tOUzlyZ1RwZ3ZsQ0hBQmlQeUJIWXBGbFVseHhtX2ZTV1NBYVl6dUpqcU1TUFlndjVrbmxHQ045UjFmUTNCMXhHTUhGMHFlMS1NRjZ6TW4teWo5aWRkc2p1enB2WkZR?oc=5",
+      "source": "Data Centre Magazine",
+      "published": "2026-10-29T07:00:00.000Z",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMimgFBVV95cUxPWUZQQ3c2VDJwNXRlMjgyVVYxSlROOXhKd1VaaHUyNXBaYTJRNzlFcVlhbzRUbzl3QVlqU0tOUzlyZ1RwZ3ZsQ0hBQmlQeUJIWXBGbFVseHhtX2ZTV1NBYVl6dUpqcU1TUFlndjVrbmxHQ045UjFmUTNCMXhHTUhGMHFlMS1NRjZ6TW4teWo5aWRkc2p1enB2WkZR?oc=5\" target=\"_blank\">Ecolab’s Emilio Tenuta on Data Centre Water Stewardship</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Data Centre Magazine</font",
+      "tier": "reported",
+      "feedId": "gn-cooling",
+      "region": "global",
+      "stream": "news",
+      "score": -4,
       "breaking": false
     },
     {
@@ -4356,6 +4798,19 @@
       "breaking": false
     },
     {
+      "title": "Castrol’s Peter Huang on cooling high-density AI data centers [Q&A] - TNGlobal",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQQjZ5UW5LV0tmSFFncVF0LTd5bTEtbld3WjhIVVg5Tng3Q0NJczMycnMxOW1BUzNZTzVEX0xqNTFPamhFMThLd3VBLVlORnhuT3ZYcjhmM21PVDRQNkVEUFF2cDJLWW1TMWhrdTE5cVNsWFctZmJSRThpLW02WUFFaWVCWGJIZ0Fz?oc=5",
+      "source": "TNGlobal",
+      "published": "2026-10-23T07:00:00.000Z",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiiAFBVV95cUxQQjZ5UW5LV0tmSFFncVF0LTd5bTEtbld3WjhIVVg5Tng3Q0NJczMycnMxOW1BUzNZTzVEX0xqNTFPamhFMThLd3VBLVlORnhuT3ZYcjhmM21PVDRQNkVEUFF2cDJLWW1TMWhrdTE5cVNsWFctZmJSRThpLW02WUFFaWVCWGJIZ0Fz?oc=5\" target=\"_blank\">Castrol’s Peter Huang on cooling high-density AI data centers [Q&A]</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">TNGlobal</font>",
+      "tier": "reported",
+      "feedId": "gn-cooling",
+      "region": "global",
+      "stream": "technology",
+      "score": -4,
+      "breaking": false
+    },
+    {
       "title": "Ottawa ‘not responsible’ for regulating AI data centre power use: minister - Global News",
       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNS055Q3lhY0czLWxjYWxiSUpwTmh5TjJ5cEFsLUpad3Q3MERQc2FQV3BXbjFpTnNFX2tJNVUxWTFMSUswYXpCdDhyc2w5SkZYTEZHQ1pHV1dncWcxVEtkVFFWXzhjZy1CMmFrWFlrNUhHbUU1SEdXWTlObWFGamJEa2pDRmhhNENnWG9OVDdYUlY5ZkoweFlNNFBHcFdrcV9rMlRJWWxDYzVCT3hYbGxqTzV6amc?oc=5",
       "source": "Global News",
@@ -4395,6 +4850,45 @@
       "breaking": false
     },
     {
+      "title": "Growing Data Center Power Density and Improved Energy Efficiency - IDTechEx",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQbUE3ODcwZFo2cFJpSVdCcWxNRzBLLWs4U05vZFBvQVNSSVFxSENVVENpdFNXVi1sSVdVb29ZMTFvM2d6VHFDcDZDSVZnWUxmQXh2NWx3NzRBczJ5UW13XzI2MEpfQTYxTVlQOTJkQ0t0b1VTMy1VZFhuQnRsNmhfdUVrMnBNZGtOOTRVMWs3NEYxQWk4MklMUTlobzRYNklrc3Rjal9KY2hpX2hfQ3JGOEpEOW1Hdw?oc=5",
+      "source": "IDTechEx",
+      "published": "2026-10-21T07:00:00.000Z",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMitgFBVV95cUxQbUE3ODcwZFo2cFJpSVdCcWxNRzBLLWs4U05vZFBvQVNSSVFxSENVVENpdFNXVi1sSVdVb29ZMTFvM2d6VHFDcDZDSVZnWUxmQXh2NWx3NzRBczJ5UW13XzI2MEpfQTYxTVlQOTJkQ0t0b1VTMy1VZFhuQnRsNmhfdUVrMnBNZGtOOTRVMWs3NEYxQWk4MklMUTlobzRYNklrc3Rjal9KY2hpX2hfQ3JGOEpEOW1Hdw?oc=5\" target=\"_blank\">Growing Data Center Power Density and Improved Energy Efficiency</a>&nbsp;&nbsp;<",
+      "tier": "reported",
+      "feedId": "gn-cooling",
+      "region": "global",
+      "stream": "technology",
+      "score": -4,
+      "breaking": false
+    },
+    {
+      "title": "Mitsubishi Heavy Industries Certifies 10 MW Chiller for US Data Centers - Refindustry",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOVHJvVEZrUmM4eDAzUHFqUUFrRUxrbFFmSUlaSnhIOWxzU0N6SjNFdVhoYWMwRzFfRGxMRVZqSFRhb2dWbGJMUm5fekJRcmZEQzJVcDhWVGN3YUplVEZLWWJQM3JrQnE1eXBwUXBZQTJISTVoMDJJVmwzejZrTS1TRFdzcEJGZjZ2d1BkODd2bDdiUXZuWl9xTUktaTVMd0F0VEhj?oc=5",
+      "source": "Refindustry",
+      "published": "2026-10-20T07:00:00.000Z",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiowFBVV95cUxOVHJvVEZrUmM4eDAzUHFqUUFrRUxrbFFmSUlaSnhIOWxzU0N6SjNFdVhoYWMwRzFfRGxMRVZqSFRhb2dWbGJMUm5fekJRcmZEQzJVcDhWVGN3YUplVEZLWWJQM3JrQnE1eXBwUXBZQTJISTVoMDJJVmwzejZrTS1TRFdzcEJGZjZ2d1BkODd2bDdiUXZuWl9xTUktaTVMd0F0VEhj?oc=5\" target=\"_blank\">Mitsubishi Heavy Industries Certifies 10 MW Chiller for US Data Centers</a>&nbsp;&nbsp;<font color=\"#6f6f6f",
+      "tier": "reported",
+      "feedId": "gn-cooling",
+      "region": "global",
+      "stream": "projects",
+      "score": -4,
+      "breaking": false
+    },
+    {
+      "title": "Ablecom releases whitepaper introducing high-efficiency RDHx liquid cooling solution - Data Center Dynamics",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQUUo2SXA4MlJhWGJnVHJTTlVkSFYyQzJoWVE5anlqaE1vNTIwYUdGNXRLeWhYNDRmMV84RTV5a3k1Y3V5QjQ5c2wyMWFzRkdJRjFRSVJud1pjT1VuVnFZMWgtYmtwY0M0VGJXTkFycHM4MExjdjFTNmh1RG9PRUN1Y21xVW5Od2VoeE9WNUdjekUyd2FTUzMxV0xqLUpKWXdYREc5TVQzSWZlVW5uWDJNbjdyY3JKU0h3bmtBRnlmU21xMzBwZk9OWlVmWWhTUUx2bEE?oc=5",
+      "source": "Data Center Dynamics",
+      "published": "2026-10-20T07:00:00.000Z",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMi0gFBVV95cUxQUUo2SXA4MlJhWGJnVHJTTlVkSFYyQzJoWVE5anlqaE1vNTIwYUdGNXRLeWhYNDRmMV84RTV5a3k1Y3V5QjQ5c2wyMWFzRkdJRjFRSVJud1pjT1VuVnFZMWgtYmtwY0M0VGJXTkFycHM4MExjdjFTNmh1RG9PRUN1Y21xVW5Od2VoeE9WNUdjekUyd2FTUzMxV0xqLUpKWXdYREc5TVQzSWZlVW5uWDJNbjdyY3JKU0h3bmtBRnlmU21xMzBwZk9OWlVmWWhTUUx2bEE?oc=5\" target=\"_blank\">Ablecom releases whitepaper introducing high",
+      "tier": "reported",
+      "feedId": "gn-cooling",
+      "region": "global",
+      "stream": "technology",
+      "score": -4,
+      "breaking": false
+    },
+    {
       "title": "Anthropic’s 1st Canadian Data Centre Lease is With EverWind - Data Centre Magazine",
       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxObjFWaVZBVng3UWpsSy1sMGVQcEpnbTBtb1YzLUduczc5NTdEeTU4QnlqeXBBdzRmYmtaVkN6b0JKb2JlRlh3SjhuTWdlMGRTVTFNdF80TGkyX1ZfYVBycXVDcUNGZ2Roa2lnOVV6VG9BYjl2RkYxMkJZRU9PNGdWQnBaNUdGTzZyWU5mb0ttRkZMaTljcldZSGs3NXM?oc=5",
       "source": "Data Centre Magazine",
@@ -4421,22 +4915,22 @@
       "breaking": false
     },
     {
-      "title": "New Brunswick's data centre debate highlights cross-country tension over AI facilities - Canada's National Observer",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQd0V4TVBxYUQ4dUYwaU9Fa2w3UGpsbFZVcmpNc3o4bDRLSkR1QTkyOTNzaks4STgzU0N2LTFoTzBMWmdsRFdkRFNiSEgyR2xLZVdHMWRvMUJaaEoyUEI1eTEzVjBuNXgxVUtuc2ptSEtoUl9VVFZCSFNRZVZ4NFpobXVpU1otSndOOHZHYzNWMERkUnU0djkxY1QxNl92UEo1QUVDcGdJWWpSNm54UFRocjh4VzNhT3daUS1tbDlxbTM?oc=5",
-      "source": "Canada's National Observer",
+      "title": "Daikin unveils 2.5MW liquid cooling CDUs for AI data centres - Data Centre Solutions",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPTFRPVmozTEE4djU2bGZaYWlDTFVqdTZxZWVBdjNMek5CbzFJVUpvbERmV212QkU2TUVHa1dtRm43dDBCUzNkVGZtWkZJMVZxWE1YaHZURVJEbUNVaVJLS3AySXQxZjAtR2VjRlY2UVFLWEJoNl9heHJQajJjT0hNUktjdl9aRWxYbXFHdEhJVWc1dm9vNjlicFdKbjVxM1Vk?oc=5",
+      "source": "Data Centre Solutions",
       "published": "2026-10-19T07:00:00.000Z",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiwAFBVV95cUxQd0V4TVBxYUQ4dUYwaU9Fa2w3UGpsbFZVcmpNc3o4bDRLSkR1QTkyOTNzaks4STgzU0N2LTFoTzBMWmdsRFdkRFNiSEgyR2xLZVdHMWRvMUJaaEoyUEI1eTEzVjBuNXgxVUtuc2ptSEtoUl9VVFZCSFNRZVZ4NFpobXVpU1otSndOOHZHYzNWMERkUnU0djkxY1QxNl92UEo1QUVDcGdJWWpSNm54UFRocjh4VzNhT3daUS1tbDlxbTM?oc=5\" target=\"_blank\">New Brunswick's data centre debate highlights cross-country tension ",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMioAFBVV95cUxPTFRPVmozTEE4djU2bGZaYWlDTFVqdTZxZWVBdjNMek5CbzFJVUpvbERmV212QkU2TUVHa1dtRm43dDBCUzNkVGZtWkZJMVZxWE1YaHZURVJEbUNVaVJLS3AySXQxZjAtR2VjRlY2UVFLWEJoNl9heHJQajJjT0hNUktjdl9aRWxYbXFHdEhJVWc1dm9vNjlicFdKbjVxM1Vk?oc=5\" target=\"_blank\">Daikin unveils 2.5MW liquid cooling CDUs for AI data centres</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Data Centre S",
       "tier": "reported",
-      "feedId": "gn-canada-dc",
-      "region": "canada",
-      "stream": "news",
-      "score": -1,
+      "feedId": "gn-cooling",
+      "region": "global",
+      "stream": "technology",
+      "score": -4,
       "breaking": false
     },
     {
-      "title": "Alberta Regulator Seized Gas Wells on Army Base Before Fire - Bloomberg.com",
+      "title": "Alberta Regulator Seized Gas Wells on Army Base Before Fire - Bloomberg",
       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOdGV5bzRKTGhMX1FOX0RzUExwb3BMQ0c2eEFBQ0U4ejBFWXZFSmpyQld4ZnhHVENTenhGaHZOYnExSmEtMkNrOEhOXzFuQmpTSzl1dkpfVXZvVnpfdWdGbjFCLU5qM3pvZGxiMlhZMXVJZGtBeWdNUHJrcUlIaUNCOVhwSVhodnBFclFpRjNTWTVyd0tCUHVHT2g5dzdqZTFqdEQyWVRMNy1vcEVBa3FNTDdBQnhnZw?oc=5",
-      "source": "Bloomberg.com",
+      "source": "Bloomberg",
       "published": "2026-10-19T07:00:00.000Z",
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMitgFBVV95cUxOdGV5bzRKTGhMX1FOX0RzUExwb3BMQ0c2eEFBQ0U4ejBFWXZFSmpyQld4ZnhHVENTenhGaHZOYnExSmEtMkNrOEhOXzFuQmpTSzl1dkpfVXZvVnpfdWdGbjFCLU5qM3pvZGxiMlhZMXVJZGtBeWdNUHJrcUlIaUNCOVhwSVhodnBFclFpRjNTWTVyd0tCUHVHT2g5dzdqZTFqdEQyWVRMNy1vcEVBa3FNTDdBQnhnZw?oc=5\" target=\"_blank\">Alberta Regulator Seized Gas Wells on Army Base Before Fire</a>&nbsp;&nbsp;<font ",
       "tier": "reported",
@@ -4456,6 +4950,19 @@
       "feedId": "gn-canada-dc",
       "region": "canada",
       "stream": "news",
+      "score": -1,
+      "breaking": false
+    },
+    {
+      "title": "N.B. Power says 10 data centre projects have applications to connect to electrical system - CBC",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPX21qODdSdm5CdC14cjVQVWZYYTAtUWZrUFJVTUY0T0lsNmVobTFxQ3FwT0hUMnRCMVNpRlJjTjRVYjhxLWhWc2c1RjdDWG83UUZiQXBYUnF6Smd0QWRUMjRsWWNVcVpvd1BCMU5vajNhd25BTmtUN0FsbnlKWHdnUFZKN2ZwUnlXUXY2eW9TaGlmUGpz?oc=5",
+      "source": "CBC",
+      "published": "2026-10-16T07:00:00.000Z",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMilAFBVV95cUxPX21qODdSdm5CdC14cjVQVWZYYTAtUWZrUFJVTUY0T0lsNmVobTFxQ3FwT0hUMnRCMVNpRlJjTjRVYjhxLWhWc2c1RjdDWG83UUZiQXBYUnF6Smd0QWRUMjRsWWNVcVpvd1BCMU5vajNhd25BTmtUN0FsbnlKWHdnUFZKN2ZwUnlXUXY2eW9TaGlmUGpz?oc=5\" target=\"_blank\">N.B. Power says 10 data centre projects have applications to connect to electrical system</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">",
+      "tier": "reported",
+      "feedId": "gn-canada-dc",
+      "region": "canada",
+      "stream": "projects",
       "score": -1,
       "breaking": false
     },
@@ -4538,19 +5045,6 @@
       "breaking": false
     },
     {
-      "title": "Why are municipalities trying to regulate data centres in Canada? - PressProgress",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQTlVLeXZGRVlkTFNVN2FULU9RQWdKWTBmMWtQY1l2bF9qb0ZVTm1SMnM4WFhFbkZRbm5NQWhuWjRBVGFUUTNJdjEyU3BBdUItYzE4MWlwV3lJZXBpalp4ck5BRGJrcFlkbGdBOWZ4UThnYkU3QmloV0w0alJReFBvSzFRSlhIREU4OVJMSGpWdFQ5YmlO?oc=5",
-      "source": "PressProgress",
-      "published": "2026-10-13T07:00:00.000Z",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMilAFBVV95cUxQTlVLeXZGRVlkTFNVN2FULU9RQWdKWTBmMWtQY1l2bF9qb0ZVTm1SMnM4WFhFbkZRbm5NQWhuWjRBVGFUUTNJdjEyU3BBdUItYzE4MWlwV3lJZXBpalp4ck5BRGJrcFlkbGdBOWZ4UThnYkU3QmloV0w0alJReFBvSzFRSlhIREU4OVJMSGpWdFQ5YmlO?oc=5\" target=\"_blank\">Why are municipalities trying to regulate data centres in Canada?</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">PressProgress</font>",
-      "tier": "reported",
-      "feedId": "gn-canada-dc",
-      "region": "canada",
-      "stream": "municipal",
-      "score": -1,
-      "breaking": false
-    },
-    {
       "title": "Posthaste: Data centre anger is boiling over in Canada and here's where opposition is highest - Financial Post",
       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA2Nm8yME9HemZUTUo2eHNQZ3c2el8zNUVWVG9xeFhoMzBZVTkzVlFUN05PcWxjOWRIR25UZDB1UTh1NWdUcjkySGJaeHUtbDZRa2tIanotVl9uVEZuQnZsX3lpOWVkeUdELXV5anhvbDQtYTVuQjZqcFVha2FMMUE?oc=5",
       "source": "Financial Post",
@@ -4560,6 +5054,19 @@
       "feedId": "gn-canada-dc",
       "region": "canada",
       "stream": "news",
+      "score": -1,
+      "breaking": false
+    },
+    {
+      "title": "Why are municipalities trying to regulate data centres in Canada? - PressProgress",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQTlVLeXZGRVlkTFNVN2FULU9RQWdKWTBmMWtQY1l2bF9qb0ZVTm1SMnM4WFhFbkZRbm5NQWhuWjRBVGFUUTNJdjEyU3BBdUItYzE4MWlwV3lJZXBpalp4ck5BRGJrcFlkbGdBOWZ4UThnYkU3QmloV0w0alJReFBvSzFRSlhIREU4OVJMSGpWdFQ5YmlO?oc=5",
+      "source": "PressProgress",
+      "published": "2026-10-13T07:00:00.000Z",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMilAFBVV95cUxQTlVLeXZGRVlkTFNVN2FULU9RQWdKWTBmMWtQY1l2bF9qb0ZVTm1SMnM4WFhFbkZRbm5NQWhuWjRBVGFUUTNJdjEyU3BBdUItYzE4MWlwV3lJZXBpalp4ck5BRGJrcFlkbGdBOWZ4UThnYkU3QmloV0w0alJReFBvSzFRSlhIREU4OVJMSGpWdFQ5YmlO?oc=5\" target=\"_blank\">Why are municipalities trying to regulate data centres in Canada?</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">PressProgress</font>",
+      "tier": "reported",
+      "feedId": "gn-canada-dc",
+      "region": "canada",
+      "stream": "municipal",
       "score": -1,
       "breaking": false
     },
@@ -4622,7 +5129,7 @@
       "published": "2026-10-08T07:00:00.000Z",
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMiekFVX3lxTE1jM2NkYm5FbmVUMjk4NkJaSE55NmE2SGhqVW9UYXZ4aXJ0TF9rcGlIRy1Gb29GX1VjZ2dERnVYTUQwUjBBam03RGFLUEtCR21pWm1FcG9VRTM5N21wME1vVHg4M0R2ejdHb0FrZk5FOHBFMzJoNzRGZWVR?oc=5\" target=\"_blank\">Company hopes to build AI data centre at Edmonton Energy and Technology Park</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">CBC</font>",
       "tier": "reported",
-      "feedId": "gn-sturgeon",
+      "feedId": "gn-dc-alberta",
       "region": "alberta",
       "stream": "projects",
       "score": 2,
@@ -4655,6 +5162,19 @@
       "breaking": false
     },
     {
+      "title": "McKinsey forecasts 24 per cent annual data center power demand growth - ET Datacenters",
+      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNaXlmSWtHZjBqT1pmWEZfeGJvOVl4R0taTzdTMlozbUhNY2NPU2pxNzY0cHNBd2R1TW9USVlGYzVYR205SV9va04yNzlaNjVsNnpmWkY4aUtrTHZUMTVwYXUwb0d1emRqdjBCYnRDbWdpeEt1bXJ5UFhyZVNKRzVWS04yeU44WmR1UHl0WWFWeWxDeC04UWNWSVFvckJJek0tQ2VPbHNYa09BV0cxOUNtRjdYWFFmd1lBN3o4aE9ZZ1R2amxDdUZ4RFZZaGF6R2oyeEhqVXlBc2tNdGpGbG5nQndKNEtsUmt0NWd4UWstdUpBLW5PaVHSAfsBQVVfeXFMT0JfeHRTVy1ocmJlaldJaE9yckd0NkRUbFJPbHM3RVo3RDB1emJsbUo5cjU1OEVUaG9PRkVpbTJLNVlXdmZVVk1CNXFyRUlNc29RQ200X2FQeVRjcU1Lbk9IOElCLXRkbnBtQzdESEk4OFNYcE0xbHBmNlc3TWo3UGpnTE1xUC1nM2UyV1MxbVRLakRFSDl0aTBOekZLdndpRFN3aEdVbE9PdEZ0X1pKLUZwdU9hcEdmelRsSUlPb3NUWlhyMEthb3ViMVQ4NV9SRDZwRWxRX2dwQWUyYk5BWEc1UUIyeGF3cmVYWHd4RzkxeUtJV0pJS1RHZ2M?oc=5",
+      "source": "ET Datacenters",
+      "published": "2026-10-08T07:00:00.000Z",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMi9gFBVV95cUxNaXlmSWtHZjBqT1pmWEZfeGJvOVl4R0taTzdTMlozbUhNY2NPU2pxNzY0cHNBd2R1TW9USVlGYzVYR205SV9va04yNzlaNjVsNnpmWkY4aUtrTHZUMTVwYXUwb0d1emRqdjBCYnRDbWdpeEt1bXJ5UFhyZVNKRzVWS04yeU44WmR1UHl0WWFWeWxDeC04UWNWSVFvckJJek0tQ2VPbHNYa09BV0cxOUNtRjdYWFFmd1lBN3o4aE9ZZ1R2amxDdUZ4RFZZaGF6R2oyeEhqVXlBc2tNdGpGbG5nQndKNEtsUmt0NWd4UWstdUpBLW5PaVHSAfsBQVVfeXFMT0JfeH",
+      "tier": "reported",
+      "feedId": "gn-cooling",
+      "region": "global",
+      "stream": "news",
+      "score": -4,
+      "breaking": false
+    },
+    {
       "title": "Council rethinks data centre location options in Olds - The Albertan",
       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQSlFlNXFVS3NvQTNQbEQzOTA1NlA3WlBBUjBJUTdKNE9vczB3WWhTYlRLUzVWaE5qRTh5TWN1SVFkMm8xNnFsYW1LOG9BZnNKbG5fQkJxY25nSTNiaTVaVEtweWdIMGpDb3Nnc3ZpT25lbVk3V2I0cGJuRWJoZGladnl5UGtPemFKSThxRHl6LTZ6VnpIVVlyRDNoa3hiWkh2LWc?oc=5",
       "source": "The Albertan",
@@ -4665,6 +5185,19 @@
       "region": "alberta",
       "stream": "municipal",
       "score": 2,
+      "breaking": false
+    },
+    {
+      "title": "Valeo Presents Breakthrough Aluminum Cooling Technology for Data Centers at OCP Global Summit 2026 and reaches significant durability milestones - Valeo",
+      "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNS3NHRGJ0eFlFWXVBTWxLUkxyYWxtMHNoWEFvZzVvamhXUVNIS09Wb182dXFlOU9uV1l6bHM3c1dDM0hnUk5Sem1RYW5mWFZzZFpyZXVKdEtYRnZpQzdEbzNKS3lGS0RxRjRCU251WE14eFRXMDRLRXVmcG9RNzlUWkVGaGZmeU4xTUwydkVvVEFRczZCc3ZuNUFaM1VFM251Y0kzR2tKandSR2Q0R3ZmMDBDUG10XzFPd2FOdTN5OERIX0ZMU3Ytd1I4YXR2MTluNW9jYmI3a011LURTR1BDRzJ0ZGJvV3VoUkkyUU1iTzA5WW91bkF3c3R5UlMzRTg?oc=5",
+      "source": "Valeo",
+      "published": "2026-10-07T07:00:00.000Z",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMi_wFBVV95cUxNS3NHRGJ0eFlFWXVBTWxLUkxyYWxtMHNoWEFvZzVvamhXUVNIS09Wb182dXFlOU9uV1l6bHM3c1dDM0hnUk5Sem1RYW5mWFZzZFpyZXVKdEtYRnZpQzdEbzNKS3lGS0RxRjRCU251WE14eFRXMDRLRXVmcG9RNzlUWkVGaGZmeU4xTUwydkVvVEFRczZCc3ZuNUFaM1VFM251Y0kzR2tKandSR2Q0R3ZmMDBDUG10XzFPd2FOdTN5OERIX0ZMU3Ytd1I4YXR2MTluNW9jYmI3a011LURTR1BDRzJ0ZGJvV3VoUkkyUU1iTzA5WW91bkF3c3R5UlMzRTg?oc=5\" ",
+      "tier": "reported",
+      "feedId": "gn-cooling",
+      "region": "global",
+      "stream": "technology",
+      "score": -4,
       "breaking": false
     },
     {
@@ -4733,6 +5266,32 @@
       "breaking": false
     },
     {
+      "title": "Making every drop count in efficient liquid cooling systems - capacityglobal.com",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPU2p6eFA4bE1nV2ZoSlRwRzNCVjNNRTZIRmRUY1BSZjhBSFFTTFkwLXNRc29HX2ozV0MzYTN3MkxFeERWY3A3cFhMZkdjVjBFY3RoWnZGTnoxeTREd1FPX1lfX3FtN2p6UE5BX3JYM2pxaUFXdzR4N09DOENuY29zLWtrOU1uQmIxM1NLejgxdm5wMElRd3JZ?oc=5",
+      "source": "capacityglobal.com",
+      "published": "2026-10-06T07:00:00.000Z",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMilwFBVV95cUxPU2p6eFA4bE1nV2ZoSlRwRzNCVjNNRTZIRmRUY1BSZjhBSFFTTFkwLXNRc29HX2ozV0MzYTN3MkxFeERWY3A3cFhMZkdjVjBFY3RoWnZGTnoxeTREd1FPX1lfX3FtN2p6UE5BX3JYM2pxaUFXdzR4N09DOENuY29zLWtrOU1uQmIxM1NLejgxdm5wMElRd3JZ?oc=5\" target=\"_blank\">Making every drop count in efficient liquid cooling systems</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">capacityglobal.com</font>",
+      "tier": "reported",
+      "feedId": "gn-cooling",
+      "region": "global",
+      "stream": "technology",
+      "score": -4,
+      "breaking": false
+    },
+    {
+      "title": "Green Circle Decarbonize Technology Planned to Enter AI Data Center Cooling Market with Proprietary Ultra-Low Energy Liquid Cooling Solutions - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNRFdrNnoxd0YwNUpjMGVpdV9YanBkZ3N6YXBIbWRoNHB0YkR6cEVQRVdlNTJmcU9CVWFKR0JjZzVGV2J0MU5jRTdKbmY5eWp0MFQwMjNrakVfbXV6NEEtU25ZMjFGazFpdnlUYXl6SU5yYjJEcXhpLU55ZnNMR014YVU2QjJTQmxqVk44a3A5SG5yN0VHeEx4X2pLY042OHJvM0kyVmlGZWVZVkk?oc=5",
+      "source": "Yahoo Finance",
+      "published": "2026-10-06T07:00:00.000Z",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqwFBVV95cUxNRFdrNnoxd0YwNUpjMGVpdV9YanBkZ3N6YXBIbWRoNHB0YkR6cEVQRVdlNTJmcU9CVWFKR0JjZzVGV2J0MU5jRTdKbmY5eWp0MFQwMjNrakVfbXV6NEEtU25ZMjFGazFpdnlUYXl6SU5yYjJEcXhpLU55ZnNMR014YVU2QjJTQmxqVk44a3A5SG5yN0VHeEx4X2pLY042OHJvM0kyVmlGZWVZVkk?oc=5\" target=\"_blank\">Green Circle Decarbonize Technology Planned to Enter AI Data Center Cooling Market with Propriet",
+      "tier": "reported",
+      "feedId": "gn-cooling",
+      "region": "global",
+      "stream": "technology",
+      "score": -4,
+      "breaking": false
+    },
+    {
       "title": "Beyond Local: Analysis shows Alberta companies owe millions in unpaid land rent - St. Albert Gazette",
       "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNSlhyYlZObnE0bEN3am4xNkFkbnhhQTkyRkY4cEctOTlGQU4wbGxIV2NpbzFSZEFySzRad2ZQMGRMcW1nWnQyY3ZWRXpfSy0wczZRdGFhOEVzZDNTQXI4ZTFZYV80NHZ2eGw2OHd5N0lOUEZ3Wno0M2EtcnpGbW5KMWdwR3J5NXpld09IN2dvV0VtbGxMQi1lTTREUnlORG5xd0U4LWRsSDZ6a0FybU9mZGtxQ0xhcXVseTdv?oc=5",
       "source": "St. Albert Gazette",
@@ -4759,575 +5318,16 @@
       "breaking": false
     },
     {
-      "title": "New data centre permit raises concern for some residents in nearby northern Alberta town - CBC",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNcWFHeUY1ak9wUXJNREZIc04ya083MTkyT2d4eWZrazdsU3huWnIyZ2JDZS1ZUF9MZFlMTm92WFBkRFkyQjRxUkFtRTdtSkFzRzVfc0s4eFg3ekFoYS1aRUpRVVJ6M1J5WmpScDJCY3FFdERZdV9ZLVdrb0dWT3ZTUE9DUjFPYnd0TFhn?oc=5",
-      "source": "CBC",
-      "published": "2026-10-04T07:00:00.000Z",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiiwFBVV95cUxNcWFHeUY1ak9wUXJNREZIc04ya083MTkyT2d4eWZrazdsU3huWnIyZ2JDZS1ZUF9MZFlMTm92WFBkRFkyQjRxUkFtRTdtSkFzRzVfc0s4eFg3ekFoYS1aRUpRVVJ6M1J5WmpScDJCY3FFdERZdV9ZLVdrb0dWT3ZTUE9DUjFPYnd0TFhn?oc=5\" target=\"_blank\">New data centre permit raises concern for some residents in nearby northern Alberta town</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">CBC</font>",
+      "title": "Rethinking WUE: Data Center Water Strategy Beyond The Facility - Data Center Knowledge",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQZndoT1lEdkFKeTJSSU1nNnVhTUFaZ0RGcXNmcXRJdlpIQkZMQm9sTUZmU1BiRXo1cmZKS0QxaUdMX05ZZ2twUS11QkxlUFBvSHAxZ2NUa295LXcyMl9YSnNzbHdGT2RWN3dWeFRYYVhMaUNxeDdGRWV3TWpjQ0V2VkVoeDBHMGFidmRQZlF3UDFOZndpZ2R0V1NDUkxNWHRVNkxsVksyOTg?oc=5",
+      "source": "Data Center Knowledge",
+      "published": "2026-10-05T07:00:00.000Z",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqAFBVV95cUxQZndoT1lEdkFKeTJSSU1nNnVhTUFaZ0RGcXNmcXRJdlpIQkZMQm9sTUZmU1BiRXo1cmZKS0QxaUdMX05ZZ2twUS11QkxlUFBvSHAxZ2NUa295LXcyMl9YSnNzbHdGT2RWN3dWeFRYYVhMaUNxeDdGRWV3TWpjQ0V2VkVoeDBHMGFidmRQZlF3UDFOZndpZ2R0V1NDUkxNWHRVNkxsVksyOTg?oc=5\" target=\"_blank\">Rethinking WUE: Data Center Water Strategy Beyond The Facility</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">",
       "tier": "reported",
-      "feedId": "gn-dc-alberta",
-      "region": "alberta",
-      "stream": "news",
-      "score": 2,
-      "breaking": false
-    },
-    {
-      "title": "Calgarians protest at city hall for stricter regulation of AI data centres - CTV News",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOZTdmVkVfcFJLeEIwNUdmQktRNDlocDJyQlZZUUthMEF0T2FlZWItLXJFOHBPam5oZ3RlTmdNX2FxcHlZVHp5QnRZcWRVcFJuSVJwMFUydk1XU0w3akx4MVk1M0VaVldVZnQ1RlRiRlpMNnU4cXdjbXo5SnlaWHozUDh1R0pRallPQ1BtWEZvS1N6Y1dJNTRzdDRCdTU1cWk4YW9rWkhKSGh6TUUzdVZmYmtqZzk?oc=5",
-      "source": "CTV News",
-      "published": "2026-10-03T07:00:00.000Z",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMitAFBVV95cUxOZTdmVkVfcFJLeEIwNUdmQktRNDlocDJyQlZZUUthMEF0T2FlZWItLXJFOHBPam5oZ3RlTmdNX2FxcHlZVHp5QnRZcWRVcFJuSVJwMFUydk1XU0w3akx4MVk1M0VaVldVZnQ1RlRiRlpMNnU4cXdjbXo5SnlaWHozUDh1R0pRallPQ1BtWEZvS1N6Y1dJNTRzdDRCdTU1cWk4YW9rWkhKSGh6TUUzdVZmYmtqZzk?oc=5\" target=\"_blank\">Calgarians protest at city hall for stricter regulation of AI data centres</a>&nbsp;",
-      "tier": "reported",
-      "feedId": "gn-ab-regulation",
-      "region": "alberta",
-      "stream": "regulation",
-      "score": 5,
-      "breaking": false
-    },
-    {
-      "title": "Alberta municipalities juggle data centre development gold rush with public pushback | - BetaKit",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNLUZQa1dSS3pzTFhDRXdyR1BWNkc3SVJYNFZLcDRGX0ZCVlEzMGRVYTgwUTVsLVg3MjNMNFFFZGxYX25WTDd0LW5tMDBXVmJobjcyaGhKMXJQT2N0amU2NkhBVmE1dlV3a2ota1BLbmYtZi1Ednp3TnlYa1hUbkp4Q0d6eDlobmg1UTNqOHBueFNrR3pRaUFrRnZiRnlERVYwaG5XT2VUUXA?oc=5",
-      "source": "BetaKit",
-      "published": "2026-10-02T07:00:00.000Z",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqAFBVV95cUxNLUZQa1dSS3pzTFhDRXdyR1BWNkc3SVJYNFZLcDRGX0ZCVlEzMGRVYTgwUTVsLVg3MjNMNFFFZGxYX25WTDd0LW5tMDBXVmJobjcyaGhKMXJQT2N0amU2NkhBVmE1dlV3a2ota1BLbmYtZi1Ednp3TnlYa1hUbkp4Q0d6eDlobmg1UTNqOHBueFNrR3pRaUFrRnZiRnlERVYwaG5XT2VUUXA?oc=5\" target=\"_blank\">Alberta municipalities juggle data centre development gold rush with public pushback |</a>&nbsp;&nbs",
-      "tier": "reported",
-      "feedId": "gn-dc-alberta",
-      "region": "alberta",
-      "stream": "municipal",
-      "score": 2,
-      "breaking": false
-    },
-    {
-      "title": "Your turn: Belgravia traffic, Leduc MDP, Beacon Heights - Taproot Edmonton",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNeHFQZjVaOWtvYVh6bzJZaVNzZ2JyTlZObzhsZUZwemFJWlVPYkF5VFJRTGtTVlh0QzJoeVp2Q3ZBVnpzN1hINEcydzMzWEdqRTRzZkdEU2FxR0hSbV9qSE43aEc4LXlqbXJYbVhLRzNCT0x6XzFCbXhBVnRMM1g2YnpkWTdibEhvcWhzaTZPU1ZXdVpDOGEwM1VUQkpoT2c?oc=5",
-      "source": "Taproot Edmonton",
-      "published": "2026-10-02T07:00:00.000Z",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMinwFBVV95cUxNeHFQZjVaOWtvYVh6bzJZaVNzZ2JyTlZObzhsZUZwemFJWlVPYkF5VFJRTGtTVlh0QzJoeVp2Q3ZBVnpzN1hINEcydzMzWEdqRTRzZkdEU2FxR0hSbV9qSE43aEc4LXlqbXJYbVhLRzNCT0x6XzFCbXhBVnRMM1g2YnpkWTdibEhvcWhzaTZPU1ZXdVpDOGEwM1VUQkpoT2c?oc=5\" target=\"_blank\">Your turn: Belgravia traffic, Leduc MDP, Beacon Heights</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Taproot Edmonton</f",
-      "tier": "reported",
-      "feedId": "gn-parkland",
-      "region": "alberta",
-      "stream": "news",
-      "score": 2,
-      "breaking": false
-    },
-    {
-      "title": "Policy experts question Bell’s plans for natural gas energy system to power data centre near Regina - CTV News",
-      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOYWRKYXBmVkZzaG9remRDeWdZQ1JEX1g3eThnRUxfdTdEeERxM2djY1dIZVJtdXd5amRvNm4tTDdMR1dxbG5mdDJDUGpZZXhUejNoSU53dGw4SjZ3eHBYTE5EZ2tRMlVXU2lNbDVQR2Q4dDNvZnIwRlBzckZBanVobUVXUjdNX2U2a2xXM09oWklzeHJGRGUyOEZiN1BvX3NudldsZDZRLUhaVFM0Q2ZzQjB3b25lekFVSG9EWmd6STd6bFhCdUdPYWpUMG5kY1E4NFJlejJYb0tMYXNtS2JnODRlY21UbW1pNHU0?oc=5",
-      "source": "CTV News",
-      "published": "2026-10-02T07:00:00.000Z",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMi6wFBVV95cUxOYWRKYXBmVkZzaG9remRDeWdZQ1JEX1g3eThnRUxfdTdEeERxM2djY1dIZVJtdXd5amRvNm4tTDdMR1dxbG5mdDJDUGpZZXhUejNoSU53dGw4SjZ3eHBYTE5EZ2tRMlVXU2lNbDVQR2Q4dDNvZnIwRlBzckZBanVobUVXUjdNX2U2a2xXM09oWklzeHJGRGUyOEZiN1BvX3NudldsZDZRLUhaVFM0Q2ZzQjB3b25lekFVSG9EWmd6STd6bFhCdUdPYWpUMG5kY1E4NFJlejJYb0tMYXNtS2JnODRlY21UbW1pNHU0?oc=5\" target=\"_blank\">Policy expe",
-      "tier": "reported",
-      "feedId": "gn-canada-dc",
-      "region": "canada",
-      "stream": "policy",
-      "score": -1,
-      "breaking": false
-    },
-    {
-      "title": "Federal government launches new national AI council - BetaKit",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1WNE1JX1ZuVC1pOE5aWDVuRE5RcHB6Z2dNTDFCWUh0UVV3Y3liS3c4OXhjeGhOMGpEQnZfTVc2UnFpTFVkWUxKT1doZG1uWWVFNTBzRC1lYjh6bi1KdXVkTm1FUzJIcWRxRFhmTjlDaUViNGh5YlpCT3c5cDU?oc=5",
-      "source": "BetaKit",
-      "published": "2026-10-02T07:00:00.000Z",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMifEFVX3lxTE1WNE1JX1ZuVC1pOE5aWDVuRE5RcHB6Z2dNTDFCWUh0UVV3Y3liS3c4OXhjeGhOMGpEQnZfTVc2UnFpTFVkWUxKT1doZG1uWWVFNTBzRC1lYjh6bi1KdXVkTm1FUzJIcWRxRFhmTjlDaUViNGh5YlpCT3c5cDU?oc=5\" target=\"_blank\">Federal government launches new national AI council</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">BetaKit</font>",
-      "tier": "reported",
-      "feedId": "gn-gov-launch",
-      "region": "canada",
-      "stream": "municipal",
-      "score": 1,
-      "breaking": false
-    },
-    {
-      "title": "The Future of Alberta's Oil Sands Water Management Demands Meaningful Oversight - PR Newswire Canada",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOMDZQTENETnZvU3JNOWl0V21EU0Zza1h2aVdyMVVwV25Fd3JTVFRTd1pWbi1TeEJyUXY1bUMwcXF5MjNVQTFNYmF2bWxMWTdsOGVuMXpaRWJjRWdRX2VBa2lvTEdjbHcyVVd5TlY5eWlGQTFJdkdvd0tUZGd0S1NGZGJQYXlzS3YtNWg5N184R3hfdGtCaDA1NF80YkNBZXo4V3ZtMllDWTFiTkhadHp0NXZxRDdTamtsZE9adXl1SENtNy1ZUXg0S0VmY3g?oc=5",
-      "source": "PR Newswire Canada",
-      "published": "2026-10-02T07:00:00.000Z",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMizAFBVV95cUxOMDZQTENETnZvU3JNOWl0V21EU0Zza1h2aVdyMVVwV25Fd3JTVFRTd1pWbi1TeEJyUXY1bUMwcXF5MjNVQTFNYmF2bWxMWTdsOGVuMXpaRWJjRWdRX2VBa2lvTEdjbHcyVVd5TlY5eWlGQTFJdkdvd0tUZGd0S1NGZGJQYXlzS3YtNWg5N184R3hfdGtCaDA1NF80YkNBZXo4V3ZtMllDWTFiTkhadHp0NXZxRDdTamtsZE9adXl1SENtNy1ZUXg0S0VmY3g?oc=5\" target=\"_blank\">The Future of Alberta's Oil Sands Water Management D",
-      "tier": "reported",
-      "feedId": "gn-aer",
-      "region": "alberta",
-      "stream": "news",
-      "score": 2,
-      "breaking": false
-    },
-    {
-      "title": "Alberta Has the Power. AI Wants It. - Calgary.Tech",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5VaU1DUVh1dUhtcHZXc2J4NDJuTU9Gc244R2hjWkJ1dGV3TzJVLUlYdllfT1pSSDNyQlB1RkFvT1JVbWx6Q3RtTVFodmdTVXp0R0t0S1RvZEN1djFMcm5LeElWcHg2b2ZrUWtINVA2QUtIX0p4?oc=5",
-      "source": "Calgary.Tech",
-      "published": "2026-10-01T07:00:00.000Z",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMidEFVX3lxTE5VaU1DUVh1dUhtcHZXc2J4NDJuTU9Gc244R2hjWkJ1dGV3TzJVLUlYdllfT1pSSDNyQlB1RkFvT1JVbWx6Q3RtTVFodmdTVXp0R0t0S1RvZEN1djFMcm5LeElWcHg2b2ZrUWtINVA2QUtIX0p4?oc=5\" target=\"_blank\">Alberta Has the Power. AI Wants It.</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Calgary.Tech</font>",
-      "tier": "reported",
-      "feedId": "gn-sturgeon",
-      "region": "alberta",
-      "stream": "news",
-      "score": 2,
-      "breaking": false
-    },
-    {
-      "title": "Resisting the data centre invasion - Policy Alternatives",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPRG1HR1Y5WmpuTGJ6Z3Y2QzNHeDV5NlVyOVRjQVhINHJFY0ZiQTE1M1FxSGFPWGsyX1ByYXRMVkVzb0MzVm10akk2bnJGeHlpRTZoUUZIbHBXaVZvMzdWODR1b0JJNW9kWWJ2RnQ0TU5fZkFfNGVaQXpNLTRWQlNBT2Z2THNYTWtrcVE0?oc=5",
-      "source": "Policy Alternatives",
-      "published": "2026-10-01T07:00:00.000Z",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiiwFBVV95cUxPRG1HR1Y5WmpuTGJ6Z3Y2QzNHeDV5NlVyOVRjQVhINHJFY0ZiQTE1M1FxSGFPWGsyX1ByYXRMVkVzb0MzVm10akk2bnJGeHlpRTZoUUZIbHBXaVZvMzdWODR1b0JJNW9kWWJ2RnQ0TU5fZkFfNGVaQXpNLTRWQlNBT2Z2THNYTWtrcVE0?oc=5\" target=\"_blank\">Resisting the data centre invasion</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Policy Alternatives</font>",
-      "tier": "reported",
-      "feedId": "gn-canada-dc",
-      "region": "canada",
-      "stream": "policy",
-      "score": -1,
-      "breaking": false
-    },
-    {
-      "title": "AI agents tried to hack a Canadian government website, research firm says - CTV News",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOQ1VpNm1sWjFPOHdORFIyc3FzQVdiSjlqVmNFcXhxUmVXS21FTV9CdTN6aTRHYVRaYU9raHNvRW9MN1F6WkVGMmhJaS1IcGxmWXo0REplbW96NVdKc1VLUW0xMWRkcm5DV0MwNGlxdF9ReDBaLTE0R0dQaURGVHZlWVBXNFFYYTlxMjZ0a3ZYMGF6WW54bmUydXhnNm43dXJDSDFXaFZZQmpFT3VlYVdDVWktVQ?oc=5",
-      "source": "CTV News",
-      "published": "2026-10-01T07:00:00.000Z",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiswFBVV95cUxOQ1VpNm1sWjFPOHdORFIyc3FzQVdiSjlqVmNFcXhxUmVXS21FTV9CdTN6aTRHYVRaYU9raHNvRW9MN1F6WkVGMmhJaS1IcGxmWXo0REplbW96NVdKc1VLUW0xMWRkcm5DV0MwNGlxdF9ReDBaLTE0R0dQaURGVHZlWVBXNFFYYTlxMjZ0a3ZYMGF6WW54bmUydXhnNm43dXJDSDFXaFZZQmpFT3VlYVdDVWktVQ?oc=5\" target=\"_blank\">AI agents tried to hack a Canadian government website, research firm says</a>&nbsp;&n",
-      "tier": "reported",
-      "feedId": "gn-gov-launch",
-      "region": "canada",
-      "stream": "news",
-      "score": -1,
-      "breaking": false
-    },
-    {
-      "title": "How Much Grid Capacity Can Your Data Center Site Actually Count On? - Enverus",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPM25zbHhXeXpibHU3alA1RkhwVlRLQjBScVFwNjlDVTNoYzFfMWZNSmtrYVJGSERBU0drUlFPZlhiSzk3ekdqampYcFVESVZYclJJaHF6eE83UnI3VEM2aTh3emtGRGlTdlBhTktBOURLRVpRMzZHMldmZzZjWjFLNEJ0ODlXSlNLdjlIc2gwb0dZSTR1Q3dkaVZjcE4?oc=5",
-      "source": "Enverus",
-      "published": "2026-10-01T07:00:00.000Z",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMinAFBVV95cUxPM25zbHhXeXpibHU3alA1RkhwVlRLQjBScVFwNjlDVTNoYzFfMWZNSmtrYVJGSERBU0drUlFPZlhiSzk3ekdqampYcFVESVZYclJJaHF6eE83UnI3VEM2aTh3emtGRGlTdlBhTktBOURLRVpRMzZHMldmZzZjWjFLNEJ0ODlXSlNLdjlIc2gwb0dZSTR1Q3dkaVZjcE4?oc=5\" target=\"_blank\">How Much Grid Capacity Can Your Data Center Site Actually Count On?</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Enverus</fo",
-      "tier": "reported",
-      "feedId": "gn-grid-global",
-      "region": "global",
-      "stream": "regulation",
-      "score": -4,
-      "breaking": false
-    },
-    {
-      "title": "AI data centers: The grid wasn't built for this - Electronics360",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNSVYzMXloNnYyU21aZkdVMHdWbFBOWi1Nd2lNVkRIVk1XYlBMbk9fQ3pqQUM3ZTVKbGNWR2lZUHNfLUV2cG45aHhwdklKaTBJNkJXLW1iZUFxODVzcnlYQ2VQR1YwdzB3ZTg5bmNMeVFOQ2RRd0VHdjk5LTFmcTdpNENnN3pEZUNPNTNqd0hiVnRtb3drU1drRG5jTldTUFk?oc=5",
-      "source": "Electronics360",
-      "published": "2026-10-01T07:00:00.000Z",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMinwFBVV95cUxNSVYzMXloNnYyU21aZkdVMHdWbFBOWi1Nd2lNVkRIVk1XYlBMbk9fQ3pqQUM3ZTVKbGNWR2lZUHNfLUV2cG45aHhwdklKaTBJNkJXLW1iZUFxODVzcnlYQ2VQR1YwdzB3ZTg5bmNMeVFOQ2RRd0VHdjk5LTFmcTdpNENnN3pEZUNPNTNqd0hiVnRtb3drU1drRG5jTldTUFk?oc=5\" target=\"_blank\">AI data centers: The grid wasn't built for this</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Electronics360</font>",
-      "tier": "reported",
-      "feedId": "gn-grid-global",
-      "region": "global",
-      "stream": "news",
-      "score": -4,
-      "breaking": false
-    },
-    {
-      "title": "Data Center Private Power: Who Regulates Behind-the-Meter Generation? - Data Center Frontier",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQalZLb0RZVGpuNVhCbjJHMnF4bXZFa3Rlc05zN1J2bS1nUzhvcjU5ektuTm5WR1dQZVR3ejlQNUp5Uzh4Tzd6cUZMdHI1MFhtLWplU3BsbHF6Yk1seEZFZ0t2VzNkSjJvOU5aaHFfOUtSUklmNDlEb0hmUmJFeDhEMExBeV9LWlBIUW0zajlwR3lvN2NlX1hOTFgwRm5CeHl5VjQzd193WXBzbFVJUVVKNUhXOWgxbzJabTdlVzU2enlfSkEt?oc=5",
-      "source": "Data Center Frontier",
-      "published": "2026-10-01T07:00:00.000Z",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMixAFBVV95cUxQalZLb0RZVGpuNVhCbjJHMnF4bXZFa3Rlc05zN1J2bS1nUzhvcjU5ektuTm5WR1dQZVR3ejlQNUp5Uzh4Tzd6cUZMdHI1MFhtLWplU3BsbHF6Yk1seEZFZ0t2VzNkSjJvOU5aaHFfOUtSUklmNDlEb0hmUmJFeDhEMExBeV9LWlBIUW0zajlwR3lvN2NlX1hOTFgwRm5CeHl5VjQzd193WXBzbFVJUVVKNUhXOWgxbzJabTdlVzU2enlfSkEt?oc=5\" target=\"_blank\">Data Center Private Power: Who Regulates Behind-the-Meter Gener",
-      "tier": "reported",
-      "feedId": "gn-grid-global",
-      "region": "global",
-      "stream": "technology",
-      "score": -4,
-      "breaking": false
-    },
-    {
-      "title": "Data centre campus proposed in northeast Edmonton - Taproot Edmonton",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPbTg1VmdBNmtrZFBhSWs5bDhvNUFwTlpacHBCMXd1U1ZRcXR2ZEhuR1lkRGRfcUIzVGRLbTUyalplMGtWS2UxNWNHemg4V0k5M1I0eUJoVTg2cjIzTG4tUTI2VTB3WDM4ZDJFc21ic01GZ0Q2cFJoZUpIUW4waHFDakFKQ0h4UFRlUEhfOHRnWnE2YkdDd2Jzd19EOA?oc=5",
-      "source": "Taproot Edmonton",
-      "published": "2026-09-30T07:00:00.000Z",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMimwFBVV95cUxPbTg1VmdBNmtrZFBhSWs5bDhvNUFwTlpacHBCMXd1U1ZRcXR2ZEhuR1lkRGRfcUIzVGRLbTUyalplMGtWS2UxNWNHemg4V0k5M1I0eUJoVTg2cjIzTG4tUTI2VTB3WDM4ZDJFc21ic01GZ0Q2cFJoZUpIUW4waHFDakFKQ0h4UFRlUEhfOHRnWnE2YkdDd2Jzd19EOA?oc=5\" target=\"_blank\">Data centre campus proposed in northeast Edmonton</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Taproot Edmonton</font>",
-      "tier": "reported",
-      "feedId": "gn-sturgeon",
-      "region": "alberta",
-      "stream": "projects",
-      "score": 4,
-      "breaking": false
-    },
-    {
-      "title": "Wednesday’s letters: UCP steamrolling ahead on data centres - Edmonton Journal",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNOUVSTExSR2kxNVNuRVItVGY3ZXJtdmtldGU4R2s5OHBaX2psMFdld2hRMEtCc1hrcm44dVhob1diZEREZVFWdnRpeXRkY2M3MTdqU3BfQXI1ZHFHTjBYOGZScUpBTlVRMUFZc2JOcEJTZUh0SjNEUndVeHdfQzdIWUVUbmRjcmxzek1mRVBxWnIwWVF0VWJkYldWMEJEaFptY0s5SQ?oc=5",
-      "source": "Edmonton Journal",
-      "published": "2026-09-30T07:00:00.000Z",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMipAFBVV95cUxNOUVSTExSR2kxNVNuRVItVGY3ZXJtdmtldGU4R2s5OHBaX2psMFdld2hRMEtCc1hrcm44dVhob1diZEREZVFWdnRpeXRkY2M3MTdqU3BfQXI1ZHFHTjBYOGZScUpBTlVRMUFZc2JOcEJTZUh0SjNEUndVeHdfQzdIWUVUbmRjcmxzek1mRVBxWnIwWVF0VWJkYldWMEJEaFptY0s5SQ?oc=5\" target=\"_blank\">Wednesday’s letters: UCP steamrolling ahead on data centres</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Edmonton",
-      "tier": "reported",
-      "feedId": "gn-sturgeon",
-      "region": "alberta",
-      "stream": "news",
-      "score": 2,
-      "breaking": false
-    },
-    {
-      "title": "Posthaste: Canada has all the ingredients to be a data centre superpower, says report - Yahoo! Finance Canada",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPc09LdFhCZ1JHSFFpODM1b0lqMUVtT1ltU1FreTExOENRM0VqRmtsSFpHU2RfZURMcDQtUGZRbkxpd0tvMVBiZlp5R3oySkFpeWhvT1BhXzItcFBWVzhMRE5ja1BPM3VIUS1hR3ZMeHpXd21pdlhhcjAwMTFZaU9KcF9UQ3N5V3dvSVJKbFlPdGhPWDg?oc=5",
-      "source": "Yahoo! Finance Canada",
-      "published": "2026-09-30T07:00:00.000Z",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMikwFBVV95cUxPc09LdFhCZ1JHSFFpODM1b0lqMUVtT1ltU1FreTExOENRM0VqRmtsSFpHU2RfZURMcDQtUGZRbkxpd0tvMVBiZlp5R3oySkFpeWhvT1BhXzItcFBWVzhMRE5ja1BPM3VIUS1hR3ZMeHpXd21pdlhhcjAwMTFZaU9KcF9UQ3N5V3dvSVJKbFlPdGhPWDg?oc=5\" target=\"_blank\">Posthaste: Canada has all the ingredients to be a data centre superpower, says report</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo",
-      "tier": "reported",
-      "feedId": "gn-canada-dc",
-      "region": "canada",
-      "stream": "news",
-      "score": -1,
-      "breaking": false
-    },
-    {
-      "title": "Canada Wants Sovereign AI. But Sovereign for Whom? - Open Canada",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1IUFBtRW15dkdpSk1XUFBLOUFqRHQzNXJ0SVJILUhrZVNfeVhPRVQ5N2xYQ0IwcGswU0lpeG9na1I4QkZYMUhTZ00tbThQTDd3X2c2TDZnanJIWi14UVZTTHhZVnVfTFpPclJ3RWpVV195M1hkZC1CR3UyU3Q?oc=5",
-      "source": "Open Canada",
-      "published": "2026-09-30T07:00:00.000Z",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMifEFVX3lxTE1IUFBtRW15dkdpSk1XUFBLOUFqRHQzNXJ0SVJILUhrZVNfeVhPRVQ5N2xYQ0IwcGswU0lpeG9na1I4QkZYMUhTZ00tbThQTDd3X2c2TDZnanJIWi14UVZTTHhZVnVfTFpPclJ3RWpVV195M1hkZC1CR3UyU3Q?oc=5\" target=\"_blank\">Canada Wants Sovereign AI. But Sovereign for Whom?</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Open Canada</font>",
-      "tier": "reported",
-      "feedId": "gn-sovereign-ai",
-      "region": "canada",
-      "stream": "news",
-      "score": -1,
-      "breaking": false
-    },
-    {
-      "title": "Sovereign AI: Bell and Cisco sign deal to host AI capacity in Canada - Human Resources Director",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNZVFRNjVhY1cyS2VqYnhyblpLQWdLYy1vaGM4ZXlDTGZWeWRBQ2oyaTZVQktLT0ZTbEdjMkRpbzdUdUJaalFOY0x5blBRbUtGS3FzYlM5YWE0ZlduREJkXzBFclhfZjRTR09Sa3g2TS11M2pYWks2RW91TXJ0OVdKZm5DQ3JMZ0ZUVFNZOVlScEpkY1JTTHl6a1lWdUthTEdvOTN6X0E2MzQ5TmVkX28yNnZPMElIdVhIZzZxRnNZZFFxQ2FRVlZsYzdR?oc=5",
-      "source": "Human Resources Director",
-      "published": "2026-09-30T07:00:00.000Z",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiygFBVV95cUxNZVFRNjVhY1cyS2VqYnhyblpLQWdLYy1vaGM4ZXlDTGZWeWRBQ2oyaTZVQktLT0ZTbEdjMkRpbzdUdUJaalFOY0x5blBRbUtGS3FzYlM5YWE0ZlduREJkXzBFclhfZjRTR09Sa3g2TS11M2pYWks2RW91TXJ0OVdKZm5DQ3JMZ0ZUVFNZOVlScEpkY1JTTHl6a1lWdUthTEdvOTN6X0E2MzQ5TmVkX28yNnZPMElIdVhIZzZxRnNZZFFxQ2FRVlZsYzdR?oc=5\" target=\"_blank\">Sovereign AI: Bell and Cisco sign deal to host AI capac",
-      "tier": "reported",
-      "feedId": "gn-sovereign-ai",
-      "region": "canada",
-      "stream": "news",
-      "score": -1,
-      "breaking": false
-    },
-    {
-      "title": "Biggest US Grid’s Data-Center Plan Accepted With 5-Month Pause - Bloomberg",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOM1M2QndyT3Z5TWNGVXpGNGJSaVRxOVJSTnoyYzRmSDI0TUVtTmk1WTZDTUZxY0xQZ2EtMVdzTlNhNVl2MVY2TnBwaHpvRm9kRUNvaHdKY3AyMC1PQWpoWDhDblNqc0ZiTVRaQVdFVjlRQzhQN3UxcVJ4SFA2U0dfQ2x2Y1hqRDZOTHNQSUlnVWMzV3hFTVFIdUpYRVNxM1pSemJjUlVTbnU2amdXRTM0eW4xTQ?oc=5",
-      "source": "Bloomberg",
-      "published": "2026-09-30T07:00:00.000Z",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiswFBVV95cUxOM1M2QndyT3Z5TWNGVXpGNGJSaVRxOVJSTnoyYzRmSDI0TUVtTmk1WTZDTUZxY0xQZ2EtMVdzTlNhNVl2MVY2TnBwaHpvRm9kRUNvaHdKY3AyMC1PQWpoWDhDblNqc0ZiTVRaQVdFVjlRQzhQN3UxcVJ4SFA2U0dfQ2x2Y1hqRDZOTHNQSUlnVWMzV3hFTVFIdUpYRVNxM1pSemJjUlVTbnU2amdXRTM0eW4xTQ?oc=5\" target=\"_blank\">Biggest US Grid’s Data-Center Plan Accepted With 5-Month Pause</a>&nbsp;&nbsp;<font c",
-      "tier": "reported",
-      "feedId": "gn-grid-global",
-      "region": "global",
-      "stream": "news",
-      "score": -4,
-      "breaking": false
-    },
-    {
-      "title": "Biggest US Grid Suspends Plan for Data Center Power Auction - Energy Connects",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQWGtLck41RzFFZEptSG9ORkM5bDM2QUhKUkNGMHBYdElLMGZ5Y3N2c0xTS0tzOXpTcjJudm11SHBvbmRhb0NGQXE1UkR5OGlJc3c1bFFvWnlELXNzT05XNnpTR3J4cnZ3Sm0xVThBU29fUmhNVVU4b1lSY2xfVEdVckwzQ3ZmbnI2N1VjMGwyeW5XSmYzSVg1ZHhTMUx6TXVaVHFvV1B0a1pGaHBiUk96cTQ1Q2Z2anVZWC1R?oc=5",
-      "source": "Energy Connects",
-      "published": "2026-09-30T07:00:00.000Z",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiuwFBVV95cUxQWGtLck41RzFFZEptSG9ORkM5bDM2QUhKUkNGMHBYdElLMGZ5Y3N2c0xTS0tzOXpTcjJudm11SHBvbmRhb0NGQXE1UkR5OGlJc3c1bFFvWnlELXNzT05XNnpTR3J4cnZ3Sm0xVThBU29fUmhNVVU4b1lSY2xfVEdVckwzQ3ZmbnI2N1VjMGwyeW5XSmYzSVg1ZHhTMUx6TXVaVHFvV1B0a1pGaHBiUk96cTQ1Q2Z2anVZWC1R?oc=5\" target=\"_blank\">Biggest US Grid Suspends Plan for Data Center Power Auction</a>&nbsp;&nbsp;",
-      "tier": "reported",
-      "feedId": "gn-grid-global",
-      "region": "global",
-      "stream": "news",
-      "score": -4,
-      "breaking": false
-    },
-    {
-      "title": "Red Deer County being eyed for data centre - Red Deer Advocate",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPRzE1cVpOZFVJYmFQQTV2WklQZFQ4VDN0UlJpUEI1MDkxNldIZDBEbGt5VXhXNTRCQU8wYlN3bVU3ZjhsNmNJblB6WVlOUm1RTE1INFlES3ZXN3ZYU0ItcTBPZEtiUnNXTHNFLU1ZSGswc3RtWmZZT2VYRnpCZ1F0b1BtQVk1VktZaGc?oc=5",
-      "source": "Red Deer Advocate",
-      "published": "2026-09-29T07:00:00.000Z",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiigFBVV95cUxPRzE1cVpOZFVJYmFQQTV2WklQZFQ4VDN0UlJpUEI1MDkxNldIZDBEbGt5VXhXNTRCQU8wYlN3bVU3ZjhsNmNJblB6WVlOUm1RTE1INFlES3ZXN3ZYU0ItcTBPZEtiUnNXTHNFLU1ZSGswc3RtWmZZT2VYRnpCZ1F0b1BtQVk1VktZaGc?oc=5\" target=\"_blank\">Red Deer County being eyed for data centre</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Red Deer Advocate</font>",
-      "tier": "reported",
-      "feedId": "gn-auc",
-      "region": "alberta",
-      "stream": "municipal",
-      "score": 2,
-      "breaking": false
-    },
-    {
-      "title": "New report highlights data centre water, power use in County - Airdrie City View",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPZXJ3VnBDbmdTeFE1WnVJOXpqa1NFQ2RsdTU0bE14TF9PcXdyX0I4LXdCNHBtZm1YNG5JaUR1WFpWZkhoS2xTN2lZS1RsQUNpWTNnV3Rpb0NkZHppaDQxZi1VV1hUNzh1MmxKNGhOMVdLN0NMWDZyeERoMDYyY2lweTZ6ZlB0QUZUUnpmSW5kUFlwWDBLNEhiYXVnWmNZRkpWM1BpRUkySC1vQVU2OHBxNDdZT05TNUU?oc=5",
-      "source": "Airdrie City View",
-      "published": "2026-09-29T07:00:00.000Z",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMitwFBVV95cUxPZXJ3VnBDbmdTeFE1WnVJOXpqa1NFQ2RsdTU0bE14TF9PcXdyX0I4LXdCNHBtZm1YNG5JaUR1WFpWZkhoS2xTN2lZS1RsQUNpWTNnV3Rpb0NkZHppaDQxZi1VV1hUNzh1MmxKNGhOMVdLN0NMWDZyeERoMDYyY2lweTZ6ZlB0QUZUUnpmSW5kUFlwWDBLNEhiYXVnWmNZRkpWM1BpRUkySC1vQVU2OHBxNDdZT05TNUU?oc=5\" target=\"_blank\">New report highlights data centre water, power use in County</a>&nbsp;&nbsp;<fon",
-      "tier": "reported",
-      "feedId": "gn-rockyview",
-      "region": "alberta",
-      "stream": "municipal",
-      "score": 2,
-      "breaking": false
-    },
-    {
-      "title": "License to build: Unlocking Canada’s data centre potential - RBC Thought Leadership -",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNNzRNQXlNLWM0SWcxMkt5QVNqSDVBbHc1TGp2TDlsNUJ6UjF2QzdZX0d4SF82WFhvMFdYb0VoQklBM1ppclFTYnR3SzNSSkRzZU42UWZjRGFIVkFONktFOHlyUkNFU3JEdlh5WEpzOS1kdEhjX1p3MEZNLWdXUjZmQldiRGVwR0NMREhPQUZyWVctNWZENVpKRTh0anlsM0lqdUNYMzNyZ2MtNzhscnlQUXJFWERFejBUYzFONkxMX2V2LVVfcURr?oc=5",
-      "source": "RBC Thought Leadership -",
-      "published": "2026-09-29T07:00:00.000Z",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMixwFBVV95cUxNNzRNQXlNLWM0SWcxMkt5QVNqSDVBbHc1TGp2TDlsNUJ6UjF2QzdZX0d4SF82WFhvMFdYb0VoQklBM1ppclFTYnR3SzNSSkRzZU42UWZjRGFIVkFONktFOHlyUkNFU3JEdlh5WEpzOS1kdEhjX1p3MEZNLWdXUjZmQldiRGVwR0NMREhPQUZyWVctNWZENVpKRTh0anlsM0lqdUNYMzNyZ2MtNzhscnlQUXJFWERFejBUYzFONkxMX2V2LVVfcURr?oc=5\" target=\"_blank\">License to build: Unlocking Canada’s data centre potential<",
-      "tier": "reported",
-      "feedId": "gn-canada-dc",
-      "region": "canada",
-      "stream": "projects",
-      "score": -1,
-      "breaking": false
-    },
-    {
-      "title": "AI data centres in N.L.? The door is ‘open for business,’ says energy minister - CBC",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOOE9tVkh4TndmYkI5NHVWN1VMMk5kX205UEY1VThJMHM1bGdNSU95SWE0b2QzSHFKSHV4aDRKUFlvWElWN3dLRTQxTnlaM3J5TDFBbU5ZZWhpYk8wQ3NiSjFXRHZnbkdIZXdab2VZYkVxSDlpZ21wcU14eS1vLXA5cmVPbGppRUE2?oc=5",
-      "source": "CBC",
-      "published": "2026-09-29T07:00:00.000Z",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiiAFBVV95cUxOOE9tVkh4TndmYkI5NHVWN1VMMk5kX205UEY1VThJMHM1bGdNSU95SWE0b2QzSHFKSHV4aDRKUFlvWElWN3dLRTQxTnlaM3J5TDFBbU5ZZWhpYk8wQ3NiSjFXRHZnbkdIZXdab2VZYkVxSDlpZ21wcU14eS1vLXA5cmVPbGppRUE2?oc=5\" target=\"_blank\">AI data centres in N.L.? The door is ‘open for business,’ says energy minister</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">CBC</font>",
-      "tier": "reported",
-      "feedId": "gn-canada-dc",
-      "region": "canada",
-      "stream": "news",
-      "score": -1,
-      "breaking": false
-    },
-    {
-      "title": "Canada’s AI consultation asked the wrong questions - Policy Alternatives",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNTFpFYUJVd2NfbnpMVEs3dFN2WktKOVo3QWw5TVp6a1NPRzlBRVh5Y1FqQ2VvYi1QTnhNdi05QTJTVjdJUUlVY2dzZ2lrQlNPLVZSWXlDN3RLdl9nYXp3TGgycC1LYi1pcjNCVWg2bVdOYjN5YzhDYnpKUUQ3ZHJqMGtmWVlUcEdOLW5qRGxmbEtDVjVsTHZ3UVpISjJDY2c?oc=5",
-      "source": "Policy Alternatives",
-      "published": "2026-09-29T07:00:00.000Z",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMinwFBVV95cUxNTFpFYUJVd2NfbnpMVEs3dFN2WktKOVo3QWw5TVp6a1NPRzlBRVh5Y1FqQ2VvYi1QTnhNdi05QTJTVjdJUUlVY2dzZ2lrQlNPLVZSWXlDN3RLdl9nYXp3TGgycC1LYi1pcjNCVWg2bVdOYjN5YzhDYnpKUUQ3ZHJqMGtmWVlUcEdOLW5qRGxmbEtDVjVsTHZ3UVpISjJDY2c?oc=5\" target=\"_blank\">Canada’s AI consultation asked the wrong questions</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Policy Alternatives</fon",
-      "tier": "reported",
-      "feedId": "gn-canada-dc",
-      "region": "canada",
-      "stream": "policy",
-      "score": 1,
-      "breaking": false
-    },
-    {
-      "title": "Grid Capacity Is Becoming the Data Center Bottleneck: Inside Digital Infrastructure - Mintz",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPZjJZZXpKOW9pZWE3SUtjVVQxblFyLUdDYkxLaGFmU25KUF9PdTh0Y0h2ejdHaW1hLXU3VmZ6U0I3VjMxVTNTWmZHU0VhbjRCM19UWVBmaW9HNVdZZ3VIY3FqUnNhZjBJVUItVURXNlA3dl9LV19KOUU4NWl0ekthUmIzWl9waUVnZzFyWG50eEhyamc5RWpJQUFBV3A4OXZDMVdUQnVEaVJpcmJEYUthMEYtbGpsV2ZZWEE?oc=5",
-      "source": "Mintz",
-      "published": "2026-09-29T07:00:00.000Z",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiugFBVV95cUxPZjJZZXpKOW9pZWE3SUtjVVQxblFyLUdDYkxLaGFmU25KUF9PdTh0Y0h2ejdHaW1hLXU3VmZ6U0I3VjMxVTNTWmZHU0VhbjRCM19UWVBmaW9HNVdZZ3VIY3FqUnNhZjBJVUItVURXNlA3dl9LV19KOUU4NWl0ekthUmIzWl9waUVnZzFyWG50eEhyamc5RWpJQUFBV3A4OXZDMVdUQnVEaVJpcmJEYUthMEYtbGpsV2ZZWEE?oc=5\" target=\"_blank\">Grid Capacity Is Becoming the Data Center Bottleneck: Inside Digital Infrast",
-      "tier": "reported",
-      "feedId": "gn-grid-global",
-      "region": "global",
-      "stream": "news",
-      "score": -4,
-      "breaking": false
-    },
-    {
-      "title": "Congress looks to address growing data center impacts | U.S. Green Building Council - USGBC | U.S. Green Building Council",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNWjNUd19PeFMxV1pBWUIwa3BLTnFac21yRTJIS1hyd3RQbk9wQThTdEk4QkNHbm42WTN0a1lxLWNHMUthMGtoaDJjY0xFT2ZhWGxYemJLQUdDemhpNG5NZ0gxelhrSTZYSDU5RmdiaUJINFV4R1A0ZnRpdlRvWlZ4bnRZMFpBSGRp?oc=5",
-      "source": "USGBC | U.S. Green Building Council",
-      "published": "2026-09-29T07:00:00.000Z",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiiAFBVV95cUxNWjNUd19PeFMxV1pBWUIwa3BLTnFac21yRTJIS1hyd3RQbk9wQThTdEk4QkNHbm42WTN0a1lxLWNHMUthMGtoaDJjY0xFT2ZhWGxYemJLQUdDemhpNG5NZ0gxelhrSTZYSDU5RmdiaUJINFV4R1A0ZnRpdlRvWlZ4bnRZMFpBSGRp?oc=5\" target=\"_blank\">Congress looks to address growing data center impacts | U.S. Green Building Council</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">USGBC | U.S. Green Bui",
-      "tier": "reported",
-      "feedId": "gn-grid-global",
-      "region": "global",
-      "stream": "regulation",
-      "score": -4,
-      "breaking": false
-    },
-    {
-      "title": "The data center boom continues apace, but projects face mounting obstacles - Utility Dive",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQY3EtamdnYklkVEx5N3k3UTg4TENtOXQ2M3BEdEkzVzhXb3JLQXpOb01ueTNLbG1WamktcmUyVDNwVjVMZWlUQVF6QVUzX2RiY3ZGNTJuSklTQzlHU3BNd3Y4b3otVUg0WlFTLVpuLVRzOVUxY2Iyd1B5YlJQRzJicEs4WUN6MVRaX2FjUnUxbjg0eG9iSWdlR05sYm5rb1JlVFRURVc4QnlNSlhKdEtXZlNyYmc?oc=5",
-      "source": "Utility Dive",
-      "published": "2026-09-29T07:00:00.000Z",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMitAFBVV95cUxQY3EtamdnYklkVEx5N3k3UTg4TENtOXQ2M3BEdEkzVzhXb3JLQXpOb01ueTNLbG1WamktcmUyVDNwVjVMZWlUQVF6QVUzX2RiY3ZGNTJuSklTQzlHU3BNd3Y4b3otVUg0WlFTLVpuLVRzOVUxY2Iyd1B5YlJQRzJicEs4WUN6MVRaX2FjUnUxbjg0eG9iSWdlR05sYm5rb1JlVFRURVc4QnlNSlhKdEtXZlNyYmc?oc=5\" target=\"_blank\">The data center boom continues apace, but projects face mounting obstacles</a>&nbsp;",
-      "tier": "reported",
-      "feedId": "gn-grid-global",
+      "feedId": "gn-cooling",
       "region": "global",
       "stream": "policy",
       "score": -4,
-      "breaking": false
-    },
-    {
-      "title": "AER releases annual Alberta Energy Outlook - BOE Report",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQV0xXVHZ0akh5RGRFRS1TVWt4M0UyZ2hXUmFOdWU5TndId3N3ZGVNWVM2YlRyRU4tTnpJaEtlMnc5bFZyNnplRi1pOGhDSWJSelUzUlpXdU9PVjJib1FaLS1RR3dQbEpJcm5Kb0N4bGQ4Q2lEOFoyZU9uUDBvSm1EemVn0gGHAUFVX3lxTE9CdHFJc3lEWkZiXzdqWEhhc2otWTdhUU9SZnRDYjY1QjRrZWhMcFFvdE1CR0pIM1ZKYnd0WGJZZVFtclllbU5taGVBbUZsNmNaQlRadjZ5OFBvV2xoZENVdDl6Y0lLQ3FiWGdQRUFUdEZ2RGh1eFZweTJtc0dMT3BwRFJob0lhbw?oc=5",
-      "source": "BOE Report",
-      "published": "2026-09-29T07:00:00.000Z",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiggFBVV95cUxQV0xXVHZ0akh5RGRFRS1TVWt4M0UyZ2hXUmFOdWU5TndId3N3ZGVNWVM2YlRyRU4tTnpJaEtlMnc5bFZyNnplRi1pOGhDSWJSelUzUlpXdU9PVjJib1FaLS1RR3dQbEpJcm5Kb0N4bGQ4Q2lEOFoyZU9uUDBvSm1EemVn0gGHAUFVX3lxTE9CdHFJc3lEWkZiXzdqWEhhc2otWTdhUU9SZnRDYjY1QjRrZWhMcFFvdE1CR0pIM1ZKYnd0WGJZZVFtclllbU5taGVBbUZsNmNaQlRadjZ5OFBvV2xoZENVdDl6Y0lLQ3FiWGdQRUFUdEZ2RGh1eFZweTJtc0dMT3",
-      "tier": "reported",
-      "feedId": "gn-aer",
-      "region": "alberta",
-      "stream": "news",
-      "score": 2,
-      "breaking": false
-    },
-    {
-      "title": "Will Meta’s data centre raise Alberta power bills? Experts say it could - CBC",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1ZR0NSYU9ZX2U5MmRxcXYySVNJQ0xiSkg2NjRTZnZDT2Jxd2ktYXBFN2l1TlF2WE9QWGNOTURZQzA2aDc1SzVERVNNRW94cjVCVThxWlFyYkljWkhoa1NpX09ac01VZnRlaE5STXZjWWt3Y2xjY0E?oc=5",
-      "source": "CBC",
-      "published": "2026-09-28T07:00:00.000Z",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMidkFVX3lxTE1ZR0NSYU9ZX2U5MmRxcXYySVNJQ0xiSkg2NjRTZnZDT2Jxd2ktYXBFN2l1TlF2WE9QWGNOTURZQzA2aDc1SzVERVNNRW94cjVCVThxWlFyYkljWkhoa1NpX09ac01VZnRlaE5STXZjWWt3Y2xjY0E?oc=5\" target=\"_blank\">Will Meta’s data centre raise Alberta power bills? Experts say it could</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">CBC</font>",
-      "tier": "reported",
-      "feedId": "gn-dc-alberta",
-      "region": "alberta",
-      "stream": "news",
-      "score": 2,
-      "breaking": false
-    },
-    {
-      "title": "The AI Data Center Boom Faces a New Reality Check - Crude Oil Prices Today | OilPrice.com",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQVnppZDBXMFFmZnVzNExxU2dxcEVlVG45T3dFTjRiQkJKOVpZZkhsYUlVWW9sX3ljcDRoZFBEa1FvV3RuTFRHRDlNajV6b2VFWnJqVFB0dGhlSHBJeWVzd1lPemw5YnM5dENJcEFCR0NIZDVidEwwM2RsTllET1FsYk10M2VQQ0JDem1jd01DYW1Hcm1rcklmdkl2WEdCZ9IBowFBVV95cUxNQmxTbHBUaWtQeTJJbUVGUjZqaE1GZHJtMFNRV3BqS180WVl3UU1qc2sxRXpncFljNlFXTjdJUVhmNHo5RnljQW1kOG9Lbjg2WmdZdDFHdHF4dUNhUFgtRGpzMi00MVQtekJGLU5aX0VkZFNMRFBiWXVHWF92M1QxOFFwaVRJYWtvUVJZMS13TnhIX1JJUl9RUkJYM1VWNkN6TVdJ?oc=5",
-      "source": "Crude Oil Prices Today | OilPrice.com",
-      "published": "2026-09-27T07:00:00.000Z",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMingFBVV95cUxQVnppZDBXMFFmZnVzNExxU2dxcEVlVG45T3dFTjRiQkJKOVpZZkhsYUlVWW9sX3ljcDRoZFBEa1FvV3RuTFRHRDlNajV6b2VFWnJqVFB0dGhlSHBJeWVzd1lPemw5YnM5dENJcEFCR0NIZDVidEwwM2RsTllET1FsYk10M2VQQ0JDem1jd01DYW1Hcm1rcklmdkl2WEdCZ9IBowFBVV95cUxNQmxTbHBUaWtQeTJJbUVGUjZqaE1GZHJtMFNRV3BqS180WVl3UU1qc2sxRXpncFljNlFXTjdJUVhmNHo5RnljQW1kOG9Lbjg2WmdZdDFHdHF4dUNhUFgtRGpzMi",
-      "tier": "reported",
-      "feedId": "gn-grid-global",
-      "region": "global",
-      "stream": "news",
-      "score": -4,
-      "breaking": false
-    },
-    {
-      "title": "Data centres are unpopular in Alberta, poll suggests. Are they a political liability? - CBC",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOZUF4emp1R2RyMjI5M25ueVBjMTdJNVV6VWJTMlJFTkpGeDJlZGt3QmoyLUhJYmtKZ3g4dU5CYnl0QTNPT1BvUkF4X0JQbTQtSGE5UFpkMkg1Vk5zWVJtTzBzUnNnRG82cXFWRlplcUVuSXdPMjhwc2JIYjdjSGZpbWVnT285OVh6VFk1aGtzVzl3QXNuNVNGNjYtdUN0Zw?oc=5",
-      "source": "CBC",
-      "published": "2026-09-26T07:00:00.000Z",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMingFBVV95cUxOZUF4emp1R2RyMjI5M25ueVBjMTdJNVV6VWJTMlJFTkpGeDJlZGt3QmoyLUhJYmtKZ3g4dU5CYnl0QTNPT1BvUkF4X0JQbTQtSGE5UFpkMkg1Vk5zWVJtTzBzUnNnRG82cXFWRlplcUVuSXdPMjhwc2JIYjdjSGZpbWVnT285OVh6VFk1aGtzVzl3QXNuNVNGNjYtdUN0Zw?oc=5\" target=\"_blank\">Data centres are unpopular in Alberta, poll suggests. Are they a political liability?</a>&nbsp;&nbsp;<font color=",
-      "tier": "reported",
-      "feedId": "gn-dc-alberta",
-      "region": "alberta",
-      "stream": "news",
-      "score": 2,
-      "breaking": false
-    },
-    {
-      "title": "Keepers of the Water slams exemption for Suncor’s tailings release - CKLB Radio",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNRzJTSXYtdnEyM0xnQW9icU9xeHlEMDVFTE11MFdkZEVVcXYyTHhxUXpZSlF3aERBVU9kUUM1WDlnelhfMmJGOTBpdU9nWGxCclJsOUNLSG15RmlsdGd0UUtibTdjbGlwYy1feGltSjNYNjQtQzg0UWw4ajczT0JFT0MwQklodVRzTjVEYnlXekpUZ19OeVdCSHpmeS1WckRK?oc=5",
-      "source": "CKLB Radio",
-      "published": "2026-09-26T07:00:00.000Z",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMioAFBVV95cUxNRzJTSXYtdnEyM0xnQW9icU9xeHlEMDVFTE11MFdkZEVVcXYyTHhxUXpZSlF3aERBVU9kUUM1WDlnelhfMmJGOTBpdU9nWGxCclJsOUNLSG15RmlsdGd0UUtibTdjbGlwYy1feGltSjNYNjQtQzg0UWw4ajczT0JFT0MwQklodVRzTjVEYnlXekpUZ19OeVdCSHpmeS1WckRK?oc=5\" target=\"_blank\">Keepers of the Water slams exemption for Suncor’s tailings release</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">CKLB Ra",
-      "tier": "reported",
-      "feedId": "gn-aer",
-      "region": "alberta",
-      "stream": "news",
-      "score": 2,
-      "breaking": false
-    },
-    {
-      "title": "Rocky View County puts rail safety in the spotlight - StrathmoreNow",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPMkgta3NHTFkza2E3a0E2MnVnZTFaUjJKNWdyaktESmFnWXNXZEpXODBjdGtVd25lTFJ6N2ZjVDBIdTdZYUlaVFlFdlJTa0NWQ1FiMlFmMkJ0N19Yeld2dEk3UUtvdjFiU1Z6RXBwc0JnWUJFN1dwTTdPTDlLM21aTnE0TGd5NkVORkRNaXJOWQ?oc=5",
-      "source": "StrathmoreNow",
-      "published": "2026-09-25T07:00:00.000Z",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMijwFBVV95cUxPMkgta3NHTFkza2E3a0E2MnVnZTFaUjJKNWdyaktESmFnWXNXZEpXODBjdGtVd25lTFJ6N2ZjVDBIdTdZYUlaVFlFdlJTa0NWQ1FiMlFmMkJ0N19Yeld2dEk3UUtvdjFiU1Z6RXBwc0JnWUJFN1dwTTdPTDlLM21aTnE0TGd5NkVORkRNaXJOWQ?oc=5\" target=\"_blank\">Rocky View County puts rail safety in the spotlight</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">StrathmoreNow</font>",
-      "tier": "reported",
-      "feedId": "gn-rockyview",
-      "region": "alberta",
-      "stream": "municipal",
-      "score": 2,
-      "breaking": false
-    },
-    {
-      "title": "Alberta gives energy regulator board chair a 14 per cent pay raise - Yahoo News Canada",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPdkFtWGljc2k3WWVUdkxCc0NfZC1BX2JKSUlrVUFDQ0h3eTFrbHRIazlRY3p6ZDM0a0F5X2N0U2sxMDdwaUFJM1B4dk93TnlTSUlSZ2x4cnBoN1Jxc1R1UGZBY0dKRjhtdnlrZGFZdGYtQlRsWUY1cXhIZDJ0NGlKcEUwMA?oc=5",
-      "source": "Yahoo News Canada",
-      "published": "2026-09-25T07:00:00.000Z",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMigwFBVV95cUxPdkFtWGljc2k3WWVUdkxCc0NfZC1BX2JKSUlrVUFDQ0h3eTFrbHRIazlRY3p6ZDM0a0F5X2N0U2sxMDdwaUFJM1B4dk93TnlTSUlSZ2x4cnBoN1Jxc1R1UGZBY0dKRjhtdnlrZGFZdGYtQlRsWUY1cXhIZDJ0NGlKcEUwMA?oc=5\" target=\"_blank\">Alberta gives energy regulator board chair a 14 per cent pay raise</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo News Canada</font>",
-      "tier": "reported",
-      "feedId": "gn-aer",
-      "region": "alberta",
-      "stream": "news",
-      "score": 2,
-      "breaking": false
-    },
-    {
-      "title": "Grande Prairie Approval Adds To Alberta Data Centre Building Rush - Connect CRE Canada",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQME9aRU1lOGNabWNjQ0MwTjRXODhDeWxuZ3NCUHFSeWI0TUJIcy1lTGN5ZnpsUlVfcE9YMVpQdVIzZEFpRWlvd29kTUtSMzBVLXdjNWcxZEpacFpiYkZ2YkRYYTFIUE1HWVBJZVpKeXNqTUFtTFpoaU5haHI0OFMwbGVLUUtpZFF1bllYcUdhTExQdFVoSW95ZlAyUDhxcm1VRmc?oc=5",
-      "source": "Connect CRE Canada",
-      "published": "2026-09-24T07:00:00.000Z",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiogFBVV95cUxQME9aRU1lOGNabWNjQ0MwTjRXODhDeWxuZ3NCUHFSeWI0TUJIcy1lTGN5ZnpsUlVfcE9YMVpQdVIzZEFpRWlvd29kTUtSMzBVLXdjNWcxZEpacFpiYkZ2YkRYYTFIUE1HWVBJZVpKeXNqTUFtTFpoaU5haHI0OFMwbGVLUUtpZFF1bllYcUdhTExQdFVoSW95ZlAyUDhxcm1VRmc?oc=5\" target=\"_blank\">Grande Prairie Approval Adds To Alberta Data Centre Building Rush</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Conne",
-      "tier": "reported",
-      "feedId": "gn-auc",
-      "region": "alberta",
-      "stream": "projects",
-      "score": 6,
-      "breaking": false
-    },
-    {
-      "title": "Why TransAlta (TSX:TA) Is the S&P/TSX Composite Power Producer Courting Data-Centre Deals - kalkine.ca",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNcXNWR1FOUnpkbTl4YTZzQVk3UXQ3WThES05xcmoycnJZaHRETFVCZm1aMzEtOHphM21jdXM2YndDYWJjSkVFb3JtVUF2Z3laSXNxcHVVd1NrQkhJemdqREg1M2h3RU9YME12Uzk5ZVVmaldqRE54RExvaEJTc0ZrcXJDSXE5YUlvelh5SnNZQjk2a3g0ZkJkT2lWWUo2eUpKdVJBSEJtWU5CX0d3d2dEZGZTYy1OTVE?oc=5",
-      "source": "kalkine.ca",
-      "published": "2026-09-24T07:00:00.000Z",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMitwFBVV95cUxNcXNWR1FOUnpkbTl4YTZzQVk3UXQ3WThES05xcmoycnJZaHRETFVCZm1aMzEtOHphM21jdXM2YndDYWJjSkVFb3JtVUF2Z3laSXNxcHVVd1NrQkhJemdqREg1M2h3RU9YME12Uzk5ZVVmaldqRE54RExvaEJTc0ZrcXJDSXE5YUlvelh5SnNZQjk2a3g0ZkJkT2lWWUo2eUpKdVJBSEJtWU5CX0d3d2dEZGZTYy1OTVE?oc=5\" target=\"_blank\">Why TransAlta (TSX:TA) Is the S&P/TSX Composite Power Producer Courting Data-Cen",
-      "tier": "reported",
-      "feedId": "gn-parkland",
-      "region": "alberta",
-      "stream": "news",
-      "score": 2,
-      "breaking": false
-    },
-    {
-      "title": "Why Building AI on Canadian Soil Boosts Trust and Adoption - Macleans.ca",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOdXBBamg4QmcwbzJjcURGbmdpUmJYSmVMMUdUMjdQbklBZXBiTUYtLUZ1WGhQSlZpbloxQk51cFI3cnFUWldNdjFuX1lhQ3FreV9PWEd5Ylg3bC11MTFqTm9FWkxiaE5sTFBLVDdqYV92WlY0X0RJNUEyY1FETVlHUkZFWVVCcFdZOWZTY1U2NGl2N28?oc=5",
-      "source": "Macleans.ca",
-      "published": "2026-09-24T07:00:00.000Z",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMikwFBVV95cUxOdXBBamg4QmcwbzJjcURGbmdpUmJYSmVMMUdUMjdQbklBZXBiTUYtLUZ1WGhQSlZpbloxQk51cFI3cnFUWldNdjFuX1lhQ3FreV9PWEd5Ylg3bC11MTFqTm9FWkxiaE5sTFBLVDdqYV92WlY0X0RJNUEyY1FETVlHUkZFWVVCcFdZOWZTY1U2NGl2N28?oc=5\" target=\"_blank\">Why Building AI on Canadian Soil Boosts Trust and Adoption</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Macleans.ca</font>",
-      "tier": "reported",
-      "feedId": "gn-sovereign-ai",
-      "region": "canada",
-      "stream": "projects",
-      "score": -1,
-      "breaking": false
-    },
-    {
-      "title": "How data centres affect electricity prices and for whom - CEPR",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPVWZJMTAwX2s1dVJ0OWZlZkMtcWJFR1ZCUjFvUnZFN24yRmRRd3hpQ3Q0Y2FzSWh0dUg2R1hnMlF1b1ZLX3pKQXNLTF9CNkp3SzJHc1JDWHh4VmVLMl9MTVNMR2tEQllwU29MaDFxQWlBSU5OOHFHWkdDcXZZZTNLd2tPMG5OWlZCR2c?oc=5",
-      "source": "CEPR",
-      "published": "2026-09-24T07:00:00.000Z",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiigFBVV95cUxPVWZJMTAwX2s1dVJ0OWZlZkMtcWJFR1ZCUjFvUnZFN24yRmRRd3hpQ3Q0Y2FzSWh0dUg2R1hnMlF1b1ZLX3pKQXNLTF9CNkp3SzJHc1JDWHh4VmVLMl9MTVNMR2tEQllwU29MaDFxQWlBSU5OOHFHWkdDcXZZZTNLd2tPMG5OWlZCR2c?oc=5\" target=\"_blank\">How data centres affect electricity prices and for whom</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">CEPR</font>",
-      "tier": "reported",
-      "feedId": "gn-grid-global",
-      "region": "global",
-      "stream": "news",
-      "score": -4,
-      "breaking": false
-    },
-    {
-      "title": "Exclusive: Meta Paid $300.1M For 1,754-Acre Sturgeon County Data Centre Site In Alberta - The Realist | Howard Chai",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNdkg2VE55bktCbmJyMG5TaWpXN1BOUFo1Zi1sTG51MS1tYnJpT19nYlh0UXhtbFJlbXNOVV9YM28ycFZDWTBHaVpDU0wtdmJIWVpDeF85UFpiLVBrUzRXX2JGNU1seW9lSkoxNG10ZGhKNDBDcHVGUmk1WTVXYnlJR2gtWkplUWlrSS1VUk84MDZvb3ZSTmVZWE1SZTIyaDZBczRMQzlHang1U2VsY3J3?oc=5",
-      "source": "The Realist | Howard Chai",
-      "published": "2026-09-23T07:00:00.000Z",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMirwFBVV95cUxNdkg2VE55bktCbmJyMG5TaWpXN1BOUFo1Zi1sTG51MS1tYnJpT19nYlh0UXhtbFJlbXNOVV9YM28ycFZDWTBHaVpDU0wtdmJIWVpDeF85UFpiLVBrUzRXX2JGNU1seW9lSkoxNG10ZGhKNDBDcHVGUmk1WTVXYnlJR2gtWkplUWlrSS1VUk84MDZvb3ZSTmVZWE1SZTIyaDZBczRMQzlHang1U2VsY3J3?oc=5\" target=\"_blank\">Exclusive: Meta Paid $300.1M For 1,754-Acre Sturgeon County Data Centre Site In Alberta</a>",
-      "tier": "reported",
-      "feedId": "gn-dc-alberta",
-      "region": "alberta",
-      "stream": "municipal",
-      "score": 2,
-      "breaking": false
-    },
-    {
-      "title": "Data Centre West 2026: Alberta's Digital Infrastructure Moment Has Arrived - Legal 500",
-      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNUTV6SDEyMEpRWlRucEV6TTVHWFZnQlVZQ3QtQWhIREtLYXRFUEJ5ZV8wR25UMTdoeF9NcUcxcUYxaFNzdlBLUmNWdEhPTmpQMnVMeU50ZS1Nb295dTNwdkVVQk16Rk5HaURsenhTNWlhMF96RUowZFd1V25pY1FySGNlRC1SalY0czJUVGFOOXlORGNtMGFPbUYxeS1zOUtSQmdSeHFkdS01ODQxNUVmeGVhenJ6dXpTUmNsLThwYk9KcTh6VHJtbWpCM19hS0Y4YXNSdEVNZERPa3VBN3FF?oc=5",
-      "source": "Legal 500",
-      "published": "2026-09-23T07:00:00.000Z",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMi3wFBVV95cUxNUTV6SDEyMEpRWlRucEV6TTVHWFZnQlVZQ3QtQWhIREtLYXRFUEJ5ZV8wR25UMTdoeF9NcUcxcUYxaFNzdlBLUmNWdEhPTmpQMnVMeU50ZS1Nb295dTNwdkVVQk16Rk5HaURsenhTNWlhMF96RUowZFd1V25pY1FySGNlRC1SalY0czJUVGFOOXlORGNtMGFPbUYxeS1zOUtSQmdSeHFkdS01ODQxNUVmeGVhenJ6dXpTUmNsLThwYk9KcTh6VHJtbWpCM19hS0Y4YXNSdEVNZERPa3VBN3FF?oc=5\" target=\"_blank\">Data Centre West 2026: Albe",
-      "tier": "reported",
-      "feedId": "gn-ab-regulation",
-      "region": "alberta",
-      "stream": "news",
-      "score": 2,
-      "breaking": false
-    },
-    {
-      "title": "Efforts to curb data center speculation gain ground across the US - Utility Dive",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNME5lelpIcEJDSWZ1X2hFTHhTSm1HVUFvTmJhRl9IT3RTbW9lNzUxalR6NGF4SThMa2ZraThFVHFzRDVOOENHNDVNaHNZdm5pa01CVlR4NG0xU3pkZnhDSVpydGotQmk0SS1IUU9RX2hUclgzZXFUS3dJR3BBcGpxczZPS1MzM0lWd0VrX2w3bkQybUc3c1BLa1hLdE9wbWg1WU11UWhtSjdSZw?oc=5",
-      "source": "Utility Dive",
-      "published": "2026-09-23T07:00:00.000Z",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqgFBVV95cUxNME5lelpIcEJDSWZ1X2hFTHhTSm1HVUFvTmJhRl9IT3RTbW9lNzUxalR6NGF4SThMa2ZraThFVHFzRDVOOENHNDVNaHNZdm5pa01CVlR4NG0xU3pkZnhDSVpydGotQmk0SS1IUU9RX2hUclgzZXFUS3dJR3BBcGpxczZPS1MzM0lWd0VrX2w3bkQybUc3c1BLa1hLdE9wbWg1WU11UWhtSjdSZw?oc=5\" target=\"_blank\">Efforts to curb data center speculation gain ground across the US</a>&nbsp;&nbsp;<font color=\"#6f",
-      "tier": "reported",
-      "feedId": "gn-grid-global",
-      "region": "global",
-      "stream": "news",
-      "score": -4,
-      "breaking": false
-    },
-    {
-      "title": "Alberta Data Centres Map & Tracker 2026: Every Project - Culture Alberta",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE15b3ZsNEtGc3ZUSkNkWFdrZ01kRFEzUk1qR1luSnFIOXdydHJ3ZEFCWDY4ci1PY2NUcmJSa2pXNnMwb3BZZmFxSmg0d2d4OWRwSzNQbXY3X0xDZlBPM21OWFNYTXI0bWlM?oc=5",
-      "source": "Culture Alberta",
-      "published": "2026-09-22T07:00:00.000Z",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiaEFVX3lxTE15b3ZsNEtGc3ZUSkNkWFdrZ01kRFEzUk1qR1luSnFIOXdydHJ3ZEFCWDY4ci1PY2NUcmJSa2pXNnMwb3BZZmFxSmg0d2d4OWRwSzNQbXY3X0xDZlBPM21OWFNYTXI0bWlM?oc=5\" target=\"_blank\">Alberta Data Centres Map & Tracker 2026: Every Project</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Culture Alberta</font>",
-      "tier": "reported",
-      "feedId": "gn-aeso",
-      "region": "alberta",
-      "stream": "projects",
-      "score": 2,
-      "breaking": false
-    },
-    {
-      "title": "Alberta Rural Municipality Hosting Massive Data Centre Defers Conflict of Interest Bylaw - The Energy Mix",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNX0Nudl9acEZueGhGT2FxZFFLRHdxdDlMLXAtekFMQ1hYTnZOY1VIVVRaNUFsbkc4MTcwMEpLSXNPY0lkYmVsVGsxUUFab0lQUXA3czV0RWFDa0tpSmtVWnZNdERWNlN6WGxtRGxaQWRybnljdU8ySFV0OE80LWY0QnpDX2FvSUtZdEtvOE1fNWdDaUZGZ1RZdlZjR3FlOFlGU1Z2T2o1SQ?oc=5",
-      "source": "The Energy Mix",
-      "published": "2026-09-22T07:00:00.000Z",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMipwFBVV95cUxNX0Nudl9acEZueGhGT2FxZFFLRHdxdDlMLXAtekFMQ1hYTnZOY1VIVVRaNUFsbkc4MTcwMEpLSXNPY0lkYmVsVGsxUUFab0lQUXA3czV0RWFDa0tpSmtVWnZNdERWNlN6WGxtRGxaQWRybnljdU8ySFV0OE80LWY0QnpDX2FvSUtZdEtvOE1fNWdDaUZGZ1RZdlZjR3FlOFlGU1Z2T2o1SQ?oc=5\" target=\"_blank\">Alberta Rural Municipality Hosting Massive Data Centre Defers Conflict of Interest Bylaw</a>&nbsp;&nb",
-      "tier": "reported",
-      "feedId": "gn-ab-regulation",
-      "region": "alberta",
-      "stream": "regulation",
-      "score": 5,
       "breaking": false
     }
   ]
